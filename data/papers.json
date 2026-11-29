@@ -1,6 +1,118 @@
 {
-  "updated_at": "2026-11-28T03:19:12.840Z",
+  "updated_at": "2026-11-29T02:05:50.603Z",
   "papers": [
+    {
+      "pmid": "43105759",
+      "title": "Magnetic resonance imaging findings in dogs presenting with paroxysmal dyskinesia and a normal neurological examination.",
+      "journal": "Frontiers in Veterinary Science",
+      "authors": "Townsend F, Fentem R, Cooper C, Alisauskaite N, Motta L",
+      "date": "2026 11 28",
+      "dateObject": "2026 11 28",
+      "abstract": "Paroxysmal dyskinesia (PD) is a subtype of movement disorder commonly reported in dogs. Paroxysmal dyskinesia is diagnosed based on the nature of the episodes, including preserved consciousness and an absence of autonomic signs. In this retrospective study, the medical records of dogs presenting with at least two PD episodes occurring more than 24 h apart were reviewed. Inclusion criteria were a normal inter-ictal neurological examination, brain MRI, and exclusion of metabolic or toxic causes. One hundred and four dogs were diagnosed with PD. Thirty-five cases of 104 (33.7%) had abnormalities on MRI; 34/35 (97.2%) of these were classified as incidental findings. One patient (female neutered 9-year-old mixed breed) had a structurally significant finding of localized meningeal thickening with abnormal enhancement adjacent to the cerebellum, falx cerebri, and left occipital cortex. Dogs with a history of PD and a normal neurological examination exhibit a very low frequency (1.0%) of structurally significant MRI abnormalities, supporting a selective approach to advanced imaging. A larger study may help identify risk factors for structurally significant MRI abnormalities.",
+      "categories": [
+        "internalMedicine",
+        "neurology"
+      ]
+    },
+    {
+      "pmid": "43104920",
+      "title": "Restoration of sinus rhythm after mitral valve plasty with concomitant left atrial appendage excision in four small-breed dogs with myxomatous mitral valve disease and atrial fibrillation: a case series.",
+      "journal": "Frontiers in Veterinary Science",
+      "authors": "Wada T, Mori T, Takemura R, Yotsuida H",
+      "date": "2026 11 28",
+      "dateObject": "2026 11 28",
+      "abstract": "Four dogs with mitral regurgitation (MR) secondary to myxomatous mitral valve disease (MMVD) were referred for mitral valve plasty (MVP). Electrocardiography revealed the absence of P waves and irregular RR intervals in all dogs, confirming atrial fibrillation (AF). Echocardiography showed mitral valve prolapse with regurgitation and enlargement of the left atrium (LA) and left ventricle. All dogs underwent MVP under cardiopulmonary bypass (CPB) with chordal reconstruction and annuloplasty, combined with left atrial appendage (LAA) excision as an adjunctive procedure to address potential LAA blood stasis, thrombus formation, and arrhythmogenic substrate. Postoperatively, episodes of AF or other supraventricular tachyarrhythmias occurred in all dogs; however, sinus rhythm (SR) was restored in all dogs and was documented on follow-up surface electrocardiograms (ECGs) more than 1&#x202f;year after surgery, although AF later recurred in one dog. LA size decreased after surgery, although LA enlargement persisted at 3&#x202f;months. These cases illustrate the postoperative rhythm changes following MVP with concomitant LAA excision and highlight the importance of longitudinal rhythm assessment. Larger comparative studies with systematic rhythm monitoring are needed to evaluate postoperative rhythm outcomes and the contributions of the individual procedures. Moreover, because all four dogs weighed less than 10&#x202f;kg, these findings cannot be generalized to medium- and large-sized dogs.",
+      "categories": [
+        "cardiology",
+        "surgery"
+      ]
+    },
+    {
+      "pmid": "43104872",
+      "title": "Establishment of an ultrasound protocol for monitoring the morphometric and analgesic effects of photobiomodulation on the iliopsoas muscle of dogs undergoing rehabilitation.",
+      "journal": "Frontiers in Veterinary Science",
+      "authors": "Dos Santos JD, Pinto L, Oliveira C, Alves-Pimenta S",
+      "date": "2026 11 28",
+      "dateObject": "2026 11 28",
+      "abstract": "Musculoskeletal ultrasound is a non-invasive emerging clinical tool for diagnosis and longitudinal monitoring of musculoskeletal disorders. In humans, morphological alterations of iliopsoas muscle have been associated with chronic low back pain. In dogs, we found no reports regarding morphometric evaluation, nor the therapeutic effect of photobiomodulation on this muscle. This study aimed to describe a repeatable ultrasonographic protocol for morphometric assessment of the canine iliopsoas muscle and to characterize clinical and ultrasonographic changes following photobiomodulation therapy in dogs with chronic bilateral muscle pain on physical examination. Seventeen client-owned small- to medium-sized dogs (13 females, 4 males; mostly Dachshunds, n &#x202f;=&#x202f;8), presenting concurrent neurological, orthopedic and/or overweight conditions, with mean&#x202f;&#xb1;&#x202f;standard deviation of 7.7&#x202f;&#xb1;&#x202f;3.5&#x202f;years and 8.5&#x202f;&#xb1;&#x202f;5.1&#x202f;kg were included. Each animal underwent ultrasonographic examination (Mindray Vetus E7) (three repeated measurements R1, R2 and R3) before (T0) and after treatment with therapeutic laser sessions (LaserFlex LT16 Class IV) over 3&#x202f;months (T1). Images were acquired at muscle origin, belly, and insertion on the lesser trochanter of the femur. Statistical analysis was performed considering each side individually. Iliac wings distance and thigh girth measurement were acquired to calculate ratios. Repeatability of measurements was statistically adequate, with lower limits of 95% confidence intervals for intraclass correlation coefficients &#x2265;0.75, and good agreement between repeated measurements in Bland-Altman analysis. Between T0 and T1, significant reductions were observed in both orthogonal linear dimensions of iliopsoas muscle, at origin ( p &#x202f;&#x2264;&#x202f;0.003) and belly ( p &#x202f;&#x2264;&#x202f;0.014). These differences remained significant after normalization to iliac wings distance and thigh girth ( p &#x202f;&#x2264;&#x202f;0.041). Significant reductions in pain scores ( p &#x202f;<&#x202f;0.001) and ultrasonographic injury grades at origin ( p &#x202f;<&#x202f;0.001) and insertion ( p &#x202f;<&#x202f;0.001), with increased hip extension ( p &#x202f;=&#x202f;0.003), occurred. Concurrent reduction in muscle dimensions and injury severity was compatible with improvement in pathological tissue changes, including possible reduction in inflammation and intramuscular oedema. The proposed protocol provided repeatable quantitative assessment of canine iliopsoas muscle and allowed longitudinal characterization of ultrasonographic changes following photobiomodulation. To the authors' knowledge, this is the first study to describe a standardized approach for serial morphometric assessment. Results highlight clinical utility of musculoskeletal ultrasound for early diagnostic of muscle injury and monitoring treatment.",
+      "categories": [
+        "surgery",
+        "neurology"
+      ]
+    },
+    {
+      "pmid": "43105355",
+      "title": "Effects of combined Bacillus subtilis and Bacillus amyloliquefaciens supplementation on fecal characteristics, fecal microbiota, and immune function of healthy adult dogs.",
+      "journal": "Frontiers in Veterinary Science",
+      "authors": "Wilson SM, Kang Y, Guevara MA, Alzoubi Z, Loman BR, Swanson KS",
+      "date": "2026 11 28",
+      "dateObject": "2026 11 28",
+      "abstract": "Bacillus species are spore-forming bacteria with characteristics that support their use as probiotics; however, the effects of combined Bacillus subtilis and Bacillus amyloliquefaciens supplementation on intestinal and immune outcomes have been minimally studied in dogs. This study evaluated fecal characteristics, microbiota, fecal immunoglobulin A and calprotectin concentrations, serum chemistry, hematology, and immune function in healthy adult dogs supplemented with B. subtilis and B. amyloliquefaciens . Twenty healthy adult English Pointer dogs (age&#x202f;=&#x202f;5.0&#x202f;&#xb1;&#x202f;2.3&#x202f;yr.; BW&#x202f;=&#x202f;24.4&#x202f;&#xb1;&#x202f;3.8&#x202f;kg) were enrolled in a randomized, double-blinded, placebo-controlled crossover study. Following a 21-d adaptation period, dogs were randomly assigned to one of two treatment sequences. During the first 28-d experimental period, 10 dogs received a placebo (maltodextrin) and 10 received a probiotic containing B. subtilis and B. amyloliquefaciens (2&#x202f;&#xd7;&#x202f;10 8 &#x202f;CFU/g). Treatments were top-dressed on the diet at 3-4&#x202f;g/d. After a 21-d washout, dogs crossed over to the opposite treatment for a second 28-d period. Data were analyzed using the MIXED procedure of SAS 9.4, with p &#x202f;<&#x202f;0.05 considered significant and p &#x202f;<&#x202f;0.10 considered a trend. Fecal scores tended to be higher ( p &#x202f;<&#x202f;0.10; looser stools), and fecal dry matter was lower ( p &#x202f;<&#x202f;0.05), in probiotic-supplemented dogs than controls, whereas fecal IgA and calprotectin concentrations were unaffected. Serum chemistry and hematology values were within normal reference ranges, although eosinophil counts and percentages were lower ( p &#x202f;<&#x202f;0.05) in probiotic-supplemented dogs. Peripheral blood mononuclear cells from probiotic-supplemented dogs produced greater TNF-&#x3b1; concentrations following stimulation with zymosan, a TLR2 agonist ( p &#x202f;<&#x202f;0.01). Serum LBP, IL-1&#x3b2;, and IL-6 concentrations were unaffected, whereas serum CRP was higher ( p &#x202f;<&#x202f;0.05) in probiotic-supplemented dogs. Fecal microbial composition was largely unaffected, although Shannon diversity tended to be higher ( p &#x202f;<&#x202f;0.10) in controls and the relative abundance of Blautia was lower ( p &#x202f;<&#x202f;0.05) in probiotic-supplemented dogs. Overall, supplementation provided limited intestinal health benefits, while treatment differences in TLR2-stimulated TNF-&#x3b1; production and serum CRP suggest effects on selected innate immune-related outcomes that warrant further investigation.",
+      "categories": [
+        "internalMedicine"
+      ]
+    },
+    {
+      "pmid": "43105424",
+      "title": "A randomized, prospective, placebo-controlled feasibility study of systemic administration of equine peripheral blood-derived mesenchymal stem cells in feline chronic kidney disease.",
+      "journal": "Frontiers in Veterinary Science",
+      "authors": "de Bouvre N, Beerts C, Broeckx SY, Depuydt E, Tack L, Pauwelyn G, Van Mulders L, Vanden Broecke E, Duchateau L, Saunders J, Vandenabeele S, Daminet S, Spaas JH",
+      "date": "2026 11 28",
+      "dateObject": "2026 11 28",
+      "abstract": "Feline chronic kidney disease (CKD) is one of the most frequently diagnosed diseases in cats and affects particular older cats. Regenerative therapies are being explored as a potential solution since current treatments largely address symptoms and disease management without targeting underlying tissue repair. The current study preliminary investigates potential adverse events and the feasibility of a systemic application of primed ( n &#x202f;=&#x202f;7) or unprimed ( n &#x202f;=&#x202f;7) equine peripheral blood-derived mesenchymal stem cells (ePB-MSCs) versus placebo control ( n &#x202f;=&#x202f;7). An exploratory, blinded, randomized placebo-controlled study in 21 cats with feline CKD was performed in one veterinary practice with daily owner evaluations and veterinary visits on days 0, 28&#x202f;&#xb1;&#x202f;3, 56&#x202f;&#xb1;&#x202f;3, and 84&#x202f;&#xb1;&#x202f;3 (optional: days 182&#x202f;&#xb1;&#x202f;7, 365&#x202f;&#xb1;&#x202f;14, and 547&#x202f;&#xb1;&#x202f;14). Three serious adverse events were observed throughout the study period: two in the placebo control product (CP) group and one in the primed ePB-MSC group. Generally, it can be concluded that acceptable adverse events were identified in this small cohort after a single intravenous (IV) administration of primed or unprimed ePB-MSCs in cats with CKD. The blood pressure (BP) change from baseline showed no significant treatment effect ( p &#x202f;=&#x202f;0.1543). The lowest (unadjusted) p -value ( p &#x202f;=&#x202f;0.027) was found for the comparison between CP and primed ePB-MSCs at day 56 but failed to be significant as the adjusted comparison-wise significance level equaled p &#x202f;=&#x202f;0.006. For SDMA ( p &#x202f;=&#x202f;0.9197), quality of life (QOL) ( p &#x202f;=&#x202f;0.9742), and IRIS stage ( p &#x202f;=&#x202f;0.8230), no significant treatment effects were found. In conclusion, the single IV application of ePB-MSCs in cats suffering from CKD showed acceptable adverse events in this small sample size. Based on the current data, there was no evidence that the administration of ePB-MSCs was more effective than the control. Further studies evaluating the efficacy and study limitations of ePB-MSCs in cats suffering from CKD are recommended.",
+      "categories": [
+        "internalMedicine"
+      ]
+    },
+    {
+      "pmid": "43104514",
+      "title": "Antibiotic use in canine breeding: What German-speaking breeders do, think and expect.",
+      "journal": "BMC Veterinary Research",
+      "authors": "Barkhoff M, Packeiser EM, Rojahn A, Goericke-Pesch S",
+      "date": "2026 11 28",
+      "dateObject": "2026 11 28",
+      "abstract": "The canine vagina harbours a diverse and dynamic microbiome and the detection of bacteria in clinically healthy bitches does not in itself indicate infection. Nevertheless, bacteriological examination prior to mating and subsequent antibiotic treatment are widely applied in dog breeding. While veterinarians' practices in this field have recently been described, comparatively little is known about breeders' perspectives in Germany. The aim of this study was to provide an up-to-date overview of the pre-mating veterinary examinations, antibiotics use, knowledge about the vaginal microbiota and beliefs of breeders in German-speaking countries, to better target educational efforts. An online questionnaire comprising 49 questions was distributed from September 2025 to December 2025. The survey evaluation included 834 breeders, mainly from Germany. Responses were analysed descriptively and via multiple logistic regression, chi-squared test and Fisher's exact test to identify factors associated with breeders' responses. Vaginal swabs were arranged before every mating by 46% of respondents, and sampling was initiated by the breeders themselves in 90% of cases. Antibiotics had never been administered before mating according to 56% of the respondents, whereas 36% reported occasional, 6% regular and 2% routine use, with differing frequency depending on the type of breed. The most frequently given reason was a veterinary recommendation based on bacteria detected in a vaginal swab (79%) in close collaboration with the veterinarian, although 92% stated they would not administer antibiotics prophylactically without a clear medical indication. Uncertainty was pronounced, as 48% were unable to judge which bacteria might impair mating outcome. Of the remaining respondents who did identify specific bacteria, Mycoplasma spp. was selected most frequently (36%). In contrast, 75% identified incorrect timing of mating as the most common cause for conception failure. A total of 87% reported familiarity with antimicrobial resistance. Bacteriological screening and situation-dependent antibiotic use thus remain common in clinically healthy bitches despite limited evidence supporting their use. Although awareness of resistance is high and veterinarians are widely trusted, misconceptions regarding the clinical relevance of bacterial findings appear to persist, underlining the need for evidence-based education of breeders, veterinarians and kennel clubs, and clear recommendations on whether and when to treat clinically healthy breeding bitches.",
+      "categories": [
+        "internalMedicine"
+      ]
+    },
+    {
+      "pmid": "43104415",
+      "title": "Establishment and tenogenic characterization of canine tendon-derived stem cells compared with adipose-derived stem cells.",
+      "journal": "BMC Veterinary Research",
+      "authors": "Kim S, Kang BJ",
+      "date": "2026 11 28",
+      "dateObject": "2026 11 28",
+      "abstract": "Tendon-derived stem cells (TDSCs) possess inherent lineage specificity for tendon regeneration. However, their characteristics in dogs remain poorly defined. Establishing a canine tendon-derived stem cell (cTDSC) population and verifying its tenogenic properties is essential for developing species-appropriate regenerative strategies. cTDSCs were isolated from adult canine tendons collected after completion of an unrelated IACUC-approved experiment. The cells expanded stably until passage eight while maintaining a fibroblast-like morphology. They demonstrated adipogenic, chondrogenic, and osteogenic differentiation and expressed mesenchymal markers including SRY-box transcription factor 2 (SOX2), ecto-5'-nucleotidase (CD73), and Thy-1 cell surface antigen (CD90), together with tendon-associated genes such as scleraxis (SCX), mohawk homeobox (MKX), tenascin-C (TNC), and tenomodulin (TNMD) at baseline. During tenogenic induction, cTDSCs exhibited early upregulation of SCX and MKX, followed by progressive increases in TNC, TNMD, and collagen type I (COL1A1), accompanied by a decline in collagen type III (COL3A1). These temporal patterns mirror the established phases of tendon maturation. Compared with canine adipose-derived stem cells (cADSCs), cTDSCs showed significantly higher expression of tendon-associated genes and proteins during induction, indicating a more pronounced tenogenic differentiation response. Collectively, these findings demonstrate that cTDSCs retain the intrinsic tendon-specific priming derived from their native microenvironment, underscoring their value as a biologically relevant progenitor cell source. This study established cTDSCs as a tendon-specific mesenchymal stem cell population with superior tenogenic responsiveness to cADSCs. These findings provide foundational, species-specific data for future translational research on canine tendon repair and regenerative therapies.",
+      "categories": []
+    },
+    {
+      "pmid": "43105309",
+      "title": "Suspected pneumothorax ex vacuo associated with fibrotic pleurisy in a cat with idiopathic chylothorax.",
+      "journal": "JFMS Open Reports",
+      "authors": "Izumiya S, Nagumo T, Nakata K, Fujiwara R, Morita T, Kagawa Y, Hoshino Y",
+      "date": "2026 11 28",
+      "dateObject": "2026 11 28",
+      "abstract": "A 7-year-old, mixed-breed cat was diagnosed with idiopathic chylothorax. After left-sided thoracentesis, pneumothorax developed and a thoracic drain was placed for intermittent pleural drainage. The cat subsequently underwent subtotal pericardiectomy via median sternotomy, with placement of a closed suction drain. Although the postoperative respiratory status was initially stable, pneumothorax recurred after the application of negative pressure through the thoracic drain. Continuous low-pressure aspiration using a closed suction system resulted in resolution of the pneumothorax, and the chylous pleural effusion gradually decreased. No recurrence of pneumothorax or chylothorax was observed at 773 days. Histopathological findings confirmed fibrotic pleurisy, and the overall clinical and imaging findings were consistent with a suspected non-expandable lung. The clinical course was considered consistent with pneumothorax ex vacuo as described in humans, highlighting the need to avoid excessive negative pressure during thoracic drainage in cats with suspected fibrotic pleurisy. This report highlights the potential for pneumothorax ex vacuo during thoracic drainage in cats with suspected fibrotic pleurisy and emphasizes the importance of gentle, controlled pleural drainage.",
+      "categories": [
+        "cardiology",
+        "internalMedicine",
+        "surgery"
+      ]
+    },
+    {
+      "pmid": "43105270",
+      "title": "Point-of-care ClotPro thromboelastography in three Maine Coon cats with factor XI deficiency.",
+      "journal": "JFMS Open Reports",
+      "authors": "Kulmer LM, Doulidis PG, Steiner V, Luckschander-Zeller N",
+      "date": "2026 11 28",
+      "dateObject": "2026 11 28",
+      "abstract": "Factor XI (FXI) deficiency is a hereditary autosomal recessive coagulation disorder recently identified in Maine Coon cats. Affected cats typically show markedly prolonged activated partial thromboplastin time (aPTT), yet the bleeding risk remains unclear. This case series describes three Maine Coon cats homozygous for the F11 variant linked to FXI deficiency and wild type for both known F12 variants. FXI activity was in the range of 15-58% (reference interval 69-134). All three cats exhibited prolonged aPTT, with prolonged intrinsic pathway clotting times in the two cats in which the IN-test could be performed, while clot firmness was preserved in all three. Increased functional fibrinogen test maximum lysis in two cats was of uncertain significance given the use of human reference intervals. Invasive procedures comprised fine-needle aspiration, gastroduodenoscopy with biopsy collection, abdominocentesis and elective ovariohysterectomy, and were performed without haemorrhage, consistent with the variable penetrance of the bleeding tendency reported with this variant rather than evidence that FXI deficiency confers no bleeding risk. This report describes the viscoelastic profile of FXI-deficient cats, in which the intrinsic pathway defect was reflected in markedly prolonged IN-test clotting times with preserved clot firmness. Whether viscoelastic testing can discriminate bleeding risk will require evaluation of affected cats with a documented bleeding phenotype, and feline-specific ClotPro reference intervals will be essential. This study demonstrates the clinical utility of screening Maine Coon cats for hereditary FXI deficiency to aid the interpretation of prolonged clotting times in the aPTT and in viscoelastic screening tests.",
+      "categories": [
+        "internalMedicine",
+        "surgery"
+      ]
+    },
     {
       "pmid": "43100950",
       "title": "Development and application of a quadruplex nanoplate-based RT-dPCR assay for the simultaneous detection of canine parvovirus, canine coronavirus, canine distemper virus, and giant panda rotavirus in captive giant pandas.",
@@ -908,18 +1020,6 @@
       ]
     },
     {
-      "pmid": "43054081",
-      "title": "Retrospective analysis of feline heartworm disease ( Dirofilaria immitis ): diagnostic patterns in cats presenting with respiratory or vomiting signs (2013-2023, USA).",
-      "journal": "Frontiers in Veterinary Science",
-      "authors": "Whittle A, Ferguson B, Taylor-Rakocevic M, Poulsen Nautrup B, Topdijan K, Sheehy J, Mwacalimba K",
-      "date": "2026 11 19",
-      "dateObject": "2026 11 19",
-      "abstract": "Feline heartworm infection, caused by the mosquito-borne nematode Dirofilaria immitis , is a serious and potentially fatal disease in cats. The true prevalence of this infection is likely underestimated due to the nonspecific nature of clinical signs, such as coughing, vomiting, or respiratory distress, and the diagnostic limitations of current feline heartworm antigen (Ag) and antibody (Ab) assays. This study aimed to enhance understanding of its recognition and detection by linking diverse clinical presentations with diagnostic test results. Anonymized feline medical records spanning 10&#x202f;years from more than 1,000 Banfield U.S. veterinary clinics were analyzed using machine learning methods. Cats were included if records contained respiratory, vomiting, or heartworm-specific diagnostic codes and at least one heartworm Ag or Ab test. Test positivity rates were linked to clinical signs. For cats tested with both assays, concordance between results was assessed. Of 146,111 eligible cats, 91,438 (62.58%) underwent heartworm testing, and 1,555 (1.70%) were positive on at least one assay. Cats with heartworm-specific diagnostic codes had the highest positivity, but those with respiratory or vomiting codes accounted for 7.01 and 10.10% of all positives. Among 127 cats tested with both assays, 24.41% were discordant, mainly Ag-positive/Ab-negative. Heartworm infection should be considered in any cat with respiratory signs (including asthma-like presentations) or vomiting. To improve its detection, both heat-treated Ag and Ab assays should be used to screen cats annually, and in cats presenting with respiratory signs or vomiting.",
-      "categories": [
-        "internalMedicine"
-      ]
-    },
-    {
       "pmid": "43052621",
       "title": "Molecular evidence of vector/blood borne and hemotropic bacteria in dogs and cats from El Salvador, Central America.",
       "journal": "Veterinary Research Communications",
@@ -999,19 +1099,6 @@
       "abstract": "Feline infectious peritonitis (FIP) is a fatal multisystem inflammatory disorder of cats that was historically considered untreatable before the emergence of direct-acting antivirals. The objective of the study was to evaluate early serial changes in serum protein electrophoresis (SPE) patterns in cats treated with remdesivir for FIP, emphasizing gamma-globulin concentrations and percentages. Animals included eighteen client-owned cats diagnosed with FIP based on clinical presentation, standard clinicopathological profiles, and confirmatory RT-PCR. Cats received remdesivir for 4&#xa0;weeks and were monitored weekly through clinical examinations and laboratory evaluations. Blood samples were collected at baseline (prior to treatment initiation) and weekly for 4&#xa0;weeks. The SPE analyzed the blood taken every week for the serum protein fractions, such as albumin and the different globulins, namely &#x3b1;1-, &#x3b1;2-, &#x3b2;1-, &#x3b2;2-, and &#x3b3;-globulins. The albumin to globulin ratio (A/G ratio) was also determined. Gamma globulins were found to be significantly reduced from a median of 3.1&#xa0;g/dL at week 2 to a median of 2.2&#xa0;g/dL at the end of week 4 (p&#xa0;<&#xa0;.05) in cats that showed clinical response. Notably, ROC curve analysis identified that a gamma-globulin percentage&#xa0;<23% at week 4 and 18.96% by week 6 (AUC&#xa0;=&#xa0;0.9105) was strongly associated with complete clinical recovery and sustained relapse-free remission. Serial monitoring of serum protein electrophoresis, particularly longitudinal trends in gamma-globulin percentages and the A/G ratio, provides an objective, practical biomarker strategy to evaluate treatment response and guide the safe timing of antiviral therapy cessation in cats with FIP.",
       "categories": [
         "internalMedicine"
-      ]
-    },
-    {
-      "pmid": "43047359",
-      "title": "Intratumoral STING agonist therapy as a potential bridge to surgery in canine sarcoma.",
-      "journal": "Frontiers in Veterinary Science",
-      "authors": "Hildebrand KM, Qiu RY, Salazar Arcila C, Park YJ, Hildebrand KN, Harris B, Kendal JK, Monument MJ",
-      "date": "2026 11 18",
-      "dateObject": "2026 11 18",
-      "abstract": "Sarcomas are rare and aggressive malignancies in humans. Management of sarcoma primarily involves surgical intervention with neoadjuvant radiotherapy. Many sarcomas are refractory to existing immunotherapies. Recent studies in murine sarcoma have shown that activation of the stimulator of interferon genes pathway (STING) can induce tumor eradication. Although sarcomas are rare in humans, they occur frequently in dogs. Studying STING therapy in canine sarcoma patients provides a unique opportunity to explore a clinically translational animal model that recapitulates tumor size and clinical progression of human disease. Four sarcoma-bearing dogs were recruited for this study. All subjects underwent weekly intratumoral STING therapy until a surgical or humane-endpoints were reached. Tumor volume, vital signs, and weight were measured at each visit. Two STING agonists were studied (ADU-S100 - CDN and E7766). Sera were collected prior to and 6h following STING immunotherapy to measure systemic cytokine levels. Histologic assessment of tumors was completed at time of biopsy or necropsy. All dogs experienced a reduction in tumor volume. Two dogs became surgical candidates following STING treatment. Overall survival varied between 14-736 days among treated dogs. Systemic cytokine elevation was observed following STING therapy. At time of necropsy, none of the dogs showed macroscopic evidence of metastatic disease. Intralesional STING immunotherapy is a feasible treatment for dogs with sarcoma, demonstrating biological activity enabling surgical intervention in 2/4 dogs. At time of necropsy, no metastatic disease was observed. Future prospective cohort studies should be completed to further investigate this translational immunotherapy.",
-      "categories": [
-        "oncology",
-        "surgery"
       ]
     },
     {
@@ -1163,42 +1250,6 @@
       "abstract": "To characterize voluntarily reported surgical patient safety events (SPSEs) occurring in primary care, specialty, and emergency veterinary facilities in North America and Europe. This retrospective study evaluated SPSE reports submitted to a single proprietary veterinary patient safety event recording platform in North America and Europe between March 1, 2023, and June 8, 2026. Facility type, patient species, event subtype, injury, severity, and reporter-perceived risk of recurrence were collected. Associations between species, veterinary facility type, event subcategory, SPSE severity score, and future risk of a similar SPSE occurring were evaluated using a &#x3c7;2-test of independence. A total of 3,822 SPSEs were reported at 2,046 facilities during the study window, with most (n = 2,336 [61.1%]) reports made from primary care facilities. There were 2,487 (65.1%) dog SPSEs and 734 (19.2%) cat SPSEs. Serious harm or death was reported in 1,340 (35.1%) SPSEs, while the remaining 2,482 (64.9%) reported minor harm, no harm, or a near miss. Unexpected complication (n = 1,398 [36.6%]) and recognized complication (n = 927 [24.3%]) were the most common injury types. Only 7.1% (n = 270) SPSEs were rated very likely to recur. Cat SPSEs were overrepresented in primary care compared to specialty facilities, and cat SPSEs were more likely to describe mortality. Prolonged procedure time was more common in specialty (23.6%) than primary care (2.6%) facilities. Surgical patient safety events occurred across a broad range of veterinary practice settings and were associated with potentially devastating outcomes. Robust patient safety event reporting platforms facilitate identification of common SPSEs, which may guide quality improvement initiatives.",
       "categories": [
         "surgery"
-      ]
-    },
-    {
-      "pmid": "43041395",
-      "title": "Approaching canine inflammatory myopathy by cluster analysis: an immunohistopathological observational study.",
-      "journal": "Frontiers in Veterinary Science",
-      "authors": "Alf V, Kolb N, Zablotski Y, Mandigers PJJ, Matiasek K, Rosati M",
-      "date": "2026 11 17",
-      "dateObject": "2026 11 17",
-      "abstract": "Immune-mediated inflammatory myopathies (IMs) in dogs represent a heterogeneous group of disorders with incompletely characterized histopathological and immunophenotypic characteristics. This study aimed to identify multiparametric histological and immunophenotypic patterns in canine IMs to support accurate diagnosis from formalin-fixed paraffin-embedded (FFPE) muscle biopsies. A cohort of 162 dogs was retrospectively analyzed using a standardized 91-variable histopathological grading scheme, immunohistochemistry for CD3, CD8, CD20, IBA-1, and MHC II, and hierarchical k-means cluster analysis. Multimodel inference was applied to identify associations between immune markers and infiltrating cells with the presence of myonecrosis, fibrosis, myoregeneration, and muscle atrophy within the study population. Four distinct histopathological subgroups were identified. Cluster 1 (56%) was characterized by fiber-invasive, endomysial infiltration with CD3&#x202f;+&#x202f;T-cell predominance over CD20&#x202f;+&#x202f;B-cells and extensive myonecrosis, encompassing cases of polymyositis, infectious myositis, and breed-specific myositides. Cluster 2 (28%) demonstrated broad, compartment-spanning infiltration with CD20&#x202f;+&#x202f;B-cell predominance over T-cells, lower rates of myonecrosis, and included masticatory muscle myositis cases alongside limb muscle polymyositis of similar immunophenotype. Cluster 3 (10%) exhibited diffuse, severe inflammatory infiltration with a balanced B/T-cell composition and marked fibrosis, representing end-stage disease. Cluster 4 (6%) was defined by vasculocentric inflammatory infiltration, B-cell predominance over T-cells, and minimal myonecrosis, consistent with immune-mediated vasculitis. Multimodel inference further revealed that B-cell infiltration was negatively associated with myonecrosis across the total cohort, while macrophages and mast cells were positively associated with fiber destruction. B-cells and plasma cells were independently associated with fibrosis across multiple clusters. These findings establish a histopathology- and immunophenotype-based classification framework for canine IMs, highlighting the need for subtype-specific diagnostic and therapeutic strategies.",
-      "categories": [
-        "internalMedicine"
-      ]
-    },
-    {
-      "pmid": "43041379",
-      "title": "Short-term clinical outcomes of feline maxillofacial trauma management.",
-      "journal": "Frontiers in Veterinary Science",
-      "authors": "Palmquist J, Rawlinson JE, Hoyer NK",
-      "date": "2026 11 17",
-      "dateObject": "2026 11 17",
-      "abstract": "Maxillary and mandibular fractures frequently occur in cats presenting with maxillofacial trauma, and prompt evaluation and management are essential for soft and hard tissue healing. The aim of this retrospective descriptive study was to evaluate the immediate outcomes and complications associated with emergent maxillofacial trauma management in cats. The study included 42 cats that presented to a tertiary animal hospital for maxillofacial trauma. All medical records and imaging were reviewed for etiology, concurrent trauma, fracture location, treatment, treatment revisions, complications, and management of complications. The most common location for trauma was the mandibular ramus (23%) and the mandibular symphysis (22%), followed by the temporomandibular joint (Fracture: 11%, Luxation: 7%). Trauma associated with the maxilla (26%) and mandible (67%) were disproportionate. The most utilized management techniques were symphyseal fixation (29%), tape muzzle (15%), rigid maxillomandibular fixation (RMMF) (15%), and modified maxillomandibular fixation (BMMF) (15%). Thirty-nine of 42 (93%) cases had satisfactory outcomes with a complication rate of 54% (21/39), the most common complication being malocclusion (20/21; 95%). Three of 42 patients had unsatisfactory recoveries with 2 dying of unrelated causes prior to bony healing and 1 lost to follow-up following temporomandibular joint (TMJ) ankylosis. Acute diagnosis and management of feline maxillofacial trauma can have satisfactory healing and good outcomes if complications can be managed effectively. Trauma management and technique selection depends heavily on fracture location, available dentition, patient factors, and owner ability to manage postoperative care.",
-      "categories": [
-        "surgery"
-      ]
-    },
-    {
-      "pmid": "43041306",
-      "title": "Exclusive feeding of a highly hydrolyzed herring-protein diet is associated with reduced CIBDAI scores and body-weight gain in dogs with severe chronic enteropathy: a prospective open-label pilot study.",
-      "journal": "Frontiers in Veterinary Science",
-      "authors": "Malewska K, Jank M, Otto S, Kurosad A",
-      "date": "2026 11 17",
-      "dateObject": "2026 11 17",
-      "abstract": "Chronic enteropathy (CE) is common in dogs, and hydrolyzed protein diets are a mainstay of management, particularly in food-responsive enteropathy. Evidence for exclusive feeding of highly hydrolyzed fish-protein diets in client-owned dogs with high clinical activity scores remains limited. This pilot study does not claim that enrolled dogs had failed a previous hydrolyzed-protein trial. Ten client-owned dogs with severe CE (Canine Inflammatory Bowel Disease Activity Index [CIBDAI]&#x202f;&#x2265;&#x202f;7) were enrolled in an open-label, uncontrolled, prospective pilot study. All dogs were fed exclusively a commercial diet containing highly hydrolyzed herring protein (manufacturer specification: 70% of peptides <2&#x202f;kDa; remainder &#x2264;5&#x202f;kDa) for 8&#x202f;weeks. CIBDAI, an ordinal composite score, was the principal clinical outcome and was analyzed only with the Wilcoxon signed-rank test and reported as median (IQR). Body weight and a clinicopathological panel were recorded at baseline and day 56. CIBDAI was assigned at both time points by the same attending clinician at the enrolment site. Owners completed a non-validated, exploratory questionnaire on palatability, acceptance and perceived well-being. CIBDAI decreased from a median of 9 (IQR 8-11) at day 0 to 0 (IQR 0-1) at day 56 (Hodges-Lehmann median change = -8.5 points, approximate 95% CI&#x202f;-10 to -7.5; Wilcoxon exact p &#x202f;=&#x202f;0.002). Body weight increased in all 10 dogs, from 7.89&#x202f;&#xb1;&#x202f;4.04&#x202f;kg to 9.38&#x202f;&#xb1;&#x202f;4.55&#x202f;kg (mean change +1.49&#x202f;kg, 95% CI 1.04-1.94). Serum total protein and albumin increased within adult reference intervals (mean changes +2.6&#x202f;g/L and +2.5&#x202f;g/L). Exploratory increases in ALT, creatinine and fructosamine were also observed; these analytes are not markers of protein status and are not interpreted as beneficial nutritional endpoints. Owners reported perceived clinical improvement within 1-3&#x202f;days in 6/10 dogs and within 3-6&#x202f;days in 4/10 dogs. The diet was described as palatable in 9/10 dogs. No dog had a documented unsuccessful prior hydrolyzed-protein trial: 5/10 owners had been offered such a diet and declined it, 4/10 had never been offered one, and 1/10 could not recall. Available detail on prior diets is given in supplementary table. In this small, uncontrolled, open-label pilot cohort, exclusive feeding of the test diet was associated with a large reduction in CIBDAI and with weight gain. The design cannot establish the efficacy of herring hydrolysate, the relevance of peptide molecular size or superiority over other hydrolyzed or elimination diets, and it does not support a recommendation to use this formulation before immunosuppressive therapy. Randomized, blinded, comparator-controlled studies with predefined primary endpoints are required.",
-      "categories": [
-        "internalMedicine"
       ]
     },
     {
@@ -1421,19 +1472,6 @@
       ]
     },
     {
-      "pmid": "43035787",
-      "title": "Technique and short-term outcomes associated with a minimally invasive endoscopically assisted thoracolumbar hemilaminectomy in 40 dogs.",
-      "journal": "BMC Veterinary Research",
-      "authors": "Rocheleau PJ, Robson A, Bird SD, Domney LN, Holz KA",
-      "date": "2026 11 15",
-      "dateObject": "2026 11 15",
-      "abstract": "To describe the technique and short-term outcomes associated with endoscopically assisted hemilaminectomy. Dogs were included if they had a minimally invasive endoscopic hemilaminectomy due to compressive disc disease with minimum 8-week follow-up. A small surgical approach was performed between the affected dorsal spinous processes and the associated articular facet removed. The remainder of the procedure including bone removal and spinal decompression was performed using endoscopic control. Outcome measures included signalment, weight, body-condition score, duration of signs, and pre- and post-operative physical and neurological examination findings, CT imaging, surgical time and complications. Forty client-owned dogs met the inclusion criteria for the study. Mean surgery time was 57&#xa0;min (range 20-95). There was a significant decrease in neuroscore from pre-intervention (mean 3.14, 95% CI 2.70-3.58) to post-intervention (mean 1.31, 95% CI 0.83-1.79), mean difference = -1.83, 95% CI -1.40 to -2.26. The average length of hospitalization following surgery was on average 1.9 days (IQR 1.75). Five dogs experienced post-operative complications. Post-operative CTs revealed no visible residual disc material in any patient, which was consistent with endoscopic findings. Body condition score had no effect on any outcome measures. The technique described here was safe and effective and allowed for good visualization and access to the spinal canal. Most complications were manageable and within commonly accepted limits. Endoscopically assisted hemilaminectomy can be performed effectively with commonly available instrumentation and may be considered to minimize surgical trauma.",
-      "categories": [
-        "surgery",
-        "neurology"
-      ]
-    },
-    {
       "pmid": "43033402",
       "title": "Untargeted Plasma Metabolomics Reveals Metabolic Alterations Associated With Idiopathic Epilepsy in Dogs.",
       "journal": "Veterinary Medicine and Science",
@@ -1493,18 +1531,6 @@
       "abstract": "In dachshunds, the number of calcified discs (K-number [KN]) is one heritable determinant of the risk of intervertebral disc disease and is used for breeding selection in some countries; however, there are no prior reports of offspring KN outcomes or the effect of KN selection on size of the effective breeding population (Ne). To determine whether progressively limiting breeding eligibility to dogs with lower KNs would: (1) improve offspring KN outcomes and (2) reduce the effective population size of the breeding population below a threshold that risks genetic bottleneck. Danish dachshunds (n&#xa0;=&#xa0;2120) with KN recorded to a public database from 1993 to 2024. This retrospective study analyzed KN records from 2120 dogs screened between 1990 and 2024. Associations between parental KN and offspring KN phenotype were evaluated using parent-offspring regression and cumulative-link ordinal models. Worse offspring KN was predicted by both worse sire (P&#xa0;=&#xa0;4.8&#xa0;&#xd7;&#xa0;10-6; odds ratio [OR] 1.3; 95% CI, 1.16-1.45) and dam (P&#xa0;=&#xa0;3.3&#xa0;&#xd7;&#xa0;10-5; OR 1.3; 95% CI, 1.13-1.40) KN. Increasingly stringent parental KN selection was associated with improved offspring KN distributions, with predicted next-generation mean KN decreasing from 2.26 under K&#xa0;&#x2264;&#xa0;4 selection to 1.54 under K0 selection. However, more stringent selection reduced effective breeding population size below thresholds associated with genetic bottleneck risk (eg, standard wirehaired: Ne&#xa0;=&#xa0;179 under K&#xa0;&#x2264;&#xa0;4 vs Ne&#xa0;=&#xa0;52 under K0). Increasingly stringent limitation of parent KN was associated with lower-KN offspring groups but also decreased effective population size, highlighting the need to balance disease-risk reduction against preservation of genetic diversity. Intervertebral disc disease (IVDD) is a common health problem in dachshunds. We evaluated a Danish breeding program designed to reduce IVDD prevalence in dachshunds by selecting breeding dogs based on their K-number (KN), which is the number of calcified discs visible on radiographs. K-number is inherited and associated with a dog&#x2019;s risk of IVDD. Compared with FGF4L2 (CDDY)-based selection, KN-based selection might be preferable because it better reflects overall inherited IVDD risk in a disease influenced by multiple genes. We found that parent KN was a predictor of offspring KN. The heritability of KN supports its use in selective breeding, and dogs produced through the program had improved KN scores corresponding to an estimated 19% reduction in IVDD prevalence. Stricter breeding restrictions resulted in better offspring KNs but also reduced the size of the eligible breeding population. For most dachshund varieties, stringent restrictions reduced breeding populations to levels that risk loss of genetic diversity. Although KN-based selection is currently limited by the number of scored breeding dogs, mandatory KN screening of all dachshunds used for breeding in Denmark as of 2026 might increase the effective breeding population sizes.",
       "categories": [
         "neurology"
-      ]
-    },
-    {
-      "pmid": "43021241",
-      "title": "Distribution and viral load of canine respiratory coronavirus in naturally infected dogs: evidence from clinical sampling sites and tissue detection.",
-      "journal": "BMC Veterinary Research",
-      "authors": "Poonsin P, Zahro AN, Wiwatvisawakorn V, Punyathi P, Lacharoje S, Lean FZX, Piewbang C, Techangamsuwan S",
-      "date": "2026 11 13",
-      "dateObject": "2026 11 13",
-      "abstract": "Canine respiratory coronavirus (CRCoV) is a respiratory pathogen associated with the canine infectious respiratory disease complex (CIRDC). Although CRCoV is primarily considered a respiratory virus, its distribution beyond the respiratory tract remains poorly understood. This study investigated the prevalence, anatomical distribution, viral loads, and tissue localization of CRCoV in naturally infected dogs using both antemortem and postmortem samples. A total of 267 dogs were sampled using nasal (NS), oropharyngeal (OS), and rectal swabs (RS). CRCoV RNA was detected in 10.49% of dogs tested by reverse transcription quantitative PCR (RT-qPCR), and viral loads were quantified using reverse transcription digital PCR (RT-dPCR). CRCoV RNA was detected across all sampling routes, with significantly higher viral loads in NS than in OS (p&#x2009;<&#x2009;0.001) and RS (p&#x2009;<&#x2009;0.001), and higher viral loads in OS than in RS (p&#x2009;<&#x2009;0.01). Longitudinal sampling demonstrated that viral RNA became undetectable within one week in most dogs; however, viral shedding persisted in one severely ill dog that subsequently died. In postmortem samples, CRCoV RNA was detected in both respiratory and extra-respiratory tissues, and was successfully localized within the mesenteric lymph node by in situ hybridization, consistent with possible extra-respiratory detection. These findings provide new insight into the tissue distribution of CRCoV in naturally infected dogs, demonstrating a predominance in the respiratory tract while suggesting possible extra-respiratory detection. Further studies are needed to determine the biological significance of these findings and to confirm whether CRCoV undergoes systemic dissemination or active replication beyond the respiratory tract.",
-      "categories": [
-        "internalMedicine"
       ]
     },
     {
@@ -3107,34 +3133,6 @@
       "abstract": "A domestic longhair cat in Australia was referred to an ophthalmology service with the complaint of lens opacity. An incipient cataract was diagnosed in the right eye and an intumescent cataract with an equatorial lens capsule rupture in the left eye. The patient was being treated for diabetes mellitus, and previous concerns for the eyes had included conjunctivitis and left-sided periocular swelling and epiphora. Systemic work-up performed over the 7 months before ophthalmic referral included complete blood counts, biochemistry, serology (feline immunodeficiency virus, feline leukaemia virus, toxoplasmosis, cryptococcosis), thoracic radiographs, and ocular ultrasound and electroretinography performed before phacoemulsification. The patient did not have evidence of active uveitis at the initial ophthalmological examination, and historical serology excluded some common infectious causes of uveitis. The cataracts were treated successfully by phacoemulsification in both eyes, restoring vision. However, an intraocular lens was implanted only in the right eye, as the pre-existing lens capsule tear in the left eye precluded intraocular lens placement. Based on the medical history and clinical presentation, diabetes mellitus was suspected to be the cause of the cataracts. Intumescent cataracts are reported in humans and dogs but have rarely been reported in domestic cats. Nonetheless, the intumescent cataract in this patient had similar characteristics to those in diabetic canine cataracts.",
       "categories": [
         "internalMedicine"
-      ]
-    },
-    {
-      "pmid": "42542763",
-      "title": "Malignant nerve sheath tumor infiltrating the epididymis of an inguinal cryptorchid testis in a domestic shorthair cat.",
-      "journal": "JFMS Open Reports",
-      "authors": "Novotny L, Ceeova N, Misik J, Dobromylskyj MJ",
-      "date": "2026 08 02",
-      "dateObject": "2026 08 02",
-      "abstract": "An 8-year-old, male domestic shorthair cat presented with a firm mass in the right inguinal region. Microscopic evaluation of the surgically excised mass revealed a soft tissue sarcoma (STS), with features most consistent with a malignant nerve sheath tumor (MNST), infiltrating the epididymis of an atrophic intra-inguinal cryptorchid testis. The tumor showed classical Antoni A and B patterns on histopathology, with spindle cells arranged in short interlacing fascicles, and a mitotic count of 14 per 10 high-power fields, supportive of a malignant form. Immunohistochemistry revealed positive labeling of the neoplastic cells for the markers S-100 and vimentin, while labeling for glial fibrillary acidic protein was negative; these findings supported the diagnosis of MNST. Nerve sheath tumors (NSTs) in cats are not uncommon neoplasms, typically arising from cutaneous or subcutaneous nerves of the head, neck or limbs. NSTs arising from visceral sites appear relatively rare, and there are no previously published reports describing such a tumor associated with a cryptorchid testis. This case expands the documented anatomical distribution of feline NSTs and underlines the fact that they may occur at visceral sites as well as within the skin and subcutis. It also highlights the need to include NST in the list of tumors that may arise within or be associated with the testes, cryptorchid or otherwise, and to consider neoplasia arising within a cryptorchid testis as a potential differential for an inguinal swelling in an intact male cat. A nerve tumor affecting a retained testicle in a cat We describe a case of a malignant tumor in a cat that originated from the cells surrounding nerves. The tumor was found in an unusual location &#x2013; associated with a retained testicle located in the inguinal (groin) region. An 8-year-old male cat was presented to a clinic because of a firm swelling in the groin area. Surgery was performed to remove the mass, which was initially suspected to be an abnormal retained testicle. Histopathological examination revealed that the mass was a malignant peripheral nerve sheath tumor infiltrating adjacent structures, including the epididymis. Tumors of this type have been reported in cats, but they are usually located in the skin or subcutaneous tissues. To our knowledge, association with a retained inguinal cryptorchid testis has not been previously described. This case highlights two important points. First, peripheral nerve sheath tumors in cats may occur in unusual internal locations and should not be considered exclusively cutaneous tumors. Second, when a male cat presents with inguinal swelling &#x2013; particularly in association with cryptorchidism &#x2013; neoplasia should be included among the differential diagnoses.",
-      "categories": [
-        "oncology",
-        "surgery",
-        "dermatology"
-      ]
-    },
-    {
-      "pmid": "42523885",
-      "title": "Pericardial hemangiosarcoma in a cat.",
-      "journal": "JFMS Open Reports",
-      "authors": "Chavez LD, Menciotti G, Diab S",
-      "date": "2026 07 29",
-      "dateObject": "2026 07 29",
-      "abstract": "A 5-year-old, male castrated cat was presented with lethargy, tachypnea, and pleural and pericardial effusion. Echocardiographic assessment revealed an irregular hyperechoic structure that occupied a large portion of the thoracic cavity, expanding from the pericardium and surrounding the heart. Postmortem evaluation, histopathology and immunohistochemistry for factor VIII-related antigen confirmed the diagnosis of pericardial and splenic hemangiosarcoma. This case report highlights that hemangiosarcoma, despite being rarely reported, should be considered as a differential for pericardial neoplasms in cats. Pericardial cancer in a cat A 5-year-old cat was brought to the clinic because of fast breathing, fluid buildup around the lungs and heart, and low energy. An ultrasound of the chest showed a large, irregular mass taking up much of the space around the heart. After the cat died, examination of the tissues confirmed that the mass was a type of cancer called hemangiosarcoma, which was affecting both the sac around the heart and the spleen. This case shows that, although rare, hemangiosarcoma should be considered as a possible cause of tumors involving the sac around the heart in cats.",
-      "categories": [
-        "cardiology",
-        "internalMedicine",
-        "oncology"
       ]
     },
     {
