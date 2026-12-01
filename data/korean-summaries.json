@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T02:43:53.650Z",
+  "updated_at": "2026-12-01T09:57:26.177Z",
   "summaries": {
     "41759291": {
       "brief_summary": "개에서 요로 증상으로 방문한 환자의 소변을 대상으로, 임상 수의 진료실에서 요중 세균 배양을 직접 도말·배양하는 기법을 시연한 연구이다. 멸균 1-µL 접종 루프로 혈액한천(5% sheep's blood)과 MacConkey 한천 이중배지에 도말한 뒤 35–37°C에서 16–24시간 배양하여 성장 여부를 확인했고, 전체의 대다수(70–80%)는 무성장이었다. 임상적 의의는 비용 효율적인 스크리닝으로서 음성 샘플에 대해 외부 참조실험실 의뢰를 줄여 항생제 관리(antimicrobial stewardship)와 클라이언트 자원 활용을 촉진한다는 것이다.",
@@ -9671,6 +9671,22 @@
       "title": "Magnetic resonance imaging findings in dogs presenting with paroxysmal dyskinesia and a normal neurological examination.",
       "journal": "Frontiers in Veterinary Science",
       "generated_at": "2026-11-29T02:06:11.710Z",
+      "model": "gpt-5-mini"
+    },
+    "43108407": {
+      "brief_summary": "후향적 기술 연구로 위장 증상을 보인 고양이 31마리를 대상으로 수정된 Boston Bowel Preparation Scale(BBPS)을 이용해 대장 세척 효과를 평가했다. 24시간 금식 후 마취하에 시술 직전 단회 관장을 시행한 결과, 중앙값 총 BBPS는 6였고 74% (23/31)가 총점 ≥5를 기록했다. 상승 결장이 가장 준비 상태가 나빴으며(0점 7마리, 23%) 연구진은 이 간단한 준비법이 다수의 고양이에서 진단용 대장내시경에 적절한 세척을 제공한다고 결론지었다.",
+      "detailed_summary": "연구는 후향적 기술 연구로, 모든 세 구간(하행, 횡행, 상행)의 비디오 기록이 완전한 고양이 31마리를 포함했다. 준비법은 24시간 금식 후 마취하에 시술 직전에 단회 관장을 시행하는 것이었고, 대장 세척 평가는 수정된 Boston Bowel Preparation Scale(BBPS)을 사용해 각 구간을 0~3점으로 평가해 총점 0~9로 산정했다. 중앙값 총 BBPS는 6이었으며 74% (23/31)가 총점 ≥5, 최대점(9점)을 받은 고양이는 5마리(16%)였다; 반면 총점 <4는 2마리(6%)에 불과했다. 구간별로는 상행 결장이 가장 불량해 7마리(23%)가 0점을 받았고, 횡행 3마리(10%), 하행 1마리(3%)가 0점을 받았다. 임상 증상으로는 상부 위장관 증상이 23마리(74%), 하부 증상이 8마리(26%)로 보고되었다. 저자들은 이 단순화된 준비 프로토콜이 대부분의 고양이에서 진단용 대장내시경에 적절한 세척을 제공한다고 보고하며, 이를 통해 수의사들이 고양이에서 대장내시경을 더 쉽게 시행할 수 있을 것으로 제시했다.",
+      "title": "EXPRESS: Assessment of Colonic Preparation Efficacy in Cats Undergoing Colonoscopy using the Boston Bowel Preparation Scale.",
+      "journal": "Journal of Feline Medicine and Surgery",
+      "generated_at": "2026-12-01T09:57:26.157Z",
+      "model": "gpt-5-mini"
+    },
+    "43110215": {
+      "brief_summary": "5개월령 American Bully에서 간헐적 발작과 보행실조 등 신경증상이 진행되어 입원한 증례보고이다. 항생제, 완하제, 항경련제, 벤조디아제핀 및 NMDA 수용체 길항제 등 다수의 치료에 불응하여 5일 만에 안락사되었다. 부검에서 뇌·신장·간의 화농성 육아종과 갈색 균사체가 관찰되었고, 배양 및 분자검사로 Cladophialophora bantiana에 의한 전신성 phaeohyphomycosis가 확인되었으며 뇌에서는 동반된 것으로 추정되는 necrotizing meningoencephalitis (NME) 병변이 우세했다.",
+      "detailed_summary": "단일 증례보고로, 5개월령 American Bully 한 마리가 3개월령부터 시작된 발작이 점차 악화되어 간헐적 발작, 비보행성 사지마비와 혼미 상태로 내원하였다. 임상검사로는 혈액학·생화학 검사 및 복부 초음파에서 진단적 소견을 얻지 못했다. 입원 중 항미생제(antimicrobial therapy), 완하제(laxatives), 항경련제(anticonvulsants), 벤조디아제핀(benzodiazepines) 및 NMDA 수용체 길항제(NMDA receptor antagonists) 등을 포함한 치료에 반응하지 않아 임상 악화 및 치료 불응으로 5일 만에 안락사되었다. 부검 및 조직학적 검사에서 뇌·신장·간에 pyogranuloma와 갈색 균사체가 관찰되었고, 뇌에서는 감염원 확인 없이 피질성의 necrotizing meningoencephalitis (NME) 병변이 우세하였다. 진균배양과 분자 분석으로 데마티아세우스(흑색곰팡이) 계열의 균주가 분리되어 Cladophialophora bantiana로 동정되었으며, 이를 바탕으로 전신성 phaeohyphomycosis로 보고되었다. 본 연구는 단일 증례이므로 일반화할 수 없으며, 기술된 소견은 해당 증례의 사실관계에 한정된다.",
+      "title": "Cerebral and systemic phaeohyphomycosis in a dog with presumed concurrent necrotizing meningoencephalitis.",
+      "journal": "Topics in Companion Animal Medicine",
+      "generated_at": "2026-12-01T09:57:06.334Z",
       "model": "gpt-5-mini"
     }
   }
