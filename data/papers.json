@@ -1,6 +1,164 @@
 {
-  "updated_at": "2026-12-02T16:48:44.045Z",
+  "updated_at": "2026-12-03T21:00:11.986Z",
   "papers": [
+    {
+      "pmid": "43130369",
+      "title": "Association of baseline neutrophil-to-lymphocyte ratio with survival in dogs with azotemic chronic kidney disease.",
+      "journal": "Journal of Veterinary Internal Medicine",
+      "authors": "Lee JY, Kim JK, Park JH, Hong YJ, Kim SH, Ryu MO, Seo KW",
+      "date": "2026 12 03",
+      "dateObject": "2026 12 03",
+      "abstract": "Neutrophil-to-lymphocyte ratio (NLR), a CBC-derived inflammatory index, is associated with survival in humans with chronic kidney disease (CKD), but its prognostic value in dogs is unknown. To determine whether baseline NLR is independently associated with shorter survival and stratifies prognosis within International Renal Interest Society (IRIS) stages in dogs with CKD. Two hundred one client-owned dogs with CKD (IRIS stage 2, n&#xa0;=&#xa0;91; stage 3, n&#xa0;=&#xa0;74; stage 4, n&#xa0;=&#xa0;36) and 30 healthy dogs. Multicenter retrospective cohort study (2021-2024). Log&#x2082;-transformed NLR was evaluated in Cox proportional hazards models adjusted for IRIS stage, proteinuria, and systemic hypertension. Kaplan-Meier analyses used stage-specific median cutoffs. Median NLR differed across groups (healthy, 2.73; stage 2, 3.72; stage 3, 5.61; stage 4, 6.18; P&#xa0;<&#xa0;.001). Median survival was 601, 179, and 73&#xa0;days for stages 2, 3, and 4. NLR was independently associated with shorter survival (hazard ratio per doubling, 2.07; 95% CI, 1.65-2.61; P&#xa0;<&#xa0;.001). Dogs above the median NLR within each stage had shorter survival (stage 2, 450 vs 789&#xa0;days, P&#xa0;<&#xa0;.001; stage 3, 127 vs 219&#xa0;days, P&#xa0;=&#xa0;.005; stage 4, 45 vs 85&#xa0;days, P&#xa0;=&#xa0;.02). These associations persisted after adjustment for hematocrit, serum phosphorus, or both. Baseline NLR was independently associated with survival and stratified prognosis within IRIS stages in dogs with CKD. As a CBC-derived index, NLR may serve as an adjunctive prognostic marker.",
+      "categories": [
+        "internalMedicine"
+      ]
+    },
+    {
+      "pmid": "43129722",
+      "title": "Canine cognitive dysfunction: an updated review of mechanisms, biomarkers, and clinical management.",
+      "journal": "Frontiers in Veterinary Science",
+      "authors": "Yuxiang Y, Zhou S, Suxiong L, Pengpeng W, Fuxiao X, Min Y, Chengwu L",
+      "date": "2026 12 03",
+      "dateObject": "2026 12 03",
+      "abstract": "Canine cognitive dysfunction (CCD) is a common age-associated neurodegenerative disorder characterized by progressive changes in memory, learning, spatial orientation, social interaction, and awareness, with adverse consequences for canine welfare and caregiver quality of life. In addition to its clinical importance in veterinary medicine, CCD shares several behavioral and neuropathological features with Alzheimer's disease (AD), making affected dogs a valuable comparative model of human brain aging. This review summarizes current evidence on the epidemiology, clinical presentation, diagnosis, pathogenesis, prevention, and management of CCD and discusses both its clinical relevance and its value in comparative neurodegenerative research.",
+      "categories": [
+        "neurology"
+      ]
+    },
+    {
+      "pmid": "43129702",
+      "title": "Effect of a core conditioning program on lumbar paraspinal muscle area, density, pain and functional scores in Military Working Dogs with lumbosacral pain.",
+      "journal": "Frontiers in Veterinary Science",
+      "authors": "Henderson A, Hecht S, Millis D, Best E, Majoy S, Drum M",
+      "date": "2026 12 03",
+      "dateObject": "2026 12 03",
+      "abstract": "Lumbosacral pain and stenosis are common causes of retirement from duty for Military Working Dogs (MWDs). Humans with chronic low back pain demonstrate paraspinal muscle asymmetry, pain and dysfunction that often improve in response to an exercise program. This exploratory pilot study investigated whether MWDs with mild lumbosacral pain have decreased lumbar paraspinal muscle area, symmetry, and density, as well as increased pain and dysfunction compared to control dogs. Additionally, response of pain and dysfunction to an exercise program was assessed. Visual Analog Scale (VAS) scores for lumbosacral pain, functional questionnaire scores, and computed tomography images were evaluated for eight MWDs with lumbosacral pain along with eight control dogs. Mean muscle-to-vertebral ratio cross-sectional area (CSA), symmetry and density were determined for five lumbar paraspinal muscles bilaterally at the L5, L6 and L7 caudal endplates. Following initial evaluation, four dogs with lumbosacral pain rested and four dogs completed an eight-week core stabilizing exercise program. Repeated assessments of lumbosacral pain, dysfunction and muscle parameters for dogs with lumbosacral pain were made at the conclusion of the exercise program. MWDs with mild lumbosacral pain and dysfunction had significantly smaller CSA ( p &#x202f;=&#x202f;.016, 95% CI [-&#x221e;,-0.015]), less symmetry ( p &#x202f;=&#x202f;.00047, 95% CI [3.129, &#x221e;]) and less density ( p &#x202f;=&#x202f;.03, 95% CI [-&#x221e;,-1.23]) for multifidus lumborum, with other muscle groups showing less consistent results. After completion of the exercise program, multifidus lumborum muscle CSA increased ( p &#x202f;=&#x202f;0.047, 95% CI [0.0007,0.075]), symmetry improved (p = 0.003, 95% CI [-6.85,-2.45]) and density improved ( p &#x202f;=&#x202f;34 0.048, 95% CI [0.017,2.837]). Functional assessment scores improved by 57% in dogs that exercised ( p &#x202f;=&#x202f;.031, 95% CI [-14.16,-1.34]), and by 6% in dogs that rested. Pain and functional changes between groups were not statistically significant. MWDs with mild lumbosacral pain and dysfunction had significantly smaller area, symmetry and density for the multifidus lumborum and tolerated an 8-week core strengthening program. There is initial evidence suggesting that core exercise may improve functional performance and muscle mass characteristics in this population; however, larger controlled studies using validated scoring systems will be required to further evaluate these preliminary findings.",
+      "categories": []
+    },
+    {
+      "pmid": "43129643",
+      "title": "Time to onset differs according to the cause of neurological deterioration after thoracolumbar hemilaminectomy for intervertebral disc extrusion in dogs (65 dogs).",
+      "journal": "Frontiers in Veterinary Science",
+      "authors": "Patel AR, Crawford AH, Cardy TJA",
+      "date": "2026 12 03",
+      "dateObject": "2026 12 03",
+      "abstract": "The aim of this study was to characterise the clinical presentation and outcomes of surgically treated dogs experiencing post-operative neurological deterioration within 90 days of hemilaminectomy for thoracolumbar intervertebral disc extrusion. Medical records from two small animal referral hospitals between 2007 and 2024 were retrospectively reviewed. Dogs that experienced post-operative neurological deterioration within 90 days of the initial hemilaminectomy, and underwent repeat MRI followed by a second surgery, were included. Outcomes were considered positive if dogs had a stable or improved neurological grade following the second surgery. Sixty-five dogs met the inclusion criteria. Four main causes of post-operative neurological deterioration were identified: extrusion of nucleus pulposus at the site of the original intervertebral disc extrusion ( n = 24), extrusion of nucleus pulposus at an immediately adjacent intervertebral disc ( n = 20), extrusion of nucleus pulposus at a non-adjacent intervertebral disc ( n = 11), and haematoma at the site of the original surgery ( n = 10). The median time between presentations differed significantly between causes ( p < 0.0001), being shortest for haematoma (median = 2 days), followed by extrusion at the original disc (median = 8 days), non-adjacent disc (median= 31 days), and adjacent disc (median = 55 days). Dogs with a haematoma were heavier (median body weight, 13.7 kg) than dogs with adjacent or non-adjacent disc extrusion. Following the second surgery, 92% of dogs had a stable or improved neurological grade at discharge, and 48% were ambulatory. These findings provide clinically relevant information to identify potential causes, support prognosis, and guide treatment decisions for dogs with post-operative neurological deterioration following hemilaminectomy.",
+      "categories": [
+        "surgery",
+        "neurology"
+      ]
+    },
+    {
+      "pmid": "43128563",
+      "title": "Clinical differentiation of histopathological subtypes of non-infectious meningoencephalitis in dogs.",
+      "journal": "Frontiers in Veterinary Science",
+      "authors": "Nessler JN, Vernau KM, Spohn F, Kschonek JD, Toedebusch CM, P&#xfc;ckler KV, McLarty E, Vernau W, Dupanloup AM, Knipe MF, Woolard KD, Beineke A, Dickinson PJ",
+      "date": "2026 12 03",
+      "dateObject": "2026 12 03",
+      "abstract": "Non-infectious meningoencephalitis or meningoencephalomyelitis (NIME) comprises a heterogeneous group of inflammatory central nervous system (CNS) diseases in dogs. Its two most common histopathological subtypes, granulomatous meningoencephalitis (GME) and necrotizing encephalitis (NE), may differ clinically but are difficult to distinguish ante mortem. Identifying clinical markers of subtypes may improve case classification for studies. In this multicenter retrospective study, 196 dogs with histopathologically confirmed NIME, magnetic resonance imaging (MRI) of the CNS, and neurological examination were included. Signalment, history, clinical findings, MRI characteristics, and cerebrospinal fluid (CSF) parameters were analyzed for dogs with GME, NE, and other NIME. Of all dogs included, 37% of dogs had GME, 34% of dogs had NE, 29% of dogs had other NIME (25/57 nonspecific lymphoplasmacytic meningoencephalomyelitis, 8/57 sterile neutrophilic meningoencephalitis, 7/57 vasculitis-associated meningoencephalitis, 1/57 eosinophilic meningoencephalitis, 10/57 undetermined on histopathology, 6/57 other sterile meningoencephalitis). CSF leukocyte counts were higher in dogs with GME. A cut-off of 208 leukocytes/&#x3bc;l for detecting GME yields a sensitivity of 46.4% and a specificity of 78.5%. Several breeds were associated with NE. Discrimination of dogs with NE from dogs with GME or other NIME significantly improved ( p &#x202f;=&#x202f;0.024) by using a combination of body weight, clinical signs of forebrain disease and MRI findings (hypointense lesions on fluid-attenuated inversion recovery images and involvement of the cerebellum, brainstem and/or spinal cord; AUC 0.823; 95% CI 0.746-0.900) compared to using body weight alone (AUC 0.710; 95% CI 0.616-0.804). No dog in which CSF was analyzed had concurrently normal MRI and CSF findings. Predominant CSF cell type did not reliably correspond to the histopathological inflammatory subtype. NE appears mainly distinguishable from GME and other NIME by signalment, clinical signs, and MRI lesion characteristics. Although overlap remains, combinations of signalment, routine clinical, and MRI parameters may help estimate the underlying NIME subtype when histopathology is unavailable. As no NIME cases had both normal MRI and CSF findings, their concurrence should prompt reconsideration of the diagnosis.",
+      "categories": [
+        "internalMedicine",
+        "neurology"
+      ]
+    },
+    {
+      "pmid": "43128470",
+      "title": "Diagnostic accuracy and inter-observer variability of cardiac and left atrial radiographic measurements in cats with and without cardiomyopathies.",
+      "journal": "Frontiers in Veterinary Science",
+      "authors": "Valente C, Mastromattei N, Guglielmini C, Poser H, Banzato T, Chiavegato D, Venturini R, Contiero B, Zotti A",
+      "date": "2026 12 03",
+      "dateObject": "2026 12 03",
+      "abstract": "Radiographic assessment of cardiac size and left atrial enlargement (LAE) can be challenging in cats with suspected heart disease. Several radiographic indices, including vertebral heart size (VHS) and left atrial-specific indices, such as left atrial vertebral heart size (LA-VHS), vertebral left atrial size (VLAS), and radiographic left atrial dimension (RLAD), have been proposed to assess LAE. However, their reproducibility, repeatability and diagnostic accuracy in cats have not been fully established. The aims of this study were to evaluate the inter-observer reliability, agreement and intra-observer repeatability of VHS, LA-VHS, VLAS, and RLAD in cats and to assess their diagnostic accuracy for identifying moderate-to-severe LAE. In this retrospective, multicenter study, right lateral thoracic radiographs of cats of any age, sex, or body weight were retrieved from the medical databases of two institutions. Only cats that underwent radiographic and echocardiographic examinations during the same clinical evaluation were included. Echocardiography was used to diagnose feline cardiomyopathies (FCMPs) and grade the severity of LAE. A total of 86 cats were included, comprising 33 cardiologically healthy controls and 53 cats with FCMPs. Of these, 33 cats (38.4%) had no LAE, 12 (13.9 %) had mild LAE, 6 (7%) had moderate LAE, and 35 (40.7%) had severe LAE. Each radiograph was independently evaluated by three observers with different levels of clinical expertise in veterinary radiology and cardiology. Inter-observer reliability, intra-observer repeatability and agreement of the radiographic measurements, correlations between radiographic indices and echocardiographic assessment of LAE, and their diagnostic accuracy for detecting moderate-to-severe LAE were evaluated. All radiographic indices showed good-to-excellent inter-observer reliability, with intraclass correlation coefficients (ICCs) ranging from 0.85 to 0.97 and median coefficients of variation (CVs) ranging from 3% to 11%. Intra-observer repeatability was generally good to excellent, with ICCs ranging from 0.70 to 0.99 and median CVs ranging from 0.7% to 9.3%. However, significant differences in VHS and RLAD measurements were observed among observers (both p < 0.001). Diagnostic accuracy for detecting moderate-to-severe LAE was consistent across observers, with areas under the curve ranging from 0.73 to 0.83. The VHS, LA-VHS, VLAS and RLAD showed moderate-to-good diagnostic accuracy in cats. These indices may therefore serve as useful supportive tools for screening and initial clinical assessment when LAE or underlying cardiac disease is suspected, although their diagnostic accuracy remains insufficient for use as stand-alone diagnostic tests in clinical practice.",
+      "categories": [
+        "cardiology"
+      ]
+    },
+    {
+      "pmid": "43128341",
+      "title": "Computed tomography findings in dogs with acute oropharyngeal stick injuries: 30 cases (2010-2020).",
+      "journal": "Frontiers in Veterinary Science",
+      "authors": "Cheung AWY, Kilduff-Taylor A, Baines E, Baines SJ",
+      "date": "2026 12 03",
+      "dateObject": "2026 12 03",
+      "abstract": "Oropharyngeal stick injuries (OSI) occur when dogs retrieve, carry, or chew wooden sticks, frequently leading to oropharyngeal, cervical, and less commonly thoracic and abdominal lesions. Accurately identifying diagnostic imaging features associated with acute stick injuries is crucial for guiding clinical treatment plans and improving patient outcomes. This study aimed to describe the computed tomography (CT) imaging features of acute OSIs in a cohort of dogs. A retrospective study including the medical records and CT studies of 30 dogs presenting with acute stick injuries of less than 7 days' duration. The CT imaging findings were documented descriptively, and the identification of stick foreign material was compared to subsequent intraoral exploration, endoscopic or surgical findings. Unclear CT findings were classified as CT-negative when calculating diagnostic performance. CT identified wooden foreign material in 9 of 30 dogs (30.0%). The most common associated secondary imaging features included lymph node enlargement ( n = 27, 90.0%), cervical emphysema ( n = 26, 86.7%), pneumomediastinum ( n = 14, 46.7%), and contrast enhancement of the penetrating injury tract ( n = 13, 43.3%). Three dogs (10.0%) with no distinct wooden foreign material fragments visible on CT displayed mineral-attenuating foci along the tract. Intraoral exploration, endoscopy or surgery subsequently confirmed these as retained wooden fragments. One further dog with a 15 mm length stick was CT-negative. These four dogs were classified as \"false negatives.\" Post-contrast images improved detection of stick material when compared to pre-contrast images only. Overall, CT sensitivity and specificity for detecting wooden foreign bodies in acute cases were 69.2% (95% CI 38.6-90.9%) and 100.0% (95% CI 80.5-100.0%), respectively; positive and negative predictive values were 100.0% and 81.0%. A positive Hounsfield unit (HU) attenuation value (>0 HU) along a suspected injury tract was associated with small stick fragments (< 20 mm) or mineral-attenuating foci ( n = 12; Fisher's exact test, p = 0.015). CT had moderate sensitivity (69.2%) and high specificity (100.0%) for wooden foreign material in acute OSI, so a negative or unclear CT does not exclude retained wood. Acquiring pre- and post-contrast series and reviewing images with wide lung and standard bone windows may improve detection and provide anatomical mapping to aid endoscopic or surgical retrieval.",
+      "categories": [
+        "surgery"
+      ]
+    },
+    {
+      "pmid": "43127487",
+      "title": "Comparison of three immunoassays for measurement of feline insulin concentrations and investigation of the stability of feline insulin in EDTA plasma.",
+      "journal": "BMC Veterinary Research",
+      "authors": "Stahl AE, Rieder J, Packeiser EM, Volk HA, Schnelten T, Schmicke M",
+      "date": "2026 12 03",
+      "dateObject": "2026 12 03",
+      "abstract": "For the safe use of SGLT-2 inhibitors as monotherapy in diabetic cats, an assessment of endogenous insulin production would be beneficial, however, no assay is currently established. Since the insulin molecule differs only slightly between species, some assays can be used across species. This study aimed to identify the most suitable assay among three ELISAs developed for different species (human, equine, feline) and to assess the stability of feline insulin in EDTA plasma. Leftover EDTA-plasma samples from fasted cats with no suspicion of insulin abnormalities were measured with all assays and reference ranges calculated. The assay results were compared using Spearman correlation, Kendall's tau b rank correlation, Deming regression and ranked difference plots. Intra-assay precision, accuracy, linearity upon dilution, and lower limit of quantification (LLOQ) were evaluated. Stability was tested over four freeze-thaw cycles and at room temperature for up to 48&#xa0;h with the human assay. The human assay-range matched the study population (LLOQ: 0.9 pmol/L, quantifying 75/77 samples). In contrast, 44/77 and 51/77 samples were below the LLOQ of the equine (13.8 pmol/L) and feline ELISA (8.6 pmol/L). The Spearman correlation and Kendall's tau b regression showed a significant correlation and consistency between the human and the equine assay (Spearman r&#x2009;=&#x2009;0.75, p&#x2009;<&#x2009;0.001, Kendall's tau&#x2009;=&#x2009;0.58, p&#x2009;<&#x2009;0.0001). No significant agreement was found between the human and the feline assay (Spearman r&#x2009;=&#x2009;0.16, p&#x2009;=&#x2009;0.16, Kendall's tau&#x2009;=&#x2009;0.11, p&#x2009;=&#x2009;0.20) and between the equine and the feline assay (Spearman r&#x2009;=&#x2009;0.11, p&#x2009;=&#x2009;0.33, Kendall's tau&#x2009;=&#x2009;0.10, p&#x2009;=&#x2009;0.32). In ranked difference plots, marked variability in insulin concentrations was obtained with the different assays. Feline insulin was stable for at least four freeze-thaw cycles and for 36&#xa0;h at room temperature. Overall, the human assay proved the most suitable for basal insulin concentrations in cats without diabetes mellitus due to its low quantification limit. Given the significant variation in results between assays, the use of assay-specific reference intervals is strongly recommended. The stability of feline insulin supports the practical applicability of insulin measurement.",
+      "categories": [
+        "internalMedicine"
+      ]
+    },
+    {
+      "pmid": "43127578",
+      "title": "Cross-sectional serological evidence of Brucella spp. exposure in dogs and occupationally exposed humans in Ghana: implications for a one health approach.",
+      "journal": "BMC Veterinary Research",
+      "authors": "Amemor E, Folitse RD, Faleke OO, Hoerauf A, Parcina M, Ritter M, Burimuah V, Emikpe BO",
+      "date": "2026 12 03",
+      "dateObject": "2026 12 03",
+      "abstract": "Brucellosis is a zoonotic disease of public health concern in Sub-Saharan Africa, including Ghana, where it is reported in livestock. Research on canine brucellosis in Ghana is limited. Due to the risk of Brucella spp. infection via the contact of human beings with dogs and dog reproductive materials. However, no previous documented study has assessed Brucella spp. exposure among companion dogs and dog-exposed human populations in Ghana. A cross-sectional survey was undertaken to collect serological data in the Ashanti and the Greater Accra Regions of Ghana. In this survey, 215 dogs and 117 people who were dog owners, dog breeders, and veterinarians along with veterinary students were selected for the study. Brucella-specific IgG antibodies were detected in sera using the DEMEDITEC Brucella Vet ELISA (Germany), which detects antibodies against smooth Brucella lipopolysaccharide and is not species-specific. Descriptive statistics and binary logistic regression were used to identify risk factors of Brucella seropositivity and the tests were analyzed at the 5% significance level. In our study, the seroprevalence of Brucella spp. was determined to be 7.9% in canines (17/215; 95% CI: 5.0-12.3%) and 7.7% in humans (9/117; 95% CI: 4.1-14.0%). Borderline results (3 dogs, 1.4%; 1 human, 0.9%) were classified as seronegative. No covariate was statistically significant for dog seropositivity, (p&#x2009;>&#x2009;0.05). In humans, the only statistically significant covariate for seropositivity was the handling of pregnant animals (Fisher's exact p&#x2009;=&#x2009;0.020). In our study, the interaction of dogs with other dogs showed a borderline associated with lower odds of seropositivity (aOR&#x2009;=&#x2009;0.24; 95% CI: 0.06-0.95; p&#x2009;=&#x2009;0.050) and participants who handled pregnant animals had significantly lower odds of seropositivity than those who did not, after controlling for profession (aOR&#x2009;=&#x2009;0.18; 95% CI: 0.04-0.78; p&#x2009;=&#x2009;0.0204). Our study is the first to document the serological presence of Brucella spp. in domesticated canines and in humans with dog exposure in Ghana. The similar seroprevalences in the two populations suggest shared exposure at the canine-human interface and further substantiate the need for a cohesive One Health system in Ghana which includes routine serological surveys, compulsory biosafety training, and the inclusion of canine brucellosis in the national zoonotic surveillance programs.",
+      "categories": [
+        "internalMedicine"
+      ]
+    },
+    {
+      "pmid": "43127486",
+      "title": "Epidemiology and temporal trends of gastrointestinal parasites and vector-borne pathogens in golden retriever dogs: an eight-year cohort study.",
+      "journal": "BMC Veterinary Research",
+      "authors": "Idris I, Awosile B, Oladoye M, Adekoya O, Mori HR, Akinkuotu O",
+      "date": "2026 12 03",
+      "dateObject": "2026 12 03",
+      "abstract": "Longitudinal studies evaluating gastrointestinal parasites and vector-borne pathogens in companion dogs are relatively uncommon despite their importance for animal health, veterinary public health, and One Health surveillance. This study investigated the cumulative occurrence, incidence rates, and temporal trends of gastrointestinal parasites and vector-borne pathogens among Golden Retrievers enrolled in the Golden Retriever Lifetime Study (GRLS). A retrospective longitudinal analysis was conducted using publicly available GRLS data collected across eight annual study years (study years 0-7). Following data cleaning and consolidation of duplicate dog-year observations, the final analytical dataset comprised 24,352 unique dog-year observations from 3,044 dogs. Cumulative occurrence and incidence rates per 1,000 dog-years at risk were estimated. Temporal trends were assessed using Mann-Kendall trend tests and Sen's slope estimation. Logistic regression and generalized estimating equation (GEE) models were performed as complementary analyses. Giardia demonstrated the highest cumulative occurrence (9.10%), followed by roundworms (8.21%), coccidia (5.45%), and Lyme disease (4.73%). Lyme disease exhibited the highest incidence rate (4.22 cases per 1,000 dog-years), followed by Giardia (3.31), Anaplasma spp. (3.09), and hookworms (2.97). Significant increasing temporal trends were identified for Giardia, roundworms, Lyme disease, Anaplasma spp. coccidia, hookworms, Ehrlichia. spp., Eimeria, Rocky Mountain spotted fever (RMSF), tapeworms, whipworms, and leptospirosis (all p&#x2009;<&#x2009;0.05). Sensitivity analyses yielded findings consistent with the primary analyses. Multiple pathogens showed increasing detection frequencies during the follow-up period; however, we cannot attribute these increases to genuine epidemiological changes versus aging cohort effects, testing practice changes, or other unmeasured factors. These findings highlight the need for multivariate analyses incorporating demographic and environmental covariates to clarify mechanism.",
+      "categories": [
+        "internalMedicine"
+      ]
+    },
+    {
+      "pmid": "43127589",
+      "title": "Polycythemia vera with unusual complications in a cat.",
+      "journal": "BMC Veterinary Research",
+      "authors": "Jang YT, Cho KY, Cha HW, Kim M, Jeon G, Jeong MB, Kim HJ",
+      "date": "2026 12 03",
+      "dateObject": "2026 12 03",
+      "abstract": "Polycythemia vera (PV) is an uncommon hematologic disorder in cats that typically manifests as erythrocytosis. Cases with concurrent increases in other cell lines such as leukocytes are rarely reported, and vascular complications other than neurologic abnormalities have not been well described. To the best of the authors' knowledge, this is the first report to document ocular and auricular vascular involvement in a cat with PV. A 7-year-old neutered male domestic shorthair cat presented with hematemesis, diarrhea, and episcleral congestion with elevated intraocular pressure (IOP). A complete blood count revealed marked erythrocytosis with leukocytosis. After excluding relative and secondary causes through thorough diagnostic evaluation, PV and glaucoma were diagnosed. Two sequential phlebotomies were performed, and hydroxyurea (15&#xa0;mg/kg PO BID; Hydrine cap., Korea United Pharm, Sejong, Korea) therapy was initiated. The gastrointestinal signs subsequently resolved, and the IOP stabilized with concurrent topical antiglaucoma treatment. A right-sided aural hematoma developed approximately seven months after treatment initiation. As there was no evidence of underlying dermatologic disease or trauma, the lesion was considered a vascular complication related to blood hyperviscosity and endothelial dysfunction; this condition resolved after several drainage procedures and adjustment of the hydroxyurea dosage. Dosage adjustments based on serial hematologic monitoring led to stabilization of the patient's red and white blood cell counts, and the cat remains clinically stable on hydroxyurea with no adverse drug reactions. This case report describes feline PV presenting with atypical manifestations including hematemesis and ocular and auricular vascular involvement. The findings highlight that feline PV may be associated with diverse complications other than neurologic abnormalities and underscore the importance of careful hematologic monitoring during cytoreductive therapy.",
+      "categories": [
+        "internalMedicine",
+        "neurology",
+        "dermatology"
+      ]
+    },
+    {
+      "pmid": "43127463",
+      "title": "Host-derived lactic acid bacteria inhibit multidrug-resistant uropathogenic Escherichia coli in dogs: a genomic and in vitro study.",
+      "journal": "BMC Veterinary Research",
+      "authors": "de Moraes RS, Sonoda LT, de Brito Viana G, de Lima N&#xfa;&#xf1;ez TA, Paschoal NR, da Silva EC, Mogoll&#xf3;n-Garc&#xed;a HD, Ribeiro MG, Possebon FS, Melchert A, Andreatti Filho RL, Okamoto AS, Okamoto PTCG",
+      "date": "2026 12 03",
+      "dateObject": "2026 12 03",
+      "abstract": "Uropathogenic Escherichia coli (UPEC) is the leading cause of bacterial cystitis in dogs, and these infections are commonly linked to intensive antimicrobial use, which promotes the selection of resistant strains. Seeking alternative strategies to reduce antimicrobial pressure in veterinary medicine, this study evaluated the in vitro inhibitory activity of lactic acid bacteria (LAB) isolated from the urogenital tract of six healthy dogs against five UPEC serotypes obtained from dogs with cystitis, using the spot-on-the-lawn (SOTL) assay. All isolates were further characterized by next-generation sequencing (NGS). LAB belonged to the genera Lacticaseibacillus and Enterococcus, comprising L. casei (n&#x2009;=&#x2009;2) and E. faecalis (n&#x2009;=&#x2009;4) isolated from both male and female dogs. The UPEC serotypes identified were O1:H28, O11:H25, O1:H6, O6:H31, and O25:H4, distributed among phylogroups B2 (n&#x2009;=&#x2009;2), F (n&#x2009;=&#x2009;2), and E (n&#x2009;=&#x2009;1). After functional classification of the AMRFinderPlus output, few acquired antimicrobial resistance genes were detected (six in O1:H28, one in O25:H4, and non in the remaining serotypes), most detected genes being virulence-metal/biocides-resistance, or efflux-associated. One L. casei strain and one E. faecalis strain demonstrated strong inhibitory activity against all tested serotypes. Pairwise comparisons revealed significant inhibition (p&#x2009;<&#x2009;0.001), and Pearson's correlation analysis indicated moderate to strong positive associations among several LAB interactions. A significant LAB effect was observed in the linear mixed-effects model (F(5, 60)&#x2009;=&#x2009;154.8, p&#x2009;<&#x2009;0.001), with one L. casei strain exhibiting superior and consistent inhibitory capacity. Overall, canine UPEC isolates displayed genetic heterogeneity, a predominantly virulence-associated gene repertoire with few acquired resistance genes, and potential zoonotic relevance, whereas host-derived LAB, particularly L. casei, showed promising antagonistic activity, supporting their potential as alternative or adjunct approaches for controlling bacterial cystitis pending further mechanistic and in vivo studies.",
+      "categories": [
+        "internalMedicine"
+      ]
+    },
+    {
+      "pmid": "43127455",
+      "title": "SD-OCT diagnosis of optic nerve head drusen and pseudopapilledema associated with advanced chorioretinopathy in a dog: case report.",
+      "journal": "BMC Veterinary Research",
+      "authors": "Zwolska J, Teodorowska W, Kuduk B, Padjasek M, Balicki I",
+      "date": "2026 12 03",
+      "dateObject": "2026 12 03",
+      "abstract": "Unilateral pseudopapilledema and optic nerve head drusen (ONHD) are uncommon findings in dogs and can closely mimic true optic disc edema, which may lead to diagnostic uncertainty and ineffective anti-inflammatory treatment. Spectral-domain optical coherence tomography (SD-OCT) has emerged as a valuable tool for differentiating pseudopapilledema from papilledema by enabling detailed in vivo assessment of the optic nerve head. This case report presents a young mixed-breed dog with suspected retinal detachment and apparent optic disc swelling, in which SD-OCT supported the diagnosis of unilateral pseudopapilledema/ONHD, with advanced chorioretinopathy documented as an additional, case-specific finding. Two complete ophthalmic examinations were performed 10 months apart, including funduscopy and spectral-domain optical coherence tomography (SD-OCT). In addition, electroretinography (ERG) was performed twice, 14 months apart, while ultrasonography (USG) and magnetic resonance imaging (MRI) were each conducted once. Funduscopic evaluation revealed multiple chorioretinal lesions and optic disc elevation with blurred margins. SD-OCT identified hyperreflective drusen within the optic nerve head (ONHD), peripapillary hyperreflective ovoid mass-like structures (PHOMS), and localized retinal thinning. SD-OCT based morphometric analysis revealed retinal thinning, while ERG demonstrated photoreceptor dysfunction. Ocular B-scan ultrasonography demonstrated a well-defined hyperechoic lesion within the optic nerve head of the left eye, consistent with optic nerve head drusen, with no analogous findings in the right eye. MRI showed no evidence of disturbed cerebrospinal fluid flow, and no inflammatory or structural abnormalities were detected within the brain or optic nerves. This is the first canine case in which ONHD was primarily detected and characterized using SD-OCT. The modality enabled precise, non-invasive longitudinal monitoring of structural and morphometric retinal changes, allowed differentiation of ONHD from true optic disc edema and other optic neuropathies. SD-OCT represents a valuable tool for veterinary ophthalmology, particularly in cases of unexplained optic disc elevation.",
+      "categories": [
+        "neurology"
+      ]
+    },
     {
       "pmid": "43121957",
       "title": "Identification of animal suffering in images and videos intended to be entertaining-a comparison between laypeople and veterinary medical students.",
@@ -44,15 +202,15 @@
       ]
     },
     {
-      "pmid": "43120309",
-      "title": "Vaccine type and reproductive status are associated with antibody response and canine distemper infection in shelter dogs: a retrospective cohort study.",
-      "journal": "BMC Veterinary Research",
-      "authors": "Kreisler R, O'Quin J, Cornell H, DeTar L",
+      "pmid": "43123414",
+      "title": "Sonourethrography in the diagnosis of canine prostatic carcinoma: a case report.",
+      "journal": "Veterinary Research Communications",
+      "authors": "Gomes DR, Evangelista GCL, Ercolin ACM, Garcia F, Lima SR, Degiovanni A, Barboza De Nardi A, Dos Santos Vieira Dias V, Pavan LF, Jark PC, Feliciano MAR",
       "date": "2026 12 02",
       "dateObject": "2026 12 02",
-      "abstract": "Canine distemper virus (CDV) outbreaks remain difficult to control in animal shelters, where exposure may occur soon after intake. Field evidence on early vaccine response, infection risk factors, and the value of routine revaccination is limited. Records from 227 dogs tested by PCR and/or serum neutralizing antibody titer during two outbreaks at one large southwestern United States shelter were reviewed. Single-dose seroconversion was compared between modified-live virus (MLV) and recombinant canarypox-vectored (rCV) vaccines in adults with no documented prior vaccination that received a single shelter-vaccine type. PCR positivity was modeled with Firth penalized regression, and day-14 revaccination was evaluated with time-varying Cox and landmark analyses. Of 68 dogs sampled within four days of intake, 36 (53%) had detectable antibodies (&#x2265;&#x2009;1:8). Sterilized dogs and dogs vaccinated before intake most often had a detectable titer. Among adults with no documented vaccination history, 29 of 30 (97%) MLV recipients seroconverted versus 14 of 24 (58%) rCV recipients (OR 14.2, 95% CI 2.3 to 88.1). Among responders, rCV titers were not lower than MLV titers, so the difference was in reliability rather than magnitude of response. Twenty-three dogs tested positive for wild-type CDV (nine in Outbreak 1, 14 in Outbreak 2), all intact. Within the second outbreak, when both vaccine types were in use, recombinant-vaccinated dogs were more likely to test positive (adjusted OR 8.5, 95% CI 1.5 to 48.7), although residual temporal confounding cannot be excluded. Documented pre-intake vaccination was associated with lower positivity (2% versus 13%). Estimated exposure typically occurred 12 to 19 days after intake, and a routine day-14 dose showed no measurable additional benefit after accounting for immortal time bias. In this shelter, a single MLV dose more reliably produced a detectable antibody response than a single rCV dose. The association between rCV exposure and PCR positivity cannot be interpreted causally, because rCV use was temporally clustered with the second outbreak. Documented pre-intake vaccination was associated with lower infection risk, the first-dose response appeared more relevant to early risk than routine day-14 revaccination, and intact status marked higher-risk dogs. These shelter-specific findings warrant confirmation elsewhere.",
+      "abstract": "Prostatic neoplasms in dogs are uncommon but highly aggressive, and their diagnosis remains challenging due to non-specific clinical signs and overlapping imaging features. This report describes the multimodal imaging findings of a high-grade prostatic carcinoma in a 13-year-old neutered male dog, emphasizing the clinical applicability of intraluminal contrast-enhanced ultrasound (CEUS; sonourethrography). B-mode ultrasonography, Doppler, and strain elastography demonstrated prostatic enlargement, heterogeneous echotexture, hypervascularization, and a heterogeneous elastographic pattern with predominance of areas of increased stiffness. Intraluminal CEUS provided improved delineation of the prostatic urethra, demonstrating preserved urethral patency and visualization of contrast passage through the prostatic urethra into dilated prostatic ducts and adjacent prostatic regions. Computed tomography revealed a heterogeneous prostatic lesion with cystic and mineralized components. Histopathology confirmed a high-grade infiltrative prostatic carcinoma. Immunohistochemistry demonstrated a high proliferative index (Ki-67&#x2009;~&#x2009;40%) and expression of markers associated with angiogenesis and tumor progression, supporting aggressive biological behavior. These findings highlight the potential applicability of intraluminal CEUS as a non-invasive, real-time complementary imaging technique for evaluation of the prostatic urethra and adjacent prostatic structures. The integration of intraluminal CEUS with conventional ultrasonography and elastography may improve diagnostic accuracy and clinical decision-making in canine prostatic disease.",
       "categories": [
-        "internalMedicine"
+        "oncology"
       ]
     },
     {
@@ -476,42 +634,6 @@
       "categories": []
     },
     {
-      "pmid": "43114536",
-      "title": "Phylogroups, virulence factors, and antimicrobial susceptibility of uropathogenic Escherichia coli isolates from dogs at a veterinary hospital in southern Brazil.",
-      "journal": "BMC Veterinary Research",
-      "authors": "de Souza Zanutto M, da Silva DD, Cecci GRM, Kimura AH, Medeiros LP, de Souza Gazal LE, Kobayashi RKT, Nakazato G, de P&#xe1;dua Pereira U, Soares MT",
-      "date": "2026 12 01",
-      "dateObject": "2026 12 01",
-      "abstract": "Escherichia coli, besides being an important commensal of the intestinal microbiota, can cause infections in different sites in humans and domestic animals. There has been an increasing frequency of multidrug-resistant strains, and in light of this, the present study aimed to characterize antimicrobial resistance profiles, virulence genes, and phylogenetic groups of E. coli isolates from urinary tract infections in dogs. Between 2015 and 2020, a total of 23 E. coli strains were isolated from the urine of 22 dogs with urinary tract infection. Antimicrobial susceptibility testing was performed using the disk diffusion method according to CLSI guidelines. Virulence genes, pathogenicity islands, and phylogenetic groups were determined by polymerase chain reaction (PCR). A high prevalence of multidrug-resistant strains was observed, corresponding to 69.57% of the isolates. Among the virulence factors, fyuA showed the highest prevalence (52.17%), while iroN was detected in 43.48% of canine isolates. The other genes studied, iutA, iss, ompT, and hlyF, were present in 34.78%, 26.09%, 21.74%, and 17.39% of the isolates, respectively. Regarding Clermont phylogenetic classification, group B2 was the most frequent phylogroup (39.13%) among the urinary E. coli isolates from dogs. E. coli isolates from dogs with urinary tract infections showed high frequencies of multidrug resistance, important virulence genes, and predominance of Clermont phylogenetic group B2. These findings suggest the circulation of potentially virulent and multidrug-resistant ExPEC strains among companion animals and emphasize the need for continuous antimicrobial resistance monitoring in veterinary medicine.",
-      "categories": [
-        "internalMedicine"
-      ]
-    },
-    {
-      "pmid": "43114474",
-      "title": "A protocol for early warning and response to zoonotic leishmaniasis: feasibility and acceptability among dog caregivers in Portugal.",
-      "journal": "BMC Veterinary Research",
-      "authors": "Maia C, Mestrinho L, Magalh&#xe3;es-Sant'Ana M, Gon&#xe7;alves M, Queiroga F, Gon&#xe7;alves F, Chaher E, Yiallouros PK, Erguler K, Blesic S, Kouis P",
-      "date": "2026 12 01",
-      "dateObject": "2026 12 01",
-      "abstract": "Leishmaniasis, caused by Leishmania infantum and transmitted by phlebotomine sand flies, remains endemic in the Mediterranean region, where dogs serve as primary hosts and reservoirs for human infection. In the Iberian Peninsula, canine seroprevalence varies widely, reflecting heterogeneous transmission dynamics. Climate change, environmental alterations, and globalisation are expected to expand vector distribution and increase transmission potential. The study aims to evaluate the feasibility of an integrated intervention combining evidence-based training with a seasonal Early Warning and Response System (EWRS) to promote knowledge, perceptions, and protective behaviours against zoonotic leishmaniasis among dog caregivers in mainland Portugal. This study uses a prospective, single-arm longitudinal design with an integrated cross-sectional baseline questionnaire. Dog caregivers attending veterinary care centres across Portugal's five mainland regions will complete a Knowledge, Perceptions, and Practices (KPP) questionnaire to establish baseline indicators. From this cohort, a subset of participants will then enter a longitudinal phase, receiving structured training programme (via leaflets, videos, and one-to-one appointments) and seasonal EWRS notifications. The intervention will be evaluated through changes in KPP scores, before and after the training and at the end of the sand fly season. Adherence to recommended preventive measures, such as using repellents and keeping dogs indoors at night, will be monitored via periodic telephone checklists. EWRS-related metrics will be assessed by user engagement, retention, and self-reported feasibility and acceptability. Repeated measures and multivariable analyses will be conducted to assess changes over time and associations between exposure to the intervention and behavioural outcomes. This study is expected to provide valuable data on the feasibility and acceptability of integrating an innovative and dynamic approach to the management of leishmaniasis in endemic regions. By providing caregivers with a targeted training programme and risk alerts through the EWRS, this study will help identify effective ways to establish evidence-based preventive behaviours and ultimately develop practical One Health scalable strategies to reduce the transmission of zoonotic leishmaniasis.",
-      "categories": [
-        "internalMedicine"
-      ]
-    },
-    {
-      "pmid": "43114436",
-      "title": "Prevalence, co-infection, and spatiotemporal patterns of five feline upper respiratory tract pathogens in domestic cats in China, 2021-2024.",
-      "journal": "BMC Veterinary Research",
-      "authors": "Wang H, Liu G, Zhang S, Zhu X, Sun Y, Qin T",
-      "date": "2026 12 01",
-      "dateObject": "2026 12 01",
-      "abstract": "Feline upper respiratory tract disease (URTD) is one of the most common infectious diseases affecting domestic cats globally. The primary etiological agents include feline herpesvirus 1 (FHV-1), feline calicivirus (FCV), Mycoplasma felis, Bordetella bronchiseptica, and Chlamydia felis. Although these pathogens are well recognized, large-scale nationwide epidemiological data on their prevalence, co-infection patterns, temporal-spatial distribution, and age/sex correlates in China remain limited. This study aimed to characterize the epidemiological features of the five major feline respiratory pathogens based on four-year nationwide clinical detection data. A retrospective analysis was conducted on clinical samples collected across China from January 2021 to December 2024, using the InCycle fully automated nucleic acid testing system and a 5-plex real-time PCR assay. Among the 732,124 specimens tested, FCV showed the highest overall detection rate (41.22%), followed by M. felis (31.01%), FHV-1 (15.31%), B. b (9.68%), and C. felis (5.62%). Mixed infections were common, with FCV-M. felis dual co-infection being the most frequent combination. Temporal analysis revealed that total positive cases remained low in 2021, increased sharply thereafter, and peaked in March 2024. FCV exhibited the highest positive rate (35.50%-45.80%) with three distinct peaks, while M. felis prevalence showed a gradual downward trend over the study period. FHV-1 displayed seasonal fluctuations, B. b had a single prevalence peak in 2022-2023, and C. felis prevalence declined steadily. Regionally, FCV and M. felis were the dominant pathogens across all six geographic regions, with the East region reporting the highest absolute number of positive cases, and B. b showing a north-to-south prevalence gradient. No clinically significant sex-based differences in pathogen prevalence were observed. Highly significant age-specific differences were identified for all pathogens (*p* < 0.001, ***): FCV, M. felis, B. b, and C. felis were most prevalent in cats&#x2009;&#x2264;&#x2009;6 months of age, whereas FHV-1 prevalence peaked in cats&#x2009;>&#x2009;10 years old. This study provides a comprehensive overview of the prevalence, co-infection patterns, temporal and regional distributions, and age/sex associations of the five major feline respiratory pathogens in China. The findings offer critical epidemiological insights to inform evidence-based clinical diagnosis, prevention, and control strategies for feline URTD in the country.",
-      "categories": [
-        "internalMedicine"
-      ]
-    },
-    {
       "pmid": "43120132",
       "title": "Pythium insidiosum ulcerative colitis in a cat.",
       "journal": "Veterinary Research Communications",
@@ -676,18 +798,6 @@
       ]
     },
     {
-      "pmid": "43105355",
-      "title": "Effects of combined Bacillus subtilis and Bacillus amyloliquefaciens supplementation on fecal characteristics, fecal microbiota, and immune function of healthy adult dogs.",
-      "journal": "Frontiers in Veterinary Science",
-      "authors": "Wilson SM, Kang Y, Guevara MA, Alzoubi Z, Loman BR, Swanson KS",
-      "date": "2026 11 28",
-      "dateObject": "2026 11 28",
-      "abstract": "Bacillus species are spore-forming bacteria with characteristics that support their use as probiotics; however, the effects of combined Bacillus subtilis and Bacillus amyloliquefaciens supplementation on intestinal and immune outcomes have been minimally studied in dogs. This study evaluated fecal characteristics, microbiota, fecal immunoglobulin A and calprotectin concentrations, serum chemistry, hematology, and immune function in healthy adult dogs supplemented with B. subtilis and B. amyloliquefaciens . Twenty healthy adult English Pointer dogs (age&#x202f;=&#x202f;5.0&#x202f;&#xb1;&#x202f;2.3&#x202f;yr.; BW&#x202f;=&#x202f;24.4&#x202f;&#xb1;&#x202f;3.8&#x202f;kg) were enrolled in a randomized, double-blinded, placebo-controlled crossover study. Following a 21-d adaptation period, dogs were randomly assigned to one of two treatment sequences. During the first 28-d experimental period, 10 dogs received a placebo (maltodextrin) and 10 received a probiotic containing B. subtilis and B. amyloliquefaciens (2&#x202f;&#xd7;&#x202f;10 8 &#x202f;CFU/g). Treatments were top-dressed on the diet at 3-4&#x202f;g/d. After a 21-d washout, dogs crossed over to the opposite treatment for a second 28-d period. Data were analyzed using the MIXED procedure of SAS 9.4, with p &#x202f;<&#x202f;0.05 considered significant and p &#x202f;<&#x202f;0.10 considered a trend. Fecal scores tended to be higher ( p &#x202f;<&#x202f;0.10; looser stools), and fecal dry matter was lower ( p &#x202f;<&#x202f;0.05), in probiotic-supplemented dogs than controls, whereas fecal IgA and calprotectin concentrations were unaffected. Serum chemistry and hematology values were within normal reference ranges, although eosinophil counts and percentages were lower ( p &#x202f;<&#x202f;0.05) in probiotic-supplemented dogs. Peripheral blood mononuclear cells from probiotic-supplemented dogs produced greater TNF-&#x3b1; concentrations following stimulation with zymosan, a TLR2 agonist ( p &#x202f;<&#x202f;0.01). Serum LBP, IL-1&#x3b2;, and IL-6 concentrations were unaffected, whereas serum CRP was higher ( p &#x202f;<&#x202f;0.05) in probiotic-supplemented dogs. Fecal microbial composition was largely unaffected, although Shannon diversity tended to be higher ( p &#x202f;<&#x202f;0.10) in controls and the relative abundance of Blautia was lower ( p &#x202f;<&#x202f;0.05) in probiotic-supplemented dogs. Overall, supplementation provided limited intestinal health benefits, while treatment differences in TLR2-stimulated TNF-&#x3b1; production and serum CRP suggest effects on selected innate immune-related outcomes that warrant further investigation.",
-      "categories": [
-        "internalMedicine"
-      ]
-    },
-    {
       "pmid": "43104514",
       "title": "Antibiotic use in canine breeding: What German-speaking breeders do, think and expect.",
       "journal": "BMC Veterinary Research",
@@ -806,44 +916,6 @@
       "dateObject": "2026 11 26",
       "abstract": "Center of pressure (COP) analysis is widely used to assess postural stability in dogs; however, methodological variability-particularly regarding data filtering and measurement duration-limits comparability across studies. This study evaluated the effect of low-pass filtering on the reliability of COP parameters and its potential to reduce measurement duration and sampling requirements. COP data from 16 clinically sound dogs during quiet standing were analyzed using a pressure platform. A previously published dataset was expanded and re-analyzed by applying a 4th-order Butterworth low-pass filter with cutoff frequencies of 6 Hz and 10 Hz. COP parameters were calculated across multiple measurement durations (1-10 s) and sequence combinations. Reliability was assessed using intraclass correlation coefficients (ICC) for inter-observer agreement and test-retest consistency. Inter-observer reliability was excellent for all parameters regardless of filtering. Low-pass filtering improved test-retest reliability, particularly for short measurement durations, and reduced the number of sequences required to achieve the predefined reliability threshold (ICC &#x2265; 0.60). The 6 Hz filter showed a consistent but modest advantage over 10 Hz, especially for shorter recordings. However, significant differences between measurement durations persisted despite filtering. In conclusion, low-pass filtering enhances the reliability and efficiency of canine COP analysis, enabling shorter and thus more feasible measurement protocols without compromising data consistency. However, measurement duration remains a critical factor, emphasizing the need for standardized protocols.",
       "categories": []
-    },
-    {
-      "pmid": "43094671",
-      "title": "Digital preservation of multispecies heart morphology using smartphone LiDAR-assisted photogrammetry.",
-      "journal": "Frontiers in Veterinary Science",
-      "authors": "de Brito C, Ju&#xe1;rez M, Hern&#xe1;ndez-Maga&#xf1;a EZ, Garc&#xed;a-Manzanares M, Garc&#xed;a-Rosell&#xf3; M",
-      "date": "2026 11 26",
-      "dateObject": "2026 11 26",
-      "abstract": "Fresh biological specimens represent the most realistic material for anatomical study. However, fresh organs are difficult to digitize due to their deformability, moist reflective surfaces, and rapid post-mortem deterioration. These limitations are particularly relevant for the heart, an anatomically complex organ whose three-dimensional (3D) architecture and species-specific variations are challenging to document and preserve. This study developed and evaluated a complete workflow for the digital preservation of fresh comparative cardiac anatomy by combining smartphone LiDAR-assisted photogrammetry with a cloud-based platform for interactive 3D and augmented reality (AR) visualization. One fresh heart from each of five animal species (dog, sheep, pig, cow, and horse) was digitized using a standardized acquisition protocol to explore the applicability of the workflow across specimens with different sizes and morphological characteristics. Quantitative assessment of three selected external linear dimensions was performed through direct comparison between physical specimens and their digital reconstructions, while anatomical evaluation was conducted by experienced veterinary anatomists. The reconstructed models were subsequently integrated into a cloud-based platform for Web3D and AR visualization. Across 15 paired morphometric comparisons, the mean absolute percentage error was 4.08% (range: 0.83-8.28%), indicating close agreement for the external linear dimensions evaluated. Independent expert evaluation using a structured assessment rubric confirmed preservation of species-specific morphological characteristics, major cardiac landmarks, and external anatomical relationships across all models. In addition to complete heart reconstructions, the workflow was successfully applied to a dissected heart specimen, providing a proof of concept for the digital preservation and visualization of selected intracardiac structures. Following integration into the cloud platform, the models were made accessible through interactive Web3D and AR environments with anatomical labelling and cross-device compatibility. Beyond its potential educational applications in veterinary anatomy, the proposed workflow integrates acquisition, assessment, and cloud-based dissemination within a single digital pipeline, providing a practical framework for digital anatomical collections representing different mammalian cardiac morphologies, future anatomical repositories, and the long-term preservation and dissemination of fresh comparative cardiac anatomy.",
-      "categories": [
-        "cardiology"
-      ]
-    },
-    {
-      "pmid": "43094654",
-      "title": "Case Report: Interlaminar approach for unilateral biportal endoscopy of a thoracolumbar intervertebral disc extrusion in a dog.",
-      "journal": "Frontiers in Veterinary Science",
-      "authors": "Bae S, Yoon J, Jeon Y, Lee H, Jeong J",
-      "date": "2026 11 26",
-      "dateObject": "2026 11 26",
-      "abstract": "A 7-year-old castrated male Golden Retriever weighing 41 kg was presented with progressive ambulatory paraparesis and bilateral pelvic limb proprioceptive ataxia (modified Frankel grade 2). Computed tomography and magnetic resonance imaging confirmed a right-ventrolateral T13-L1 intervertebral disc extrusion reducing the cross-sectional area of the spinal cord by approximately 30% at the site of maximal compression. Spinal cord decompression was performed through a unilateral biportal endoscopic interlaminar approach, with the skin entry points of both portals positioned along the medial pedicle line. The interlaminar window was enlarged by partial laminotomy and partial medial facetectomy while preserving the pedicle and the majority of the articular processes joint. The wide dorsal endoscopic view provided direct visualization of an adherent, encapsulated disc fragment and an adjacent congested internal vertebral venous sinus facilitating their management. The dog recovered uneventfully from anesthesia. Mild residual left pelvic limb monoparesis was present at discharge and, at the final evaluation on postoperative day 109 (modified Frankel grade 2), at which time the paw placement response was normal in the right pelvic limb and intermittently mildly delayed in the left pelvic limb. No recurrence of clinical signs was reported by the owner on postoperative day 121. To the authors' knowledge, this is the first clinical report of an interlaminar unilateral biportal endoscopic approach for canine thoracolumbar intervertebral disc extrusion, broadening the minimally invasive options for this condition.",
-      "categories": [
-        "surgery",
-        "neurology",
-        "dermatology"
-      ]
-    },
-    {
-      "pmid": "43094652",
-      "title": "Influence of experimental atlantoaxial ligament transection on CT-based measurements of atlantoaxial instability in small-breed dog cadavers.",
-      "journal": "Frontiers in Veterinary Science",
-      "authors": "Fl&#xfc;ckiger D, Vidondo B, Forterre F, Precht C",
-      "date": "2026 11 26",
-      "dateObject": "2026 11 26",
-      "abstract": "Static CT measurements obtained in standardized head-neck positions (HNPs) have been proposed for the diagnosis of atlantoaxial instability (AAI), mainly on the basis of retrospective clinical studies. The objective of this cadaveric study was to evaluate how experimentally induced atlantoaxial ligament disruption affects CT-based measurements of AAI within the same small-breed dogs, using each cadaver as its own control before and after sequential ligament transection. Sagittal reconstructed CT images of eight small-breed dog cadavers were obtained in extended, neutral, and maximally flexed HNPs before and after sequential transection of the atlantoaxial ligaments via the foramen magnum. This approach created an artificial, assumed instability model while preserving other craniovertebral junction structures. Group comparisons were performed using exploratory repeated-measures ANOVA without adjustment for multiple testing. Receiver operating characteristic (ROC) analyses were performed to explore the ability of selected measurements to discriminate between intact and completely transected ligament states. Several CT measurements changed after ligament transection, including the ventral compression index (VCI), basion-dens interval, atlantoaxial distance, C1-C2 overlap, and cranial translation ratio. The VCI showed the most consistent within-model discrimination. For differentiation between intact and completely transected ligament states, a model-derived VCI cutoff of &#x2265;0.42 in neutral HNP yielded sensitivity and specificity estimates of 100% (95% CI for each, 63.1-100%); in extended HNP, a cutoff of &#x2265;0.36 yielded sensitivity and specificity estimates of 87.5% (95% CI for each, 47.3-99.7%). In this experimental cadaveric model, VCI appeared to be the most promising single CT measurement for distinguishing intact from completely transected AA ligament states. Neutral HNP provided the highest point estimates of within-model discrimination, whereas extended HNP yielded slightly lower point estimates. The findings should be interpreted in light of the artificial nature of the instability model and the small number of cadavers.",
-      "categories": [
-        "surgery"
-      ]
     },
     {
       "pmid": "43094045",
@@ -1088,31 +1160,6 @@
         "cardiology",
         "internalMedicine",
         "oncology"
-      ]
-    },
-    {
-      "pmid": "43080578",
-      "title": "Effect of pimobendan on right-heart remodeling in dogs with tricuspid valve dysplasia: an exploratory study.",
-      "journal": "Frontiers in Veterinary Science",
-      "authors": "Abbott-Johnson K, Potter B, Visser L, Scansen BA, Arai S",
-      "date": "2026 11 25",
-      "dateObject": "2026 11 25",
-      "abstract": "Tricuspid valve dysplasia (TVD) is a rare congenital heart defect in dogs often resulting in severe tricuspid valve regurgitation (TR). No guidelines for medical therapy have been established for dogs with severe TR. Tricuspid valve repair surgery is available for dogs but carries a moderate risk and high cost. This exploratory study evaluated the effect of oral pimobendan on chamber sizes and remodeling of the right side of the heart in dogs with TVD. Retrospective echocardiographic data from ten dogs with TVD and severe TR were retrieved. All dogs received oral pimobendan (range 0.21-0.31&#x202f;mg/kg Q12h) for an average of 18&#x202f;months (range 3-41). The right atrial (RA) diameter, RA area, right ventricular (RV) diameter, RV area and fractional area change, tricuspid annular plane systolic excursion (TAPSE), and dimension of the tricuspid valve annulus (TVA) were quantified, and compared before and at a median of 3&#x202f;months after starting pimobendan therapy. All dogs had severe TR. The normalized RV diameter and TVA decreased after pimobendan administration [1.40&#x202f;&#x2192;&#x202f;1.27 (SD 0.23), p &#x202f;=&#x202f;0.027; 11.77&#x202f;&#x2192;&#x202f;10.58 (SD 1.95), p &#x202f;=&#x202f;0.01]. No significant changes in RA area, RA diameter, RV area, TAPSE, peak TR velocity, or RV fractional area change were present after pimobendan therapy (all p &#x202f;>&#x202f;0.08). No dogs in this study population progressed to right-sided congestive heart failure during the follow-up period. Pimobendan reduced the size of the right ventricle and diameter of the tricuspid annulus compared to baseline, which may limit progression of disease in dogs with TVD with severe TR.",
-      "categories": [
-        "cardiology",
-        "surgery"
-      ]
-    },
-    {
-      "pmid": "43080372",
-      "title": "Association between lipid profile alterations and azotemia severity in dogs: a cross-sectional study.",
-      "journal": "Frontiers in Veterinary Science",
-      "authors": "Bhardwaj H, Behera A, Kumar A, Singh VK, Bhatt S, Mandal RS, Tiwary R, Kumar R, Singh GD, Kumar D, Kumar K, Kaushik P, Siddique RA, Kumar P, Shekhar P",
-      "date": "2026 11 25",
-      "dateObject": "2026 11 25",
-      "abstract": "Renal dysfunction in dogs is accompanied by metabolic and biochemical disturbances, including dyslipidemia. However, information on the relationship between lipid abnormalities and azotemia severity remains limited. This study evaluated lipid profile alterations and their association with biochemical and hematological parameters in azotemic dogs. Clinical and laboratory records of 100 dogs presented to the Teaching Veterinary Clinical Complex, Bihar Veterinary College, Patna, India, between April 2024 and March 2025 were retrospectively evaluated. The study included 50 healthy and 50 azotemic dogs with serum creatinine >1.7 mg/dl. Azotemic dogs were categorized as Group 1 (1.7- <5.0 mg/dl; n = 17), Group 2 (5.0-15.0 mg/dl; n = 23), and Group 3 (>15.0 mg/dl; n = 10). Hematological, renal, electrolyte, hepatic-associated biochemical, and lipid parameters were evaluated. Data were expressed as median (interquartile range). Group differences were assessed using the Kruskal-Wallis H test followed by Dunn's post-hoc test with Bonferroni correction. Associations were evaluated using Spearman's rank correlation coefficient (&#x3c1;), with p < 0.05 considered significant. Compared with healthy dogs, azotemic dogs had lower hemoglobin and hematocrit and higher blood urea nitrogen, potassium, phosphorus, alkaline phosphatase, and total bilirubin concentrations. Albumin was significantly lower in Groups 2 and 3. Cholesterol, triglycerides, and low-density lipoprotein (LDL) were significantly higher in all azotemia groups than in healthy controls, whereas high-density lipoprotein did not differ significantly. However, cholesterol, triglycerides, and LDL did not differ significantly among azotemia groups, indicating no stepwise increase with creatinine-defined severity. In the overall azotemic population, creatinine correlated positively with cholesterol (&#x3c1; = 0.393, p < 0.001), triglycerides (&#x3c1; = 0.265, p = 0.008), and LDL (&#x3c1; = 0.457, p < 0.001). Blood urea nitrogen correlated positively with cholesterol (&#x3c1; = 0.455, p < 0.001) and LDL (&#x3c1; = 0.571, p < 0.001). Azotemia in dogs is associated with dyslipidemia and broader systemic biochemical alterations. Although cholesterol, triglycerides, and LDL were increased in azotemic dogs, they did not progressively increase across creatinine-defined categories. Lipid profiling may therefore serve as an adjunct to metabolic evaluation, while longitudinal studies incorporating additional renal biomarkers are warranted.",
-      "categories": [
-        "internalMedicine"
       ]
     },
     {
@@ -1980,18 +2027,6 @@
       ]
     },
     {
-      "pmid": "43016161",
-      "title": "In vitro susceptibility of antimicrobial resistant strains of Escherichia coli isolated from the urine of dogs to pivmecillinam and fosfomycin.",
-      "journal": "Journal of Veterinary Internal Medicine",
-      "authors": "Pohlmann M, LeCuyer TE, Woerde D, Palm C, Westropp JL",
-      "date": "2026 11 12",
-      "dateObject": "2026 11 12",
-      "abstract": "Multidrug resistant (MDR) and extended spectrum beta-lactamase-producing (ESBL) uropathogenic Escherichia coli are a cause of urinary tract infection (UTI) in dogs. Limited antimicrobial options are available for these infections. Determine the in vitro susceptibility of MDR and ESBL urinary E. coli isolates to pivmecillinam and fosfomycin using isolates collected from dogs with either UTI or subclinical bacteriuria. The secondary aim was to compare 2 susceptibility test methods for pivmecillinam: agar dilution and gradient strip testing. Thirty-four banked frozen urine isolates stored at the University of California, Davis Microbiology Laboratory collected from 33 dogs. Gradient strip tests and agar dilution were used to evaluate E. coli susceptibility to mecillinam, the active form of pivmecillinam. Median paired mecillinam minimum inhibitory concentration (MIC) differences by the 2 test methods were compared. For mecillinam resistant isolates, genomic sequencing was performed to determine resistance genes. Fosfomycin MICs were determined by gradient strip susceptibility testing. All isolates were susceptible to fosfomycin (34/34) and most isolates were susceptible using mecillinam agar dilution (31/34) and gradient strip (32/34), respectively. The paired log2-transformed mecillinam MIC results were significantly higher for agar dilution compared with gradient strip testing (V&#xa0;=&#xa0;21.5, r&#xa0;=&#xa0;-0.91). Pivmecillinam and fosfomycin are potential antimicrobial treatment options for dogs with MDR or ESBL E. coli UTI. Agar dilution is the preferred testing method for mecillinam susceptibility.",
-      "categories": [
-        "internalMedicine"
-      ]
-    },
-    {
       "pmid": "43019038",
       "title": "Acute Levothyroxine Overdose Followed by Serial Monitoring of Total Thyroxine and Thyroid-Stimulating Hormone in a Hypothyroid Dog.",
       "journal": "Veterinary Medicine and Science",
@@ -2758,19 +2793,6 @@
       ]
     },
     {
-      "pmid": "42965615",
-      "title": "Sarcocystis sp. infection associated to encephalomyelitis and myositis in a Brazilian dog.",
-      "journal": "Veterinary Research Communications",
-      "authors": "do Nascimento Iara &#xcd;H, Martins AFG, de Sousa Ribeiro L, Boabaid FM, de Oliveira LGS, da Silva EMS, Driemeier D, Torres BBJ",
-      "date": "2026 10 31",
-      "dateObject": "2026 10 31",
-      "abstract": "Sarcocystis sp.-induced disease is known especially in horses, in which S. neurona is the primary causative agent of Equine Protozoal Myeloencephalitis in the Americas. While horses are aberrant hosts, the range of susceptible species includes marine mammals, raccoons, and cats. Reports of clinical disease in dogs are rare, remaining unreported in South America. This study describes the clinical, pathological, and immunohistochemical findings of a naturally occurring, fatal case of meningoencephalomyelitis and myositis caused by Sarcocystis sp. in a dog in Brazil. A 5-year-old mixed-breed bitch presented with acute non-ambulatory tetraparesis, generalized muscle atrophy, and blindness. Despite supportive therapy, the patient deteriorated and was euthanized. Gross findings included enlarged lymph nodes, moderate splenomegaly and hepatomegaly, with multifocal mild fibrin deposition on the liver capsule, accompanied by multifocal mild hemorrhages in the pancreas. Histopathology demonstrated severe, multifocal necrotizing meningoencephalomyelitis, myositis, splenitis, lymphadenitis and interstitial pneumonia, associated with intralesional protozoal schizonts. Immunohistochemistry supported immunolabelling consistent with Sarcocystis sp. while excluding Toxoplasma gondii and Neospora caninum. To the authors' knowledge, this represents the first report of clinical canine sarcocystosis with this severity in South America supported by histopathological and immunohistochemical findings. These findings support that Sarcocystis sp. should be considered a differential diagnosis for canine progressive neurological disease, highlighting the potential role of wildlife reservoirs in the disease's epidemiology.",
-      "categories": [
-        "internalMedicine",
-        "neurology"
-      ]
-    },
-    {
       "pmid": "42958886",
       "title": "Treatment of Refractory Vomiting With Traditional Chinese Veterinary Medicine in Two Dogs and a Cat: A Cases Series.",
       "journal": "Veterinary Medicine and Science",
@@ -3015,31 +3037,6 @@
       "abstract": "Acute kidney injury (AKI) in dogs has high mortality and early diagnosis is essential, but traditional markers are not sensitive enough to detect renal injury in the absence of decreased glomerular filtration rate. The objective of this study was to compare urinary cystatin C (uCysC), N-acetyl-&#x3b2;-D-glucosaminidase (uNAG), and glucose (uGlu) among dogs hospitalised because of envenomation by Vipera berus (EVB) or admitted for intensive care without (IC) or with (AKI APP ) clinically apparent AKI, and 30 healthy dogs. Urine and serum samples were collected on days 1 and 2, and urine samples on days 7 and 14. Urinary CysC, NAG, and glucose concentrations were measured with an automated chemistry analyser, normalised to urinary creatinine concentration (uCr) and compared among groups. Ninety-seven dogs were included (30 HC, 28 EVB, 14 AKI APP and 25 IC dogs). Age, bodyweight, and sex did not differ among groups. On day 1, median [IQR] uCysC/uCr (10 -3 ) and uGlu/uCr were higher (p&#x2009;<&#x2009;0.008) in EVB (0.05 [0.03-0.11], 0.04 [0.03-0.06)]), IC (0.06 [0.03-0.4], 0.05 [0.03-0.09]), and AKI APP (4.4 [0.13-30.0], 0.12 [0.05-0.45]) groups, compared to healthy dogs (0.02 [0.01-0.03], 0.03 [0.02-0.04]). Urinary markers decreased over two weeks post hospitalisation in all groups except AKI APP . Initial levels of uCysC/uCr were higher (p&#x2009;<&#x2009;0.002) and remained elevated in non-survivors compared to survivors of AKI APP , suggesting potential prognostic value. Urinary CysC/uCr and Glu/uCr are potential markers of tubular injury in early stages of AKI in dogs.",
       "categories": [
         "internalMedicine"
-      ]
-    },
-    {
-      "pmid": "42723045",
-      "title": "Correction: Clinico-pathological and renal morphological findings in dogs naturally infected with Dirofilaria repens.",
-      "journal": "BMC Veterinary Research",
-      "authors": "Szab&#xf3; K&#xc9;, Aresu L, M&#xfc;ller L, Szil&#xe1;gyi E, Falus FA, Balogh N, Boros M, Papp T, Manczur F",
-      "date": "2026 09 14",
-      "dateObject": "2026 09 14",
-      "abstract": "",
-      "categories": [
-        "internalMedicine"
-      ]
-    },
-    {
-      "pmid": "42723064",
-      "title": "Baicalin alleviates Trueperella pyogenes-induced endometritis with associated changes in gut microbiota composition.",
-      "journal": "BMC Veterinary Research",
-      "authors": "Peng Z, Gou C, Guan Y, Wang Y, Liu Y, Wang F, Wang R, Qi M",
-      "date": "2026 09 11",
-      "dateObject": "2026 09 11",
-      "abstract": "Endometritis is a prevalent reproductive disorder in livestock characterized by inflammation, oxidative stress, and microbial imbalance; however, the mechanistic links among these processes remain incompletely understood. This study investigated the protective effects of baicalin in a Trueperella pyogenes (T. pyogenes)-induced mouse model of endometritis by integrating network pharmacology, in vivo validation, and gut microbiota profiling. Network pharmacology analysis identified prostaglandin-endoperoxide synthase 2 (PTGS2, also known as cyclooxygenase-2, COX-2) and epidermal growth factor receptor (EGFR) as key targets of baicalin, with enrichment in arachidonic acid metabolism pathways. Baicalin treatment alleviated uterine pathology and suppressed inflammatory responses, as indicated by reduced tumor necrosis factor-alpha (TNF-&#x3b1;), interleukin-1 beta (IL-1&#x3b2;), interleukin-6 (IL-6), and myeloperoxidase (MPO) activity. Baicalin also restored redox homeostasis by activating the Nrf2/Keap1/HO-1 pathway, increasing catalase (CAT) and superoxide dismutase (SOD) activities while decreasing malondialdehyde (MDA) levels, and concurrently reduced apoptosis, as evidenced by a lower ratio of Bcl-2-associated X protein (Bax) to B-cell lymphoma 2 (Bcl-2) (the Bax/Bcl-2 ratio). Concurrently, 16&#xa0;S rRNA gene sequencing revealed that baicalin treatment was associated with alterations in gut microbiota composition, including changes in the relative abundance of several bacterial taxa linked to inflammation and metabolic functions. However, whether these microbial changes play a causal role in the observed protection remains to be determined. These findings indicate that baicalin protects against endometritis through coordinated regulation of inflammation, oxidative stress, and apoptosis, and this protection was associated with shifts in gut microbiota composition. The results provide insight into the host-microbiota interactions accompanying endometritis and support baicalin as a potential therapeutic candidate, while highlighting the need for further causal investigations.",
-      "categories": [
-        "internalMedicine",
-        "oncology"
       ]
     },
     {
