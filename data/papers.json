@@ -1,14 +1,51 @@
 {
-  "updated_at": "2026-12-03T21:00:11.986Z",
+  "updated_at": "2026-12-05T02:55:21.006Z",
   "papers": [
+    {
+      "pmid": "43138488",
+      "title": "Detection of low-abundance urinary BRAF V588E mutation for early identification of subclinical urothelial carcinoma in dogs.",
+      "journal": "Journal of Veterinary Internal Medicine",
+      "authors": "Breen M, Thomas R, Harris T, Seiler GS, Nelson NC, Vaden SL",
+      "date": "2026 12 04",
+      "dateObject": "2026 12 04",
+      "abstract": "Due to overlap between the clinical presentations of urothelial carcinoma (UC) in dogs and more common lower urinary tract disorders, diagnosis of UC can be delayed until tumors have reached an advanced or invasive stage. To investigate the efficacy of identifying a low-abundance (<10%) BRAF V588E mutation in free catch urine as a non-invasive indicator of early, subclinical UC in dogs. Free-catch urine samples from 956 healthy household dogs were submitted from which 30 dogs were enrolled. In this prospective study, urine specimens from 956 dogs were screened for the presence of a low-abundance of BRAF V588E mutation and enrolled dogs were monitored for up to 27&#xa0;months to track clinical progression and assess additional molecular copy number signatures of UC. A low-abundance BRAF V588E mutation was detected in urine from 30 dogs, of which 29 (97%) progressed to a clinical diagnosis of UC within 24&#xa0;months. The remaining dog did not develop clinically evident UC within 27&#xa0;months and was subsequently lost to follow-up. Molecular detection identified the presence of UC several months (mean 7.8, median 4) before clinical signs or conventional diagnostic evidence were apparent. BRAF V588E mutation testing of free-catch urine is an effective method for detecting early-stage UC in dogs with subclinical disease. Implementation of this molecular diagnostic offers the potential to extend the window for medical intervention, potentially improving the quality and duration of life for affected dogs.",
+      "categories": [
+        "internalMedicine",
+        "oncology"
+      ]
+    },
     {
       "pmid": "43130369",
       "title": "Association of baseline neutrophil-to-lymphocyte ratio with survival in dogs with azotemic chronic kidney disease.",
       "journal": "Journal of Veterinary Internal Medicine",
       "authors": "Lee JY, Kim JK, Park JH, Hong YJ, Kim SH, Ryu MO, Seo KW",
-      "date": "2026 12 03",
-      "dateObject": "2026 12 03",
+      "date": "2026 12 04",
+      "dateObject": "2026 12 04",
       "abstract": "Neutrophil-to-lymphocyte ratio (NLR), a CBC-derived inflammatory index, is associated with survival in humans with chronic kidney disease (CKD), but its prognostic value in dogs is unknown. To determine whether baseline NLR is independently associated with shorter survival and stratifies prognosis within International Renal Interest Society (IRIS) stages in dogs with CKD. Two hundred one client-owned dogs with CKD (IRIS stage 2, n&#xa0;=&#xa0;91; stage 3, n&#xa0;=&#xa0;74; stage 4, n&#xa0;=&#xa0;36) and 30 healthy dogs. Multicenter retrospective cohort study (2021-2024). Log&#x2082;-transformed NLR was evaluated in Cox proportional hazards models adjusted for IRIS stage, proteinuria, and systemic hypertension. Kaplan-Meier analyses used stage-specific median cutoffs. Median NLR differed across groups (healthy, 2.73; stage 2, 3.72; stage 3, 5.61; stage 4, 6.18; P&#xa0;<&#xa0;.001). Median survival was 601, 179, and 73&#xa0;days for stages 2, 3, and 4. NLR was independently associated with shorter survival (hazard ratio per doubling, 2.07; 95% CI, 1.65-2.61; P&#xa0;<&#xa0;.001). Dogs above the median NLR within each stage had shorter survival (stage 2, 450 vs 789&#xa0;days, P&#xa0;<&#xa0;.001; stage 3, 127 vs 219&#xa0;days, P&#xa0;=&#xa0;.005; stage 4, 45 vs 85&#xa0;days, P&#xa0;=&#xa0;.02). These associations persisted after adjustment for hematocrit, serum phosphorus, or both. Baseline NLR was independently associated with survival and stratified prognosis within IRIS stages in dogs with CKD. As a CBC-derived index, NLR may serve as an adjunctive prognostic marker.",
+      "categories": [
+        "internalMedicine"
+      ]
+    },
+    {
+      "pmid": "43134999",
+      "title": "Deep learning-based automated Nottingham histological grading of canine invasive mammary carcinoma with a preliminary cross-species exploration on feline mammary carcinoma.",
+      "journal": "Frontiers in Veterinary Science",
+      "authors": "Guo Y, Zhu J, Wei T, Wang J, Li B, Feng Y, Zhang H",
+      "date": "2026 12 04",
+      "dateObject": "2026 12 04",
+      "abstract": "The Nottingham histological grading system (NHGS) for canine invasive mammary carcinoma relies on visual assessment, and inter-observer agreement remains below the accepted threshold for reliability, being lowest for nuclear pleomorphism (NP). We developed a deep learning system that scores all three NHGS components (tubule formation, TF; mitotic count, MC; and NP) on whole-slide images (WSIs) of confirmed canine invasive mammary carcinoma, with each score derived from a quantitative measurement rather than subjective assessment. A transformer-based segmentation network first delineates the mammary hyperplasia region on each WSI and produces a binary mask, which serves as a common spatial constraint for all three scoring modules. For TF, the glandular ratio (GR), defined as the proportion of tubule-structure pixels within the masked region, is computed at pixel level and replaces the pathologist's visual estimate of tubule proportion. For MC, mitotic figures are detected on image patches cropped from the masked region, and a greedy algorithm then selects the 10 densest non-overlapping high-power fields, thereby avoiding subjective selection of the counting area. For NP, a binary classifier detects patches containing nuclei fulfilling the score-3 morphological criteria, and the slide-level NP score is assigned from the proportion of positive patches, with the decision threshold calibrated on the validation set. The system was evaluated on 29 independent canine WSIs against the consensus of two senior veterinary pathologists. Seven feline mammary carcinoma WSIs, none of which were used in training and validation, were included as a preliminary cross-species exploration. Overall grading accuracy was 93.1% and the Gwet's AC1 was 0.919. Per-component agreement was 82.8% (TF), 86.2% (MC), and 72.4% (NP); given the markedly skewed score distributions, Gwet's AC1 was also calculated (0.771, 0.838, and 0.649). On the feline slides, overall accuracy reached 85.7%, with a bias pattern consistent with that observed in canine slides. This study was a feasibility investigation. The system generated NHGS grades without manual intervention, and the feline tissue results suggest that this method may be transferable to other companion animal species.",
+      "categories": [
+        "oncology"
+      ]
+    },
+    {
+      "pmid": "43134908",
+      "title": "First isolation and whole genome characterization of canine adenovirus type 2 from dogs in Vietnam.",
+      "journal": "Frontiers in Veterinary Science",
+      "authors": "Lam Thanh N, My Tien PP, Vi NTY, Tran DH, Lan Anh NT, Tam NT, Hien ND",
+      "date": "2026 12 04",
+      "dateObject": "2026 12 04",
+      "abstract": "Canine adenovirus type 2 (CAV-2) is an important, globally distributed agent of the canine infectious respiratory disease complex (CIRDC). This study investigated CAV-2 in dogs in Vietnam, isolated a field strain, evaluated its replication in three cell lines, and performed whole-genome characterization. PCR targeting the E3 region detected CAV-2 in 17 of 70 (24.3%) clinical swabs from dogs with CIRDC-compatible signs. Partial E3 sequencing of three representative amplicons revealed co-circulation of vaccine-like strains (America-Europe lineage) and wild-type field strains (China-Turkey lineage). A representative field strain, CAV-2/Vietnam/H36/2023, was successfully isolated and serially propagated in MDCK, CRFK, and HeLa cells, producing characteristic cytopathic effects between 48- and 96-h post-inoculation. Illumina sequencing of the third MDCK passage yielded a 31,224-bp genome (50.2% G&#x202f;+&#x202f;C; mean read depth 71,204&#xd7;), collinear with the reference strain CAV-2/Toronto/A26-61, with conserved gene order, transcriptional orientation, and splicing across all 29 coding sequences. The genome shared 98.84% nucleotide identity with CAV-2/Toronto/A26-61 and was most closely related to recent Chinese field strains. Comparative analysis within 29 coding sequences identified 301 nucleotide substitutions corresponding to 83 amino acid changes, including 82 substitutions and a single in-frame codon deletion (&#x394;P367) in the pre-terminal protein. Amino-acid substitutions were unevenly distributed and concentrated in the E3 and E4 transcription units and in the L4-22&#x202f;kDa protein, whereas the major capsid proteins and the protein IX, pVI and Mu peptide precursors remained highly conserved. Phylogenetically, CAV-2/Vietnam/H36/2023 clustered within the China-Turkey lineage with recent Chinese genomes, and no recombination was detected. To our knowledge, this represents the first isolation and whole-genome characterization of a CAV-2 field strain from Vietnam. These findings emphasize the ongoing evolution and genetic diversification of CAV-2, providing a valuable reference for future molecular surveillance, pathogenesis studies, and vaccine efficacy evaluations.",
       "categories": [
         "internalMedicine"
       ]
@@ -157,6 +194,18 @@
       "abstract": "Unilateral pseudopapilledema and optic nerve head drusen (ONHD) are uncommon findings in dogs and can closely mimic true optic disc edema, which may lead to diagnostic uncertainty and ineffective anti-inflammatory treatment. Spectral-domain optical coherence tomography (SD-OCT) has emerged as a valuable tool for differentiating pseudopapilledema from papilledema by enabling detailed in vivo assessment of the optic nerve head. This case report presents a young mixed-breed dog with suspected retinal detachment and apparent optic disc swelling, in which SD-OCT supported the diagnosis of unilateral pseudopapilledema/ONHD, with advanced chorioretinopathy documented as an additional, case-specific finding. Two complete ophthalmic examinations were performed 10 months apart, including funduscopy and spectral-domain optical coherence tomography (SD-OCT). In addition, electroretinography (ERG) was performed twice, 14 months apart, while ultrasonography (USG) and magnetic resonance imaging (MRI) were each conducted once. Funduscopic evaluation revealed multiple chorioretinal lesions and optic disc elevation with blurred margins. SD-OCT identified hyperreflective drusen within the optic nerve head (ONHD), peripapillary hyperreflective ovoid mass-like structures (PHOMS), and localized retinal thinning. SD-OCT based morphometric analysis revealed retinal thinning, while ERG demonstrated photoreceptor dysfunction. Ocular B-scan ultrasonography demonstrated a well-defined hyperechoic lesion within the optic nerve head of the left eye, consistent with optic nerve head drusen, with no analogous findings in the right eye. MRI showed no evidence of disturbed cerebrospinal fluid flow, and no inflammatory or structural abnormalities were detected within the brain or optic nerves. This is the first canine case in which ONHD was primarily detected and characterized using SD-OCT. The modality enabled precise, non-invasive longitudinal monitoring of structural and morphometric retinal changes, allowed differentiation of ONHD from true optic disc edema and other optic neuropathies. SD-OCT represents a valuable tool for veterinary ophthalmology, particularly in cases of unexplained optic disc elevation.",
       "categories": [
         "neurology"
+      ]
+    },
+    {
+      "pmid": "43133002",
+      "title": "Some heavy-metal contamination and biomarker responses in Nile tilapia (Oreochromis niloticus) and mullet (Mugil cephalus) from Edku Lake, Egypt: ecotoxicological and human risk assessment.",
+      "journal": "Veterinary Research Communications",
+      "authors": "Abdel-Kader HH, El-Sappah AH",
+      "date": "2026 12 03",
+      "dateObject": "2026 12 03",
+      "abstract": "Heavy metal contamination in aquatic ecosystems threatens environmental integrity and fish health. Fish are widely used as bioindicators because they accumulate metals and exhibit measurable physiological and molecular responses to environmental stressors. This study quantified arsenic (As), mercury (Hg), cadmium (Cd), and lead (Pb) in the muscle tissues of Nile tilapia (Oreochromis niloticus) and mullet (Mugil cephalus) from Edku Lake, Egypt, and assessed molecular biomarker responses in liver tissue. Human dietary exposure was also evaluated. Forty specimens of each species were collected during winter 2024, and five apparently healthy individuals per species were used for metal and gene-expression analyses. Muscle tissues were analyzed for As, Hg, Cd, and Pb concentrations on a wet-weight basis, while liver tissues were examined by qPCR for metallothionein (MT), heat shock protein 70 (HSP70), catalase (CAT), glutathione S-transferase (GST), and cytochrome P450 1A1 (CYP1A1). Human dietary risk was assessed using estimated daily intake (EDI), estimated weekly intake (EWI), percentage of provisional tolerable weekly intake (PTWI%), maximum daily intake (MDI), target hazard quotient (THQ), and total carcinogenic risk (TCR). Metal concentrations followed the order Pb&#x2009;>&#x2009;As >&#x2009;Hg&#x2009;>&#x2009;Cd and were generally higher in M. cephalus than in O. niloticus, with Pb and Hg occasionally exceeding regulatory limits. All assessed biomarkers were upregulated, with stronger responses in M. cephalus. Positive associations were observed between metal concentrations and gene expression (r&#x2009;=&#x2009;0.52-0.88, p&#x2009;<&#x2009;0.01). Children and adolescents represented the most vulnerable population groups in the dietary risk assessment. Pb and As remain concerning in fish sampled from Edku Lake. The observed biomarker responses indicate measurable molecular stress and support the use of these species as bioindicators for ecotoxicological monitoring. Dietary risk assessment provides additional context regarding potential human exposure to heavy metals.",
+      "categories": [
+        "internalMedicine"
       ]
     },
     {
@@ -896,26 +945,6 @@
       "categories": [
         "internalMedicine"
       ]
-    },
-    {
-      "pmid": "43095501",
-      "title": "Breaking the immunogenicity barrier: strategies for therapeutic antibody discovery in canine and feline medicine.",
-      "journal": "Frontiers in Veterinary Science",
-      "authors": "Wang Z, Huang S, Wang W, Li C, Zhang Y, Yang Q",
-      "date": "2026 11 26",
-      "dateObject": "2026 11 26",
-      "abstract": "Therapeutic monoclonal antibodies are increasingly applied in canine and feline medicine; however, immunogenicity remains a major barrier to their clinical translation. Here, we summarize recent research advances in discovery strategies for low-immunogenicity antibodies in dogs and cats. We outline major technical platforms spanning from traditional murine antibodies to fully canine and feline-derived natural antibodies, including engineering of murine antibodies, phage display, single B-cell antibody technology, and high-throughput sequencing combined with emerging computational approaches. Emphasis is placed on the principles, advantages, and limitations of these strategies for mitigating anti-drug antibody (ADA) responses. Emerging technologies such as nanobody technology and transgenic mouse platforms are also introduced. A foundational constraint across these platforms is the limited annotation of canine and feline immunoglobulin germline genes. Other major challenges include species-specific production bottlenecks, the lack of unified standards for ADA detection, and the limited indication scope of approved drugs. Finally, future directions for developing low-immunogenicity therapeutic antibodies for companion animals are proposed, aiming to provide strategic insights for the rational development and clinical translation of such antibodies.",
-      "categories": []
-    },
-    {
-      "pmid": "43094787",
-      "title": "Effect of low-pass filtering on the reliability of center of pressure data in static posturography in dogs.",
-      "journal": "Frontiers in Veterinary Science",
-      "authors": "Wegscheider J, Lutonsky C, Aghapour M, Affenzeller N, Peham C, Bockstahler B",
-      "date": "2026 11 26",
-      "dateObject": "2026 11 26",
-      "abstract": "Center of pressure (COP) analysis is widely used to assess postural stability in dogs; however, methodological variability-particularly regarding data filtering and measurement duration-limits comparability across studies. This study evaluated the effect of low-pass filtering on the reliability of COP parameters and its potential to reduce measurement duration and sampling requirements. COP data from 16 clinically sound dogs during quiet standing were analyzed using a pressure platform. A previously published dataset was expanded and re-analyzed by applying a 4th-order Butterworth low-pass filter with cutoff frequencies of 6 Hz and 10 Hz. COP parameters were calculated across multiple measurement durations (1-10 s) and sequence combinations. Reliability was assessed using intraclass correlation coefficients (ICC) for inter-observer agreement and test-retest consistency. Inter-observer reliability was excellent for all parameters regardless of filtering. Low-pass filtering improved test-retest reliability, particularly for short measurement durations, and reduced the number of sequences required to achieve the predefined reliability threshold (ICC &#x2265; 0.60). The 6 Hz filter showed a consistent but modest advantage over 10 Hz, especially for shorter recordings. However, significant differences between measurement durations persisted despite filtering. In conclusion, low-pass filtering enhances the reliability and efficiency of canine COP analysis, enabling shorter and thus more feasible measurement protocols without compromising data consistency. However, measurement duration remains a critical factor, emphasizing the need for standardized protocols.",
-      "categories": []
     },
     {
       "pmid": "43094045",
@@ -2003,18 +2032,6 @@
       ]
     },
     {
-      "pmid": "43021591",
-      "title": "K-number-based selection in Danish dachshunds: offspring outcomes and implications for genetic diversity.",
-      "journal": "Journal of Veterinary Internal Medicine",
-      "authors": "Sullivan S, Kutzler MA",
-      "date": "2026 11 13",
-      "dateObject": "2026 11 13",
-      "abstract": "In dachshunds, the number of calcified discs (K-number [KN]) is one heritable determinant of the risk of intervertebral disc disease and is used for breeding selection in some countries; however, there are no prior reports of offspring KN outcomes or the effect of KN selection on size of the effective breeding population (Ne). To determine whether progressively limiting breeding eligibility to dogs with lower KNs would: (1) improve offspring KN outcomes and (2) reduce the effective population size of the breeding population below a threshold that risks genetic bottleneck. Danish dachshunds (n&#xa0;=&#xa0;2120) with KN recorded to a public database from 1993 to 2024. This retrospective study analyzed KN records from 2120 dogs screened between 1990 and 2024. Associations between parental KN and offspring KN phenotype were evaluated using parent-offspring regression and cumulative-link ordinal models. Worse offspring KN was predicted by both worse sire (P&#xa0;=&#xa0;4.8&#xa0;&#xd7;&#xa0;10-6; odds ratio [OR] 1.3; 95% CI, 1.16-1.45) and dam (P&#xa0;=&#xa0;3.3&#xa0;&#xd7;&#xa0;10-5; OR 1.3; 95% CI, 1.13-1.40) KN. Increasingly stringent parental KN selection was associated with improved offspring KN distributions, with predicted next-generation mean KN decreasing from 2.26 under K&#xa0;&#x2264;&#xa0;4 selection to 1.54 under K0 selection. However, more stringent selection reduced effective breeding population size below thresholds associated with genetic bottleneck risk (eg, standard wirehaired: Ne&#xa0;=&#xa0;179 under K&#xa0;&#x2264;&#xa0;4 vs Ne&#xa0;=&#xa0;52 under K0). Increasingly stringent limitation of parent KN was associated with lower-KN offspring groups but also decreased effective population size, highlighting the need to balance disease-risk reduction against preservation of genetic diversity. Intervertebral disc disease (IVDD) is a common health problem in dachshunds. We evaluated a Danish breeding program designed to reduce IVDD prevalence in dachshunds by selecting breeding dogs based on their K-number (KN), which is the number of calcified discs visible on radiographs. K-number is inherited and associated with a dog&#x2019;s risk of IVDD. Compared with FGF4L2 (CDDY)-based selection, KN-based selection might be preferable because it better reflects overall inherited IVDD risk in a disease influenced by multiple genes. We found that parent KN was a predictor of offspring KN. The heritability of KN supports its use in selective breeding, and dogs produced through the program had improved KN scores corresponding to an estimated 19% reduction in IVDD prevalence. Stricter breeding restrictions resulted in better offspring KNs but also reduced the size of the eligible breeding population. For most dachshund varieties, stringent restrictions reduced breeding populations to levels that risk loss of genetic diversity. Although KN-based selection is currently limited by the number of scored breeding dogs, mandatory KN screening of all dachshunds used for breeding in Denmark as of 2026 might increase the effective breeding population sizes.",
-      "categories": [
-        "neurology"
-      ]
-    },
-    {
       "pmid": "43021523",
       "title": "EXPRESS: Biomechanical evaluation of feline sacroiliac joint stabilization using a single short cannulated compression headless screw: A cadaveric study.",
       "journal": "Journal of Feline Medicine and Surgery",
@@ -2717,19 +2734,6 @@
       "categories": [
         "internalMedicine",
         "neurology"
-      ]
-    },
-    {
-      "pmid": "42972163",
-      "title": "Dose-response effects of dietary luteolin-loaded chitosan nanoparticles on growth and physiological responses of post-weaning rabbits reared under summer heat stress.",
-      "journal": "Veterinary Research Communications",
-      "authors": "Thagfan FA, Al-Hoshani N, Mohamed RAEH, Ahmed KAE, Abdelnour SA, Abd-Elkarim MM",
-      "date": "2026 11 03",
-      "dateObject": "2026 11 03",
-      "abstract": "Applying nanotechnology to promote sustainable livestock production and mitigate the adverse impacts of rising global temperatures on animal health has received critical attention. In the existing research, we synthesized luteolin-loaded chitosan nanoparticles (NLU) and evaluated their efficacy in mitigating heat stress (HS) in growing rabbits by investigating growth performance, immune response, oxidative stress, tissues integrity, antioxidant defenses, inflammatory markers, and apoptotic cascades. A total of 120 weaned growing rabbits (New Zealand white breed) were randomly assigned to four experimental groups (30 rabbits per group, with 30 replicates per group) and raised under summer condition during a 9 weeks trial. Treatments consisted of a basal control diet (HS group) or the basal diet fortified with 25 (NLU25), 50 (NLU50), or 100 (NLU100) mg/kg of NLU. The temperature-humidity index (THI) was 30.65, calculated from ambient temperature and relative humidity, confirming that the rabbits experienced severe HS. The prepared NLU nanoparticles exhibited a mean hydrodynamic diameter of 138.5&#xa0;nm, a polydispersity index of 0.380, and a positive zeta potential of +&#x2009;54.5 mV. Dietary NLU supplementation exhibited a significant quadratic dose-response effect on growth performance (P&#x2009;<&#x2009;0.05), with the NLU50 and NLU100 treatments eliciting the most pronounced protective effects relative to the HS group. Dietary NLU supplementation significantly decreased serum lipid profiles, liver enzymes, and renal function markers (P&#x2009;<&#x2009;0.05). Specifically, NLU quadratically increased glutathione peroxidase (GPx), catalase (CAT) levels, and total antioxidant capacity (TAC, linear effect), alongside immunoglobulin concentrations (IgM and IgG) (P&#x2009;<&#x2009;0.05). Conversely, oxidative stress indicators (myeloperoxidase and MDA) and cell death biomarkers (caspase-3 and CK-18) were markedly reduced (P&#x2009;<&#x2009;0.001) in quadratic manner. Furthermore, NLU supplementation quadratically attenuated the inflammatory response by decreasing the serum inflammatory makers including nuclear factor-kappa B (NF-&#x3ba;B), tumor necrosis factor-alpha (TNF-&#x3b1;), interleukin-4 (IL-4), interleukin-1 beta (IL-1&#x3b2;), and interleukin-8 (IL-8) alongside significant increase of nitric oxide levels (P&#x2009;<&#x2009;0.001). Consequently, dietary NLU effectively preserved the histoarchitectural integrity of both hepatic and intestinal tissues under heat-stress conditions. Overall, dietary inclusion of 50 or 100&#xa0;mg/kg NLU effectively showed beneficial effects on growth indices in rabbits exposed to heat stress by preserving tissue histoarchitecture, remodeling metabolic and redox homeostasis, boosting immune competence, and suppressing inflammatory and apoptotic signaling cascades.",
-      "categories": [
-        "internalMedicine",
-        "oncology"
       ]
     },
     {
