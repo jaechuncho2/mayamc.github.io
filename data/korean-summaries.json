@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T02:23:42.797Z",
+  "updated_at": "2026-12-07T02:35:28.980Z",
   "summaries": {
     "41759291": {
       "brief_summary": "개에서 요로 증상으로 방문한 환자의 소변을 대상으로, 임상 수의 진료실에서 요중 세균 배양을 직접 도말·배양하는 기법을 시연한 연구이다. 멸균 1-µL 접종 루프로 혈액한천(5% sheep's blood)과 MacConkey 한천 이중배지에 도말한 뒤 35–37°C에서 16–24시간 배양하여 성장 여부를 확인했고, 전체의 대다수(70–80%)는 무성장이었다. 임상적 의의는 비용 효율적인 스크리닝으로서 음성 샘플에 대해 외부 참조실험실 의뢰를 줄여 항생제 관리(antimicrobial stewardship)와 클라이언트 자원 활용을 촉진한다는 것이다.",
@@ -10055,6 +10055,62 @@
       "title": "Skin-Lesion and Pruritus Outcomes of a Palmitoylethanolamide-Containing Supplement in Dogs With Predominantly Mild Atopic Dermatitis: A Controlled Parallel-Group Trial.",
       "journal": "Veterinary Dermatology",
       "generated_at": "2026-12-06T02:22:33.342Z",
+      "model": "gpt-5-mini"
+    },
+    "43140425": {
+      "brief_summary": "본 연구는 2013–2025년 사이 개에서 수지 개질 칼슘 실리케이트 계열 재료( Ther aCal LC, 이하 TC)를 사용한 활수질치료(VPT)의 방사선·임상 결과를 후향적으로 평가하였다. 68마리에서 107개의 치아가 포함되었고 전체 성공률은 91.6%(98/107)였으며, 외상성 부정교합 치료에서는 96%(96/100)로 양호했으나 치아 골절에서는 28.6%(2/7)로 낮았다. 치료 적응증과 수질 노출 기간 >24시간이 실패와 유의하게 연관되어 있어, 통제된 의도적 노출 상황(예: 부정교합 교정 시)에 TC 사용 후 결과가 양호하다는 예비적 근거를 제시한다.",
+      "detailed_summary": "본 연구는 단일 기관의 의무기록과 치과 방사선 사진을 이용한 후향적 코호트 분석으로, 치료 시점과 최소 1회 이상 전신마취 재검 시의 방사선 소견을 포함한 완전한 기록이 있는 증례를 선별하였다. 총 68마리에서 107개의 치아가 포함되었고, 최종 전신마취 재검까지의 중앙값 추적 기간은 248일이었다. 결과는 임상·방사선 소견에 따라 성공/실패로 분류되었고 전체 성공률은 91.6%였으며, 적응증별로는 부정교합 96% vs 골절 28.6%로 차이를 보였다. 재료가 수질 깊숙이 침투한 경우는 3개 치아(2.8%)였고 이들 모두 성공으로 분류되었다. 통계적으로 두 가지 회귀모형에서 치료 적응증과 수질 노출 시간 >24시간이 실패의 오즈를 유의하게 증가시키는 요인으로 나타났다(p < 0.05). 그러나 골절군은 사례 수가 7건으로 임상 양상 변이가 커 해석에 제한이 있었고, 전체 표본 크기와 데이터 불균형이 통계적 해석과 타 연구와의 직접 비교를 제한한다. 문헌상 칼슘수산화물 및 MTA 대비 TC의 취급 특성이 우수하다는 점을 고려할 때, 본 결과는 특히 통제된 의도적 수질 노출(부정교합 교정 등) 상황에서 TC를 추후 연구할 가치가 있는 펄프 드레싱 재료로 제시하는 예비적 근거를 제공한다.",
+      "title": "Radiographic and clinical outcome of vital pulp therapy using a resin-modified calcium silicate material: a retrospective study of 107 teeth in 68 dogs (2013-2025).",
+      "journal": "Frontiers in Veterinary Science",
+      "generated_at": "2026-12-07T02:35:01.812Z",
+      "model": "gpt-5-mini"
+    },
+    "43140636": {
+      "brief_summary": "12세 중성화 암컷 단모 고양이에서 1개월 전부터 발생한 상기도 소음 증가를 평가한 증례보고이다. CT에서 후부 비강에서 전방 비인두에 이르는 종괴가 확인되어 전방 구개절제술(rostral staphylectomy)로 제거했고 조직검사에서 비인두 타액선 과형성(salivary gland hyperplasia)으로 진단되었다. 수술 후 10개월 경과에서 상기도 소음이 소실되고 삶의 질이 양호하여, 저자들은 비인두 부위 종괴 병변의 감별진단으로 이 질환을 고려해야 한다고 제시한다.",
+      "detailed_summary": "증례는 12세 중성화 암컷 단모 고양이 한 마리로, 1개월 전 급성 발생한 상기도 소음 증가로 내원하였다. 신체검사에서는 흡기성 스테르터와 약간의 호흡 노력 증가 및 좌측 비강에서의 공기 흐름 저하가 관찰되었다. CT 검사에서 후부 비강과 전방 비인두에 걸친 종괴가 확인되었고, 이를 제거하기 위해 전방 구개절제술(rostral staphylectomy)을 시행하였다. 수술로 제거한 병변의 조직병리 검사에서 타액선 과형성(salivary gland hyperplasia)으로 진단되었다. 수술 후 10개월 시점에 소유주는 상기도 소음의 부재와 양호한 삶의 질을 보고하였다. 저자들은 본 증례가 고양이에서 비인두 타액선 과형성에 대한 최초 보고라고 하며, 비록 드물지만 고양이의 비인두 종괴상 병변의 감별진단으로 인식되어야 한다고 결론지었다. (단일 증례 보고로서 일반화에는 제한이 있다.)",
+      "title": "Feline nasopharyngeal salivary gland hyperplasia.",
+      "journal": "JFMS Open Reports",
+      "generated_at": "2026-12-07T02:35:28.948Z",
+      "model": "gpt-5-mini"
+    },
+    "43140813": {
+      "brief_summary": "후향적 연구로 개의 림프구 수와 혈청 알부민 농도 곱(림프구-알부민 곱, LA)을 평가하여 LA가 간질과 연관되는지 확인했다. 전체 90마리의 간질 개(특발성 간질[IE] 53마리, 구조적 간질 37마리)와 대조군(건강한 개 31마리, 비간질성 뇌질환 29마리)을 검토했다. LA는 간질 개에서 건강한 개보다 유의하게 낮았고, 구조적 간질이 특발성 간질보다 더 낮았다. 또한 특발성 간질에서 페노바르비탈 치료 중 발작이 재발했을 때 LA가 이전 무발작 추적 시점보다 유의하게 감소했다는 결과를 보였다.",
+      "detailed_summary": "후향적 차트 리뷰 연구로 총 90마리의 간질 개(특발성 간질[IE] 53마리, 구조적 간질 37마리)와 건강한 개 31마리, 비간질성 뇌질환 개 29마리를 포함했다. 평가 지표는 림프구 수와 혈청 알부민 농도의 곱인 LA였다. 연구에서는 간질의 경과, 마지막 발작 시점, 총 발작 횟수, 군발 발작 또는 지속발작(status epilepticus) 유무 등 임상적 특성을 기록했다. 결과적으로 LA는 간질(IE 및 구조적 간질 모두) 개에서 건강한 개보다 유의하게 낮았고, 구조적 간질이 특발성 간질보다 더 낮은 LA 값을 보였다. 추가로 페노바르비탈 투여 후 추적된 특발성 간질 7마리를 검토한 결과, 페노바르비탈을 최소 14일 이상 투여했고 그 이전 추적기에는 발작이 없었던 상태에서 발작이 재발한 방문 시 LA가 이전 방문보다 유의하게 낮았다. 저자들은 LA가 개의 간질과 연관되며 병인(etiology)과 발작 재발 여부에 따라 차이가 있음을 제시했다. 그러나 결론의 임상적 의미를 확정하려면 더 큰 코호트와 표준화된 혈액 채취를 포함한 전향적 연구가 필요하다고 제시했다.",
+      "title": "Evaluation of lymphocyte count and albumin concentration product in dogs with epilepsy.",
+      "journal": "Frontiers in Veterinary Science",
+      "generated_at": "2026-12-07T02:34:52.582Z",
+      "model": "gpt-5-mini"
+    },
+    "43140823": {
+      "brief_summary": "17세 암컷 중성화 실내단모묘에서 전신성 고혈압, 저칼륨혈증, 경부 복굴곡을 주소로 검사한 결과 우측 부신 종괴가 확인되었고, 혈중 알도스테론 농도(radioimmunoassay) 2786 pmol/l로 1차성 고알도스테론증이 의심되었다. 환아는 RAAS(renin-angiotensin-aldosterone system)를 활성화할 수 있는 아몰로디핀(amlodipine)을 투여받고 있었으나, RAAS의 평형 분석에서는 알도스테론이 2137 pmol/l로 유의하게 높고 안지오텐신 II는 상승하지 않았으며 알도스테론/안지오텐신 II 및 알도스테론/플라즈마 레닌 활성도(대체지표) 비가 크게 증가해 부신 종양에서 비정상적 과분비가 의심되었다. 우측 부신절제술 후 병리에서 부신 선암종으로 확인되었고, 저자들은 종양성 알도스테론 분비를 지지하는 포괄적 RAAS 프로파일링의 잠재적 임상 유용성을 제시하였다.",
+      "detailed_summary": "증례는 17세 암컷 중성화 실내단모묘 1마리로, 전신성 고혈압·저칼륨혈증·경부 복굴곡으로 검사받아 복부 초음파에서 우측 부신 종괴가 발견되었다. 초기 혈중 알도스테론은 radioimmunoassay로 2786 pmol/l였으나, 환묘는 아몰로디핀을 투약 중이어서 약물이 RAAS를 활성화해 알도스테론을 증가시킬 가능성이 있었다. 이에 RAAS(renin-angiotensin-aldosterone system)의 평형 분석을 시행한 결과 알도스테론은 2137 pmol/l로 여전히 크게 상승하였으나 안지오텐신 II는 상승하지 않았다. 알도스테론/안지오텐신 II 비율과 알도스테론/플라즈마 레닌 활성도(대체지표) 비율이 현저히 증가하여 다른 RAAS 성분에 비해 알도스테론 분비가 부적절하게 높음을 시사하였다. 환묘는 우측 부신절제술을 받았고 조직검사에서 부신 선암종(adrenal adenocarcinoma)으로 확진되었다. 저자들은 이 단일 증례에서의 포괄적 RAAS 프로파일링 결과가, 특히 RAAS를 교란할 수 있는 약물 투여 상황에서도 알도스테론 분비성 부신종양 진단을 보조할 잠재적 가치를 시사한다고 결론지었다. 단, 본 연구는 단일 증례보고이므로 일반화는 불가하며 추가 연구가 필요하다고 명시하고 있다.",
+      "title": "Renin-angiotensin-aldosterone system profiling in a cat with primary hyperaldosteronism.",
+      "journal": "JFMS Open Reports",
+      "generated_at": "2026-12-07T02:35:20.028Z",
+      "model": "gpt-5-mini"
+    },
+    "43142482": {
+      "brief_summary": "이 논문은 고유 및 야생 동물을 포함한 가축과 반려동물에서 고환 미세침 흡인 세포진검사(TFNAC)의 절차·진단적 유용성·세포계수 지표(SEI, SPI) 및 안전성 프로파일을 종합적으로 검토한 문헌고찰이다. 표준 임상 샘플링은 국소 또는 영역 마취 하에 20–24G 미세침을 사용하고 May-Grünwald-Giemsa 또는 빠른 로마노프스키 염색으로 검사하며, 적절히 시행된 경우(반추축·개 1–3회, 고양이 최대 8회 천자) 일시적 간질성 미세혈종이 4–14일 내 흡수되고 만성 섬유화나 혈액-고환 장벽 손상을 유발하지 않는 것으로 보고된다. 임상적 의미로 TFNAC는 불임 원인 규명과 번식수 관리에 실무적으로 적용 가능한 보조 진단법이지만, 종별 해부학적 특성과 근거 수준에 따라 일상적 채택이 달라진다.",
+      "detailed_summary": "이 문헌고찰은 가축, 반려동물 및 야생동물에서 TFNAC(Testicular fine-needle aspiration cytology)의 시술 프로토콜, 진단적 유용성, 세포계수 기준(SEI, SPI) 및 생물안전성 데이터를 종합·비평하였다. 표준적 샘플링은 20–24G 미세침을 사용하고 국소·영역 마취 하에서 시행하며 도말은 May-Grünwald-Giemsa 또는 빠른 로마노프스키 계열 염색으로 세르톨리세포 및 정자 지수를 계수하는 방식이 보고되었다. 초음파, 미세혈류 평가 및 병리 소견들은 기계적 조직 손상이 국한된 간질성 미세혈종으로 나타나며 이는 4–14일 내에 흡수되고 만성적 실질 섬유화나 혈액-고환 장벽 파괴를 유발하지 않는다고 설명한다. 종별·종횡적 종적 추적 연구들은 적절히 시행된 TFNAC(반추축·개 1–3회, 고양이 최대 8회)가 음낭 온도 조절, 고환 부피, 내분비 분비, 정자 운동성 지표, 동결저항성 및 현장 수정률에 유해한 영향을 미치지 않는다는 방향성을 보고했다. 저자들은 TFNAC가 침습적 생검과 절차적으로 구별되며 현장 적용에 현실적인 보조 진단법임을 제시하나, 근거의 상대적 수준과 종별 해부학적 차이가 일상적 채택에 영향을 미친다는 점을 한계로 지적한다.",
+      "title": "Evaluation of testicular fine-needle aspiration cytology in domestic and wild animals: a review.",
+      "journal": "Veterinary Research Communications",
+      "generated_at": "2026-12-07T02:35:11.811Z",
+      "model": "gpt-5-mini"
+    },
+    "43144578": {
+      "brief_summary": "후향적 연구에서 클러스터 발작(cluster seizures, CS)을 보인 개 53마에게 벤조디아제핀 투여 후 페노바비탈(phenobarbital, PB)을 정맥(6 mg/kg) 및 근육(6 mg/kg)으로 나누어 총 12 mg/kg 로딩했다. 24시간 입원 기간 동안 추가 임상적 발작이 없었던 증례는 43/53 (81.1%)였고, 추가 발작을 보인 8마인 경우 6 mg/kg IM 구제용 PB 투여 후 더 이상의 발작은 관찰되지 않았다(2마는 계속 발작). 중대한 이상반응은 기록되지 않았다; 그러나 비교군이 없어 약제 효과나 우월성을 단정할 수 없으므로 전향적 대조연구가 필요하다.",
+      "detailed_summary": "2020–2025년 사이에 CS로 치료받은 53마리의 임상 개를 대상으로 한 후향적 연구이다. 초기 처치는 필요 시 벤조디아제핀 투여 후 PB를 12 mg/kg으로 분할(정맥 IV 6 mg/kg, 근육 IM 6 mg/kg)하여 로딩했고, 추가 발작 시 6 mg/kg IM의 구제용 PB를 투여했다. 1차 평가변수는 초기 로딩 후 24시간 입원 기간 내 추가 임상적 발작의 부재였고, 이 기준을 만족한 개는 43/53 (81.1%; 95% CI 68.6%–89.4%)였다. 8마리(15.1%; 95% CI 7.8%–27.1%)는 추가 발작을 보여 구제용 PB를 받았고 이들에서는 추가 발작이 더 이상 관찰되지 않았다. 2마리(3.8%; 95% CI 1.0%–13.0%)는 구제 치료에도 불구하고 지속적인 발작을 보였다. 연구는 중대한 약물 관련 이상반응을 보고하지 않았으나, 후향적 설계와 비교군 부재로 인해 PB 투여의 인과적 유효성이나 다른 치료법에 대한 우월성을 입증하지는 못한다.",
+      "title": "Efficacy of combined intravenous and intramuscular phenobarbital for the control of cluster seizures in dogs: a retrospective study of 53 cases.",
+      "journal": "Journal of Veterinary Internal Medicine",
+      "generated_at": "2026-12-07T02:34:39.744Z",
+      "model": "gpt-5-mini"
+    },
+    "43144579": {
+      "brief_summary": "7개월령 암컷 아메리칸 쇼트헤어 고양이가 호흡곤란과 역류로 내원하여 심초음파와 ECG 동기화 심장 CT로 평가한 결과, 심방 좌우배열 역위(atrial situs inversus)와 방실 불일치(AV discordance), 심실-동맥 불일치(ventriculoarterial discordance)가 확인되어 mirror-image 선천성 교정 대혈관 전위(congenitally corrected transposition of the great arteries, ccTGA) 및 폐동맥 협착으로 진단되었다. CT에서는 우이상 쇄골하동맥으로 인한 식도 협착, 무비장(asplenia) 및 장기 이형(heterotaxy)도 동반되어 있었다. 본 증례는 심초음파와 ECG-게이티드 심장 CT의 다중모달 영상이 생전 진단을 가능하게 했다는 임상적 의의를 시사한다.",
+      "detailed_summary": "증례보고로 7개월령 중성화되지 않은 암컷 아메리칸 쇼트헤어 고양이를 대상으로 하였다. 주 증상은 호흡곤란과 구역(역류)이며 사용된 주요 진단법은 심초음파와 ECG 동기화(ECG-gated) 심장 CT였다. 영상에서 좌측 심방이 두 정맥(cranial and caudal vena cavae)을 받고 우측 심방이 폐정맥을 받는 심방 좌우배열 역위가 관찰되었다. 형태학적 우심방(좌측)이 형태학적 좌심실(LV)과 연결되고 형태학적 좌심방(우측)이 형태학적 우심실(RV)과 연결되는 방실 불일치가 확인되었으며, 형태학적 LV에서 폐동맥이, 형태학적 RV에서 대동맥이 기원하는 심실-동맥 불일치로 ccTGA가 진단되었다. 추가로 폐동맥 협착이 관찰되었고 CT에서 우이상 쇄골하동맥 관련 식도 협착, 무비장(asplenia) 및 장기 이형(heterotaxy)이 동반됨이 확인되었다. 결론적으로 심초음파와 ECG-게이티드 심장 CT의 병행 영상이 본 증례의 생전 진단을 가능하게 했으나, 단일 증례 보고이므로 일반화할 수 없는 제한점이 있다.",
+      "title": "Mirror-image congenitally corrected transposition of the great arteries in a cat.",
+      "journal": "Journal of Veterinary Internal Medicine",
+      "generated_at": "2026-12-07T02:34:30.828Z",
       "model": "gpt-5-mini"
     }
   }
