@@ -1,16 +1,189 @@
 {
-  "updated_at": "2026-12-07T02:34:16.150Z",
+  "updated_at": "2026-12-08T07:07:11.969Z",
   "papers": [
     {
       "pmid": "43144579",
       "title": "Mirror-image congenitally corrected transposition of the great arteries in a cat.",
       "journal": "Journal of Veterinary Internal Medicine",
       "authors": "Hiramoto M, Shiozawa N, Ishikawa C, Tanaka K, Sekiguchi N, Goya S",
-      "date": "2026 12 06",
-      "dateObject": "2026 12 06",
+      "date": "2026 12 07",
+      "dateObject": "2026 12 07",
       "abstract": "A 7-month-old intact female American shorthair cat was referred for dyspnea and regurgitation. Echocardiography and cardiac computed tomography (CT) with electrocardiography (ECG) gating demonstrated atrial situs inversus, with the left-sided atrium receiving the cranial and caudal vena cavae and the right-sided atrium receiving the pulmonary veins. The left-sided morphologic right atrium was connected to the morphologic left ventricle (LV), whereas the right-sided morphologic left atrium was connected to the morphologic right ventricle (RV), indicating atrioventricular discordance. The pulmonary artery originated from the morphologic LV, whereas the aorta arose from the morphologic RV, indicating ventriculoarterial discordance. Moreover, pulmonary stenosis was also observed. Consequently, the cat was diagnosed with mirror-image congenitally corrected transposition of the great arteries (ccTGA) with pulmonary stenosis. CT further demonstrated esophageal stenosis associated with an aberrant right subclavian artery, asplenia, and heterotaxy. Multimodal imaging using echocardiography and cardiac CT with ECG gating facilitated antemortem diagnosis of mirror-image ccTGA.",
       "categories": [
         "cardiology"
+      ]
+    },
+    {
+      "pmid": "42901211",
+      "title": "Target-controlled infusion of propofol induces rapid hypertriglyceridemia in healthy cats.",
+      "journal": "American Journal of Veterinary Research",
+      "authors": "Arboit F, Mangini LT, Gasparotto JC, Griebeler LB, Oliveira JO, Vieira LS, Ohashi GS, Cadi&#xf1;anos VDS, Paraguass&#xfa; AO, Oberbeck EV, de Souza LB, Freitas GC, Floriano BP, Soares AV",
+      "date": "2026 12 07",
+      "dateObject": "2026 12 07",
+      "abstract": "To evaluate serum triglyceride concentrations during target-controlled infusion (TCI) of propofol in healthy cats undergoing elective orchiectomy and to investigate the relationship between cumulative propofol dose and triglyceride concentrations. 8 healthy male cats were anesthetized using propofol administered via a TCI system targeting a plasma concentration of 7 &#xb5;g/mL for 45 minutes. Blood samples were collected at baseline, after premedication, immediately after induction, and at 20 and 40 minutes of infusion for determination of serum triglyceride concentrations. Serum triglycerides increased significantly following propofol administration, with elevations detectable immediately after induction. Median concentrations were 41 mg/dL (range, 31 to 75) at baseline, 32 mg/dL (range, 20 to 99) after premedication, 128 mg/dL (range, 72 to 215) immediately after induction, 132 mg/dL (range, 106 to 227) at 20 minutes of infusion, and 143 mg/dL (range, 57 to 230) at 40 minutes of infusion. During anesthesia, 75% of the animals exceeded the reference interval for triglycerides. No significant correlation was observed between propofol cumulative doses and triglyceride concentrations. Target-controlled propofol infusion is associated with a rapid increase in serum triglyceride concentrations in cats even during short anesthetic procedures. Given the use of prolonged propofol infusions in veterinary anesthesia, these findings highlight the importance of considering potential changes in serum triglyceride concentrations, particularly in patients with underlying lipid or metabolic dysfunction.",
+      "categories": []
+    },
+    {
+      "pmid": "43145446",
+      "title": "Dual inhibition of PLK1 and CDK1/2 selectively suppresses the growth of canine squamous cell carcinoma cell lines with truncating TP53 mutations.",
+      "journal": "BMC Veterinary Research",
+      "authors": "Miyamoto R, Tamura K, Bonkobara M",
+      "date": "2026 12 07",
+      "dateObject": "2026 12 07",
+      "abstract": "Canine squamous cell carcinoma (SCC) remains a clinically challenging malignancy with limited therapeutic options for advanced or non-resectable cases. In this study, canine SCC cell lines harboring truncating TP53 mutations were identified, and TP53-associated therapeutic vulnerabilities were investigated. Genetic analysis of TP53 in five canine SCC cell lines revealed premature termination codon-generating mutations in two lines: c.207_208insC (p.Thr70Hisfs*82) and c.234_235delinsA (p.Trp78*). TP53 protein could not be detected in western blot analysis of cell lines carrying these mutations. Although treatment with polo-like kinase 1 (PLK1) inhibitors alone (volasertib, BI2536, or GSK461364) did not induce selective growth inhibition, combined treatment with volasertib and the cyclin-dependent kinase (CDK)1/2 inhibitor BMS-265246 resulted in selective and synergistic growth suppression in TP53-mutant cell lines. PLK1 and CDK1/2 cooperatively regulate G2/M progression via interconnected signaling pathways negatively regulated by TP53. Loss of TP53 may therefore increase cellular dependence on PLK1-CDK1/2 signaling, providing a potential mechanistic basis for the observed selective sensitivity to dual inhibition. These findings highlight the potential for exploiting TP53 loss-associated vulnerabilities in canine SCC and suggest further investigation into PLK1-CDK1/2 co-targeting strategies is warranted.",
+      "categories": [
+        "oncology"
+      ]
+    },
+    {
+      "pmid": "43025691",
+      "title": "A rare case of disseminated mucocutaneous candidiasis in a dog.",
+      "journal": "Topics in Companion Animal Medicine",
+      "authors": "Soares FS, Pimentel PAB, Almeida IO, Cravo DLM, Horta RDS",
+      "date": "2026 12 07",
+      "dateObject": "2026 12 07",
+      "abstract": "A 6-year-old, neutered, male, mixed-breed dog was referred to the oncology team with numerous ulcerated nodules distributed throughout the skin and mucocutaneous regions. With the initial suspicion of a recurrent canine transmissible venereal tumor, fine-needle aspiration cytology was performed on a 5&#x202f;&#xd7;&#x202f;4&#x202f;cm ulcerated nodule in the ventral abdomen; however, the findings were similar to reactive cutaneous histiocytosis. The dog was then referred for biopsy and histopathological examination, which confirmed chronic pyogranulomatous dermatitis with intralesional fungal structures. Culture enabled a conclusive diagnosis of a rare case of disseminated mucocutaneous candidiasis (DMC). Treatment with itraconazole was administered, with complete clinical remission achieved within two months, demonstrating the importance of appropriate diagnosis and therapy.",
+      "categories": [
+        "internalMedicine",
+        "oncology",
+        "dermatology"
+      ]
+    },
+    {
+      "pmid": "43020466",
+      "title": "Electrochemotherapy for urinary bladder botryoid rhabdomyosarcoma in a dog: case report.",
+      "journal": "Topics in Companion Animal Medicine",
+      "authors": "Holliday PB, Nakagaki KYR, Dias RG, Horta RDS, Pimentel PAB",
+      "date": "2026 12 07",
+      "dateObject": "2026 12 07",
+      "abstract": "Urinary bladder rhabdomyosarcoma (RMS) is a rare malignant neoplasm in dogs, most commonly affecting young animals and frequently arising from the trigone region, where complete surgical removal is challenging. Reported median survival time for dogs with vesical RMS is 45 days, ranging from 20 to 120 days. This report describes the diagnosis and multimodal treatment of a six-month-old intact female Golden Retriever diagnosed with vesical botryoid rhabdomyosarcoma. The patient presented with urinary incontinence, dysuria, and hematuria and was initially treated for suspected cystitis without clinical improvement. Ultrasonography identified a bladder mass located in the trigone region, and exploratory cystotomy with surgical debulking was performed. Intraoperative electrochemotherapy with bleomycin was administered, followed by six sessions of systemic doxorubicin chemotherapy. Complete remission was achieved, but recurrence was noted after 183 days, and the patient presented a survival time of 277 days, exceeding previously reported outcomes for this neoplasm. Although disease progression ultimately occurred, this case suggests that incorporating electrochemotherapy into a multimodal protocol may improve locoregional control in infiltrative vesical rhabdomyosarcoma and potentially prolong survival in dogs affected by this malignancy.",
+      "categories": [
+        "internalMedicine",
+        "oncology",
+        "surgery"
+      ]
+    },
+    {
+      "pmid": "42906717",
+      "title": "Histomorphometric characterization of cardiac nodes in cattle, ponies, and cats.",
+      "journal": "Topics in Companion Animal Medicine",
+      "authors": "G&#xf3;mez-Torres F, Ballesteros-Acu&#xf1;a L, Ru&#xed;z-Saur&#xed; A",
+      "date": "2026 12 07",
+      "dateObject": "2026 12 07",
+      "abstract": "The sinoatrial node (SAN) and atrioventricular node (AVN) are essential components of the cardiac conduction system and play a critical role in initiating and propagating the electrical impulse. To characterize these cardiac nodes across different species, we examined the hearts of ten cattle, ten cats, and five male ponies without evidence of cardiac disease using conventional histological and immunohistochemical techniques. Morphometric parameters of the nodes and their constituent cells were quantified at different magnifications. The SAN displayed an oval morphology in all species. Its diameter was 888.58&#x202f;&#xb1;&#x202f;6.36&#x202f;&#x3bc;m in cats, 2143.17&#x202f;&#xb1;&#x202f;199.13&#x202f;&#x3bc;m in ponies, and 2033.28&#x202f;&#xb1;&#x202f;939.44&#x202f;&#x3bc;m in cattle. Mean nodal density was significantly higher in ponies than in cattle (p&#x202f;=&#x202f;0.011). Pacemaker (P) cells of the AVN were significantly larger in ungulate species than in cats (p&#x202f;<&#x202f;0.001). Heart bone (os cordis) was identified in all ten cattle hearts and in one cat heart, showing typical features of compact bone and bone marrow. Cartilaginous metaplasia was observed in all pony hearts and in 60% of cat hearts and was associated with reduced AVN size and cellularity in cats. These findings highlight important interspecies differences and contribute to the understanding of conduction system pathology in veterinary cardiology. The structural changes in the cardiac nodes in these species warrant more in-depth functional research, given the lack of functional cardiac assessment and the small sample size.",
+      "categories": [
+        "cardiology"
+      ]
+    },
+    {
+      "pmid": "42854896",
+      "title": "Biological response stability of refrigerated cosacthen after opening and non-hormonal effects of ACTH stimulation testing in healthy dogs.",
+      "journal": "Topics in Companion Animal Medicine",
+      "authors": "de Oliveira MC, Nogueira TB, Gouv&#xea;a FL, Oliveira JM, Trevizan L, P&#xf6;ppl &#xc1;G",
+      "date": "2026 12 07",
+      "dateObject": "2026 12 07",
+      "abstract": "The adrenocorticotropic hormone stimulation test (ACTHST) is widely used to evaluate adrenal reserve in dogs. This study assessed the effects of refrigerated storage of tetracosactide (Cosacthen) after opening for up to three weeks and investigated hematological, biochemical, and electrolyte changes following ACTH stimulation. Ten healthy beagle dogs (five males and five females) were enrolled. Each dog received tetracosactide (5 &#x3bc;g/kg, IV) at vial opening (T0) and at 7-day intervals over 3 weeks (T1 to T3), using aliquots from the same vial stored at 2-8&#xb0;C. Blood samples were collected before and 1 hour after ACTH administration to measure cortisol, hematology, biochemistry, and electrolytes. Clinical monitoring was performed after each test. Cortisol concentrations increased significantly after ACTH administration at all time points (T0-T3). Delta-cortisol was higher at T1 than at T0 (P&#x202f;=&#x202f;0.0104) and lower at T2 than at T1 (P&#x202f;=&#x202f;0.0059), with no differences among T0, T2, and T3. After ACTH administration, red blood cell count, hematocrit, hemoglobin, albumin, alkaline phosphatase, triglycerides, cholesterol, potassium, and total calcium decreased significantly, whereas glucose increased. All values remained within reference intervals, and no adverse effects were observed. Refrigerated storage of Cosacthen after opening did not alter cortisol responses. Post-ACTH changes in laboratory variables should be considered when interpreting results.",
+      "categories": [
+        "internalMedicine"
+      ]
+    },
+    {
+      "pmid": "42790675",
+      "title": "Reassessing neonatal hypoglycemia in kittens: Clinical relevance beyond the laboratory value.",
+      "journal": "Topics in Companion Animal Medicine",
+      "authors": "de Oliveira NMS, Carneiro MD, Talieri IC, Milken VMF, Gouv&#xea;a FN, Borin-Crivellenti S, Crivellenti LZ",
+      "date": "2026 12 07",
+      "dateObject": "2026 12 07",
+      "abstract": "The underdeveloped metabolism in newborn kittens, along with the quick use of liver sugar reserves and the limited ability to produce glucose, makes them prone to low blood sugar levels during this time. This condition may be potentially fatal, although reduced blood glucose values do not necessarily manifest with clinical signs. Fifteen neonatal kittens born to three clinically healthy pregnant queens were evaluated during the first three days of life. Apgar scoring was done daily, and blood glucose measurements began within the first hour after birth (T1), followed by evaluations every 2 hours, with a total of six measurements each day from T2 to T6. Samples were obtained via capillary puncture with alternating digital pads and analyzed using a glucometer validated for cats. A total of 270 glycemic measurements were performed, demonstrating instability during the first hours of life. On the first day, there was a mean glucose concentration of 61.7 &#xb1; 22.2 mg/dL. On the second day, it dropped to 53.9 &#xb1; 16.5 mg/dL. On the third day, metabolic recovery occurred (68.5 &#xb1; 14.7 mg/dL). All neonates maintained adequate Apgar scores and showed no clinical signs of hypoglycemia (< 50 mg/dL; weakness, apathy, or reduced suckling reflex). Marked fluctuations in blood glucose levels were observed during the first 48 hours, characterized by wide glycemic variability (22-165 mg/dL on day 1 and 21-86 mg/dL on day 2). A high frequency of hypoglycemic values was recorded, reaching 51.1% on the first day and 60% on the second, indicating initial metabolic instability despite intermediate mean glucose levels. Progressive stabilization was observed by the third day (range 26-95 mg/dL), with the rate of hypoglycemic events dropping to 22.2%, reflecting the maturation of neonatal metabolic homeostasis. Despite the laboratory diagnosis of hypoglycemia, none of the kittens exhibited clinical manifestations or required intervention.",
+      "categories": [
+        "internalMedicine"
+      ]
+    },
+    {
+      "pmid": "42437608",
+      "title": "Influence of prior administration of gabapentin and integrative practices on sedation scores, physiological parameters, and propofol requirement in cats sedated with dexmedetomidine.",
+      "journal": "Topics in Companion Animal Medicine",
+      "authors": "de Freitas VR, Neves VBD, Versteg N, Rodrigues ME, Gil JM, da Costa JT, Gehrcke MI, Cleff MB",
+      "date": "2026 12 07",
+      "dateObject": "2026 12 07",
+      "abstract": "This study evaluated the influence of prior gabapentin administration, associated or not with integrative practices, on sedation scores, physiological parameters, and propofol requirement in cats sedated with dexmedetomidine undergoing elective orchiectomy. Forty healthy cats (3.76 &#xb1; 0.69 kg) were enrolled (T0) and randomized into four groups (n = 10). GAB group received gabapentin (100 mg administered orally) under standard housing, GAB-GCW group received the same treatment but was housed in a cat ward with integrative practices. Control groups received placebo in a cat ward with integrative practices (GCW) or standard housing (GC). After 120 minutes, all cats received dexmedetomidine (5 &#xb5;g/kg IM). Heart rate (HR), respiratory rate (RR), systolic blood pressure (SBP), temperature and sedation scores were assessed before (T1) and 30 minutes after dexmedetomidine (T2). Propofol induction dose, recovery times and quality were recorded. In T1, GAB-GCW showed higher sedation scores [6 (3-9)] than GAB [3 (2-5)] and GC [3 (1-5)], but not GCW. In T2, GAB [9 (2-12)] and GAB-GCW [7.5 (5-12)] scored higher than GC and GCW. Propofol requirements were lower in GAB (4.2 &#xb1; 1.9 mg/kg) than GCW (6.8 &#xb1; 1.5 mg/kg) and GC (7.2 &#xb1; 2 mg/kg) but not GAB-GCW (5.4 &#xb1; 1.7 mg/kg). Gabapentin had no effect on physiological variables or recovery. In conclusion, 100 mg of gabapentin given 120 minutes before handling enhances dexmedetomidine sedation and provides a significant propofol-sparing effect for anesthetic induction in cats, while integrative practices independently influenced sedation but did not produce an additive effect when combined with gabapentin.",
+      "categories": [
+        "cardiology",
+        "internalMedicine"
+      ]
+    },
+    {
+      "pmid": "42365928",
+      "title": "Imaging diagnosis of intrauterine fetal death in a cat with singleton pregnancy.",
+      "journal": "Topics in Companion Animal Medicine",
+      "authors": "Imran S, Dar MU, Athar H, Qureshi B, Lone FA, Bhat GR",
+      "date": "2026 12 07",
+      "dateObject": "2026 12 07",
+      "abstract": "A 4-year-old intact 3.4 kg domestic mixed-breed queen presented with a 48-hour history of lethargy, polydipsia, inappetence, and sanguineous vaginal discharge. Abdominal palpation identified a firm, painful mid-abdominal mass. Hematology indicated a stress leukogram with granulocytosis and lymphopenia. Abdominal radiography demonstrated intracardiac gas accumulation and calvarial bone overriding, pathognomonic signs of intrauterine fetal death. Fetal biometry confirmed term gestation; pelvimetry established fetopelvic compatibility, excluding obstructive dystocia. Absence of pendulous soft tissue opacities along the thoracoabdominal mammary chains radiographically corroborated the clinical absence of mammary development, atypical at term. Abdominal ultrasonography revealed a heterogeneous echotexture with diffuse dirty acoustic shadowing and reverberation artifacts consistent with intrauterine and intrafetal emphysematous gas, alongside discrete clean acoustic shadowing artifacts attributable to hyperechoic mineralized skeletal foci of the macerated fetus. Additionally, a round, non-peristaltic structure presumed to represent the nongravid uterine horn was suggestive of concurrent purulent metritis. Laparotomy revealed no peritonitis or intra-abdominal adhesions. Ovariohysterectomy confirmed a single emphysematous fetus, weighing 176 g, with fetid serosanguinous exudate in the gravid horn and hemopurulent fluid in the contralateral horn. Recovery was uneventful; hematologic parameters normalized by week 4. Fetal overgrowth combined with attenuated cumulative cortisol production and insufficient myometrial mechanostimulation were proposed to have precluded luteolysis, causing primary uterine inertia and failure of parturition initiation. Absent mammary development corroborated luteolysis failure through sustained progesterone-mediated suppression of prolactin-driven lactogenesis. Cervical patency most likely facilitated ascending bacterial contamination, yielding emphysematous maceration rather than sterile mummification. In conclusion, multimodal diagnostic imaging is highly valuable in feline obstetrical emergencies, suggesting that singleton gestations represent a documented risk factor for dystocia that may justify rigorous monitoring as the patient approaches term.",
+      "categories": [
+        "internalMedicine",
+        "surgery"
+      ]
+    },
+    {
+      "pmid": "42320561",
+      "title": "Methylation analysis of LINE-1 elements in canine cutaneous mast cell tumors.",
+      "journal": "Topics in Companion Animal Medicine",
+      "authors": "Giorgini GB, Xavier JG, da Silva RAF, Bondan EF",
+      "date": "2026 12 07",
+      "dateObject": "2026 12 07",
+      "abstract": "LINE-1 (long interspersed nuclear element-1) is a family of related class I transposable elements in the DNA that is dispersed throughout the entire genome and the study of its methylation pattern is used in the understanding of several neoplasms. Canine mast cell tumors represent a frequent cutaneous neoplasm in veterinary practice presenting different degrees of malignancy and being classified according to their histological differentiation. In view of the current scientific scarcity of information in relation to the epigenetic pattern of neoplasms in domestic animals, this study aimed to verify whether there is correlation between the methylation pattern of LINE-1 with the different grading of canine mast cell tumors according to Kiupel classification. DNA and RNA were extracted from paraffinized healthy and neoplastic (classified as low-grade and high-grade) tissue samples using the phenol/chloroform/isoamyl alcohol and TRIzol&#xae; methods, respectively. LINE-1 methylation pattern and expression were quantified by qPCR. A higher LINE-1 expression was observed in neoplasms characterized with a higher degree of malignancy in relation to healthy samples and tumors with a lower degree of malignancy. It was also noted hypomethylation of the LINE-1 promoter region in both neoplastic mast cell tumor grades in relation to the healthy tissue, but no significant difference was found between low-grade and high-grade groups. Thus, high-grade tumors presented higher expression of LINE-1, suggesting the potential use of LINE-1 as a biomarker of genomic instability.",
+      "categories": [
+        "oncology",
+        "dermatology"
+      ]
+    },
+    {
+      "pmid": "43146709",
+      "title": "FelineVMA 2026 position statement on Cat Friendly interactions and handling.",
+      "journal": "Journal of Feline Medicine and Surgery",
+      "authors": "",
+      "date": "2026 12 07",
+      "dateObject": "2026 12 07",
+      "abstract": "",
+      "categories": []
+    },
+    {
+      "pmid": "42736627",
+      "title": "Beyond the bowl: behavioural, sensory and environmental strategies to support healthy ageing in cats.",
+      "journal": "Journal of Feline Medicine and Surgery",
+      "authors": "Hoummady S, Schoeman T, Bermingham E, Goyon A, Dowgray N",
+      "date": "2026 12 07",
+      "dateObject": "2026 12 07",
+      "abstract": "Supporting healthy ageing:Ageing in cats brings a shift in clinical priorities. While extending lifespan remains a primary concern for many owners, the clinical goal moves towards safeguarding health span, ensuring that added years are accompanied by maintained function and quality of life. With increasing numbers of aged cats, veterinarians face a growing incidence of dysrexia situations that markedly worsen prognosis, especially in the presence of comorbidities such as chronic kidney disease. Feeding difficulties in older cats rarely originate from the composition of the diet alone, however, and clinicians must therefore consider beyond diet formulations to the ways ageing cats interact with their environment and caregivers. Integrating ethology, sensory biology, pain assessment and environmental management with nutritional strategies is critical to quality of life in older feline patients.Thinking beyond nutritional composition:Cats are carnivores with distinct feeding behaviour characteristics that must be understood to provide appropriate nutritional recommendations, extending beyond the simple selection of a diet that meets nutrient requirements. Feeding strategies must take into account food distribution (spatial and temporal organisation of food presentation), the surrounding environment and the species' natural activity patterns. Ageing further increases the need to adapt the behavioural component of nutritional management. Ageing also affects olfaction, gustation, vision, hearing, circadian feeding rhythms, motor abilities and socio-cognitive function, all of which influence a cat's capacity to locate, access, evaluate and consume food. In addition, chronic pain may also reduce meal frequency and size, cognitive dysfunction may impair spatial navigation, disrupt foraging sequences or alter appetite, and systemic inflammation may exacerbate muscle loss and reduce behavioural engagement.Aims:This review calls for greater recognition of these intertwined mechanisms that affect a cat's dietary intake and urges clinicians to move 'beyond the bowl' when supporting ageing cats.Audience:This review is aimed at veterinary clinicians, nurses, technicians and feline behaviourists.",
+      "categories": [
+        "internalMedicine",
+        "neurology"
+      ]
+    },
+    {
+      "pmid": "42728580",
+      "title": "What goes in the bowl? Evidence-based nutrition for ageing domestic cats.",
+      "journal": "Journal of Feline Medicine and Surgery",
+      "authors": "Bermingham EN, Hoummady S, Schoeman T, Chandler M, Dowgray NJ",
+      "date": "2026 12 07",
+      "dateObject": "2026 12 07",
+      "abstract": "With the increasing life expectancy of domestic cats, there is a growing imperative to understand and address the unique nutritional needs of senior cats. This review critically examines current knowledge regarding the physiological changes associated with feline ageing, the nutritional requirements of older cats, and the gaps in research and regulatory nutritional standards that persist in this field. Despite the importance of nutrition, there are no official guidelines for senior or geriatric cats. Veterinary recommendations focus on energy, protein, fat (including essential fatty acids) and water, but these are largely extrapolated from adult cat requirements. The literature reveals a focus on canine ageing, with feline-specific studies remaining scarce. Where research exists, it highlights the benefits of enriched diets (e.g. fish oil, vitamins, B vitamins, arginine) and targeted supplementation (e.g. vitamin E, beta-carotene, linoleic acid, chicory root) in improving cognitive function, longevity and intestinal health. However, robust, contemporary evidence for nutritional interventions in ageing cats is limited. Energy requirements, which underpin diet formulation, are inconsistent between studies and largely rely on non-peer reviewed data (i.e. conference proceedings) or meta-analyses. Protein is central to feline health, yet optimal levels for seniors are not empirically established, and age-related amino acid requirements are largely unexplored. Fat digestibility may decline with age, but the impact on fat-soluble nutrient status (e.g. vitamins A, D, E, K) is not well understood. Micronutrient deficiencies, particularly in B vitamins (B6, thiamine, B12), are more prevalent in older cats, often due to reduced intake and assimilation. Regulatory frameworks lack senior-specific nutritional standards, and commercial diets marketed for older cats often do not differ substantially from adult formulations. This review calls for evidence-led approaches, advocating for reputable brands that conduct dietary trials and publish peer-reviewed data on their senior formulations.",
+      "categories": [
+        "internalMedicine"
+      ]
+    },
+    {
+      "pmid": "43146742",
+      "title": "Reirradiation in Canine and Feline Oncology: A Systematic Review of Clinical Outcomes, Toxicity and Cumulative Dose Reporting.",
+      "journal": "Veterinary and Comparative Oncology",
+      "authors": "Oliveira WDS",
+      "date": "2026 12 07",
+      "dateObject": "2026 12 07",
+      "abstract": "Reirradiation may provide further local treatment for recurrent veterinary tumours, but its benefits and cumulative normal-tissue risks are uncertain. This systematic review examined outcomes, toxicity and dose reporting after second or later radiotherapy courses in dogs and cats. Five databases were first searched on 5 January 2026 and updated through 22 August 2026; supplementary sensitivity searches were performed on 25 September 2026. Fifty-seven reports were assessed and 44 primary reports were included. Among 43 reports with interpretable retreatment denominators, the median was two animals; 19 described one animal. Five canine nasal datasets reported different response or benefit endpoints and were presented separately. In one series, clinical benefit followed a second radiotherapy course (RT2) in 5/11 dogs, while adverse events occurred in 8/11. Other reported harms included severe late blindness in 2/9 dogs and Grade 3 fistulas in 2/11 cats. Five reports explicitly evaluated cumulative dose or plan sums; none reported a numerical cumulative EQD2 endpoint. Reirradiation may offer additional local control or palliation in carefully selected patients, but the literature cannot estimate an average treatment effect, establish an optimal interval or define generalisable cumulative tissue-tolerance limits. One historical mixed-species series reported fewer complications beyond 5 months, without adjustment for confounding. A minimum dataset covering patient selection, prior and repeat treatment, spatial overlap, cumulative organ dose, outcome definitions, follow-up and toxicity would make future evidence more clinically interpretable.",
+      "categories": [
+        "internalMedicine",
+        "oncology"
       ]
     },
     {
@@ -20,9 +193,22 @@
       "authors": "Mielke JFDS, Chaves JNF, Sekita AMT, Mangini LT, Freisleben P, Rosa BC, Pozzolo AAD, Malvessi VC, Beckmann DV, Mazzanti A",
       "date": "2026 12 06",
       "dateObject": "2026 12 06",
-      "abstract": "Cluster seizures (CS) are a common neurologic emergency in dogs and may require additional antiseizure treatment after benzodiazepine administration. Clinical outcomes associated with combined intravenous (IV) and intramuscular (IM) phenobarbital (PB) administration have not been well characterized. Describe clinical outcomes associated with a PB loading regimen combining IV and IM administration in dogs with CS. Fifty-three client-owned dogs with CS. Retrospective study of dogs treated for CS between 2020 and 2025. Dogs received benzodiazepines when required, followed by PB 12&#xa0;mg/kg (6&#xa0;mg/kg IV followed by 6&#xa0;mg/kg IM). Dogs experiencing an additional seizure received a 6&#xa0;mg/kg IM rescue dose. The primary outcome was absence of additional clinically observable seizures during the 24-hour hospitalization after initial loading. The secondary outcome was seizure cessation after rescue PB. After initial loading, 43/53 dogs (81.1%; 95% CI, 68.6%-89.4%) experienced no additional seizures during hospitalization. Eight dogs (15.1%; 95% confidence interval [CI], 7.8%-27.1%) experienced an additional seizure and received rescue PB; all subsequently experienced no further seizures during hospitalization. Two dogs (3.8%; 95% CI, 1.0%-13.0%) continued to experience 12seizures despite rescue treatment. No clinically relevant adverse effects were documented. Most dogs experienced no additional seizures during hospitalization after combined IV and IM PB administration. However, the absence of a comparator group precludes conclusions regarding efficacy or superiority over other treatment strategies. Prospective controlled studies are warranted. Cluster seizures (CS) are repeated seizures occurring over a short period and represent a common neurologic emergency in dogs. Benzodiazepines are commonly used as first-line treatment, but additional antiseizure medications may be required to prevent further seizures. Our retrospective study described the clinical outcomes of 53 dogs with CS treated with a phenobarbital (PB) loading regimen consisting of a total dose of 12&#xa0;mg/kg, divided between intravenous (6&#xa0;mg/kg) and intramuscular (6&#xa0;mg/kg) administration. After this loading regimen, 43 of 53 dogs (81%) had no additional clinically observable seizures during the 24-hour hospitalization period. Eight dogs experienced another seizure and received an additional 6&#xa0;mg/kg intramuscular PB dose; no further seizures were observed in these dogs during the remaining hospitalization period. Two dogs continued to experience seizures despite the additional dose. No clinically relevant adverse effects attributed to PB were documented during hospitalization. Because there was no comparison group, the specific contribution of PB to the observed outcomes cannot be determined, and our study cannot establish whether combined intravenous and intramuscular administration is more effective than other treatment approaches. These findings provide descriptive clinical information on the outcomes observed after combined intravenous and intramuscular PB administration and support the need for prospective controlled studies.",
+      "abstract": "Cluster seizures (CS) are a common neurologic emergency in dogs and may require additional antiseizure treatment after benzodiazepine administration. Clinical outcomes associated with combined intravenous (IV) and intramuscular (IM) phenobarbital (PB) administration have not been well characterized. Describe clinical outcomes associated with a PB loading regimen combining IV and IM administration in dogs with CS. Fifty-three client-owned dogs with CS. Retrospective study of dogs treated for CS between 2020 and 2025. Dogs received benzodiazepines when required, followed by PB 12&#xa0;mg/kg (6&#xa0;mg/kg IV followed by 6&#xa0;mg/kg IM). Dogs experiencing an additional seizure received a 6&#xa0;mg/kg IM rescue dose. The primary outcome was absence of additional clinically observable seizures during the 24-hour hospitalization after initial loading. The secondary outcome was seizure cessation after rescue PB. After initial loading, 43/53 dogs (81.1%; 95% CI, 68.6%-89.4%) experienced no additional seizures during hospitalization. Eight dogs (15.1%; 95% confidence interval [CI], 7.8%-27.1%) experienced an additional seizure and received rescue PB; all subsequently experienced no further seizures during hospitalization. Two dogs (3.8%; 95% CI, 1.0%-13.0%) continued to experience 12seizures despite rescue treatment. No clinically relevant adverse effects were documented. Most dogs experienced no additional seizures during hospitalization after combined IV and IM PB administration. However, the absence of a comparator group precludes conclusions regarding efficacy or superiority over other treatment strategies. Prospective controlled studies are warranted. Cluster seizures (CS) are repeated seizures occurring over a short period and represent a common neurologic emergency in dogs. Benzodiazepines are commonly used as first-line treatment, but additional antiseizure medications may be required to prevent further seizures. Our retrospective study described the clinical outcomes of 53 dogs with CS treated with a phenobarbital (PB) loading regimen consisting of a total dose of 12&#xa0;mg/kg, divided between intravenous (6&#xa0;mg/kg) and intramuscular (6&#xa0;mg/kg) administration. After this loading regimen, 43 of 53 dogs (81%) had no additional clinically observable seizures during the 24-hour hospitalization period. Eight dogs experienced another seizure and received an additional 6&#xa0;mg/kg intramuscular PB dose; no further seizures were observed in these dogs during the remaining hospitalization period. Two dogs continued to experience seizures despite the additional dose. No clinically relevant adverse effects attributed to PB were documented during hospitalization. Because there was no comparison group, the specific contribution of PB to the observed outcomes cannot be determined, and our study cannot establish whether combined intravenous and intramuscular administration is more effective than other treatment approaches. These findings provide descriptive clinical information on the outcomes observed after combined intravenous and intramuscular PB administration and support the need for prospective controlled studies. Las crisis epil&#xe9;pticas en racimo (CS) son una urgencia neurol&#xf3;gica frecuente en perros y, a menudo, requieren tratamiento anticonvulsivante adicional despu&#xe9;s de la administraci&#xf3;n inicial de benzodiacepinas para prevenir la recurrencia de las crisis. El fenobarbital se utiliza ampliamente en el manejo de urgencia de las crisis epil&#xe9;pticas; sin embargo, los resultados cl&#xed;nicos asociados con la administraci&#xf3;n combinada intravenosa (IV) e intramuscular (IM) no han sido bien caracterizados. Describir los resultados cl&#xed;nicos asociados con un protocolo estandarizado de carga de fenobarbital que combina la administraci&#xf3;n IV e IM en perros con CS. Cincuenta y tres perros de propietarios particulares que se presentaron con crisis epil&#xe9;pticas en racimo. Estudio retrospectivo de perros tratados por CS entre 2020 y 2025. Los perros recibieron benzodiacepinas para la interrupci&#xf3;n aguda de las crisis cuando fue necesario, seguidas de fenobarbital a una dosis total de carga de 12&#xa0;mg/kg (6&#xa0;mg/kg IV seguidos de 6&#xa0;mg/kg IM). Los perros que presentaron una crisis adicional despu&#xe9;s del protocolo inicial de carga recibieron una dosis de rescate de 6&#xa0;mg/kg IM. El desenlace primario fue la ausencia de crisis epil&#xe9;pticas cl&#xed;nicamente observables adicionales durante el per&#xed;odo de hospitalizaci&#xf3;n de 24 horas posterior al protocolo inicial de carga. El desenlace secundario fue el cese de las crisis despu&#xe9;s de la administraci&#xf3;n de fenobarbital de rescate. Despu&#xe9;s del protocolo inicial de carga de 12&#xa0;mg/kg, 43/53 perros (81,1%; IC del 95%, 68,6%-89,4%) no presentaron crisis adicionales durante el per&#xed;odo de hospitalizaci&#xf3;n de 24 horas. Ocho perros (15,1%; IC del 95%, 7,8%-27,1%) presentaron una crisis adicional y recibieron una dosis de rescate de 6&#xa0;mg/kg IM; posteriormente, ninguno de estos 8 perros present&#xf3; nuevas crisis durante la hospitalizaci&#xf3;n. Dos perros (3,8%; IC del 95%, 1,0%-13,0%) continuaron presentando crisis a pesar tanto del protocolo inicial de carga como de la dosis de rescate. No se documentaron efectos adversos cl&#xed;nicamente relevantes durante la hospitalizaci&#xf3;n. En esta cohorte retrospectiva, el 81,1% de los perros no present&#xf3; crisis adicionales durante el per&#xed;odo de hospitalizaci&#xf3;n de 24 horas despu&#xe9;s de recibir el protocolo combinado de carga de fenobarbital IV e IM, y un 15,1% adicional present&#xf3; cese de las crisis despu&#xe9;s de la administraci&#xf3;n de fenobarbital de rescate. Estos hallazgos describen los resultados cl&#xed;nicos asociados con este protocolo de tratamiento, pero no permiten establecer su eficacia ni su superioridad frente a otras estrategias terap&#xe9;uticas debido a la ausencia de un grupo comparador. Se justifican estudios prospectivos y controlados para determinar la contribuci&#xf3;n de la administraci&#xf3;n combinada IV e IM de fenobarbital al control de las crisis epil&#xe9;pticas. Cluster-Anf&#xe4;lle (CS) sind ein h&#xe4;ufiger neurologischer Notfall bei Hunden und erfordern nach der initialen Gabe von Benzodiazepinen h&#xe4;ufig eine zus&#xe4;tzliche antikonvulsive Behandlung, um das Wiederauftreten von Anf&#xe4;llen zu verhindern. Phenobarbital wird h&#xe4;ufig zur Notfallbehandlung epileptischer Anf&#xe4;lle eingesetzt; die klinischen Ergebnisse einer kombinierten intraven&#xf6;sen (IV) und intramuskul&#xe4;ren (IM) Verabreichung sind jedoch bislang nur unzureichend charakterisiert. Beschreibung der klinischen Ergebnisse eines standardisierten Phenobarbital-Aufdosierungsprotokolls mit kombinierter IV- und IM-Verabreichung bei Hunden mit CS. Dreiundf&#xfc;nfzig Hunde in Privatbesitz, die mit Cluster-Anf&#xe4;llen vorgestellt wurden. Retrospektive Studie an Hunden, die zwischen 2020 und 2025 aufgrund von CS behandelt wurden. Bei Bedarf erhielten die Hunde Benzodiazepine zur akuten Beendigung der Anf&#xe4;lle, gefolgt von Phenobarbital in einer Gesamtdosis von 12&#xa0;mg/kg (6&#xa0;mg/kg IV, gefolgt von 6&#xa0;mg/kg IM). Hunde, bei denen nach dem initialen Aufdosierungsprotokoll ein weiterer Anfall auftrat, erhielten eine zus&#xe4;tzliche IM-Rescue-Dosis von 6&#xa0;mg/kg. Der prim&#xe4;re Endpunkt war das Ausbleiben weiterer klinisch beobachtbarer Anf&#xe4;lle w&#xe4;hrend des 24-st&#xfc;ndigen station&#xe4;ren Beobachtungszeitraums nach dem initialen Aufdosierungsprotokoll. Der sekund&#xe4;re Endpunkt war das Ausbleiben weiterer Anf&#xe4;lle nach der Rescue-Gabe von Phenobarbital. Nach dem initialen Aufdosierungsprotokoll mit 12&#xa0;mg/kg traten bei 43/53 Hunden (81,1 %; 95 %-KI, 68,6 %&#x2013;89,4 %) w&#xe4;hrend des 24-st&#xfc;ndigen station&#xe4;ren Beobachtungszeitraums keine weiteren Anf&#xe4;lle auf. Bei 8 Hunden (15,1 %; 95 %-KI, 7,8 %&#x2013;27,1 %) trat ein weiterer Anfall auf, woraufhin sie eine zus&#xe4;tzliche IM-Rescue-Dosis von 6&#xa0;mg/kg erhielten; bei allen 8 Hunden wurden anschlie&#xdf;end w&#xe4;hrend des weiteren station&#xe4;ren Aufenthalts keine weiteren Anf&#xe4;lle beobachtet. Zwei Hunde (3,8 %; 95 %-KI, 1,0 %&#x2013;13,0 %) zeigten trotz des initialen Aufdosierungsprotokolls und der Rescue-Dosis weiterhin Anf&#xe4;lle. W&#xe4;hrend des station&#xe4;ren Aufenthalts wurden keine klinisch relevanten unerw&#xfc;nschten Wirkungen dokumentiert. In dieser retrospektiven Kohorte traten bei 81,1 % der Hunde nach dem kombinierten IV- und IM-Phenobarbital-Aufdosierungsprotokoll w&#xe4;hrend des 24-st&#xfc;ndigen station&#xe4;ren Beobachtungszeitraums keine weiteren Anf&#xe4;lle auf. Bei weiteren 15,1 % kam es nach der zus&#xe4;tzlichen Rescue-Gabe von Phenobarbital zum Ausbleiben weiterer Anf&#xe4;lle. Diese Ergebnisse beschreiben die klinischen Verl&#xe4;ufe im Zusammenhang mit diesem Behandlungsprotokoll, erlauben jedoch aufgrund des Fehlens einer Vergleichsgruppe keine Aussage &#xfc;ber dessen Wirksamkeit oder &#xdc;berlegenheit gegen&#xfc;ber anderen Behandlungsstrategien. Prospektive kontrollierte Studien sind erforderlich, um den Beitrag der kombinierten IV- und IM-Verabreichung von Phenobarbital zur Anfallskontrolle zu untersuchen.",
       "categories": [
         "neurology"
+      ]
+    },
+    {
+      "pmid": "43138488",
+      "title": "Detection of low-abundance urinary BRAF V588E mutation for early identification of subclinical urothelial carcinoma in dogs.",
+      "journal": "Journal of Veterinary Internal Medicine",
+      "authors": "Breen M, Thomas R, Harris T, Seiler GS, Nelson NC, Vaden SL",
+      "date": "2026 12 06",
+      "dateObject": "2026 12 06",
+      "abstract": "Due to overlap between the clinical presentations of urothelial carcinoma (UC) in dogs and more common lower urinary tract disorders, diagnosis of UC can be delayed until tumors have reached an advanced or invasive stage. To investigate the efficacy of identifying a low-abundance (<10%) BRAF V588E mutation in free catch urine as a non-invasive indicator of early, subclinical UC in dogs. Free-catch urine samples from 956 healthy household dogs were submitted from which 30 dogs were enrolled. In this prospective study, urine specimens from 956 dogs were screened for the presence of a low-abundance of BRAF V588E mutation and enrolled dogs were monitored for up to 27&#xa0;months to track clinical progression and assess additional molecular copy number signatures of UC. A low-abundance BRAF V588E mutation was detected in urine from 30 dogs, of which 29 (97%) progressed to a clinical diagnosis of UC within 24&#xa0;months. The remaining dog did not develop clinically evident UC within 27&#xa0;months and was subsequently lost to follow-up. Molecular detection identified the presence of UC several months (mean 7.8, median 4) before clinical signs or conventional diagnostic evidence were apparent. BRAF V588E mutation testing of free-catch urine is an effective method for detecting early-stage UC in dogs with subclinical disease. Implementation of this molecular diagnostic offers the potential to extend the window for medical intervention, potentially improving the quality and duration of life for affected dogs.",
+      "categories": [
+        "internalMedicine",
+        "oncology"
       ]
     },
     {
@@ -46,6 +232,30 @@
       "dateObject": "2026 12 06",
       "abstract": "",
       "categories": []
+    },
+    {
+      "pmid": "43142482",
+      "title": "Evaluation of testicular fine-needle aspiration cytology in domestic and wild animals: a review.",
+      "journal": "Veterinary Research Communications",
+      "authors": "Golher DM, Dongre VB",
+      "date": "2026 12 06",
+      "dateObject": "2026 12 06",
+      "abstract": "Male fertility is a primary determinant of reproductive sustainability, herd economics and genetic preservation across animal species. Conventional breeding soundness evaluations encompassing scrotal biometry, endocrinological profiles, trans-scrotal ultrasonography and routine spermiograms frequently fail to identify specific cellular lesions responsible for testicular degeneration, spermatogenic arrestor non-obstructive azoospermia. Testicular fine-needle aspiration cytology (TFNAC) has emerged as a valuable, minimally invasive diagnostic adjunct capable of providing direct morphological access to the seminiferous epithelium. This review compiles and critically evaluates current clinical evidence regarding procedural protocols, diagnostic utility, cytometric reference indices (SEI, SPI) and the biosafety profile of TFNAC across domestic livestock, companion animals and wildlife species, while highlighting the relative levels of evidence and procedural distinctions from invasive biopsy techniques. Standard clinical sampling typically utilizes fine-gauge needles (20-24 G) under local or regional analgesia, with smears stained via May-Gr&#xfc;nwald-Giemsa or rapid Romanowsky methods to quantify Sertoli cell and spermatic indices. Contemporary ultrasonography, microvascular blood flow assessments and histopathological investigations demonstrate that mechanical tissue disruption is localized to transient interstitial micro-hematomas that reabsorb spontaneously within 4-14 days without inducing chronic parenchymal fibrosis or disruption of the blood-testis barrier. Longitudinal assessments in multiple species confirm that properly executed fine-needle aspirations (typically 1-3 punctures per testis in ruminants and dogs and up to 8 punctures in cats) exert no adverse effects on scrotal thermoregulation, testicular volume, endocrine output, sperm kinematic parameters or downstream cryotolerance and field conception rates. Consequently, TFNAC constitutes a practical, field-adaptable diagnostic adjunct for the comprehensive investigation of sub-fertility and the clinical management of breeding males, although its routine diagnostic adoption varies depending on species-specific anatomical characteristics and the available clinical evidence.",
+      "categories": [
+        "internalMedicine"
+      ]
+    },
+    {
+      "pmid": "43133002",
+      "title": "Some heavy-metal contamination and biomarker responses in Nile tilapia (Oreochromis niloticus) and mullet (Mugil cephalus) from Edku Lake, Egypt: ecotoxicological and human risk assessment.",
+      "journal": "Veterinary Research Communications",
+      "authors": "Abdel-Kader HH, El-Sappah AH",
+      "date": "2026 12 06",
+      "dateObject": "2026 12 06",
+      "abstract": "Heavy metal contamination in aquatic ecosystems threatens environmental integrity and fish health. Fish are widely used as bioindicators because they accumulate metals and exhibit measurable physiological and molecular responses to environmental stressors. This study quantified arsenic (As), mercury (Hg), cadmium (Cd), and lead (Pb) in the muscle tissues of Nile tilapia (Oreochromis niloticus) and mullet (Mugil cephalus) from Edku Lake, Egypt, and assessed molecular biomarker responses in liver tissue. Human dietary exposure was also evaluated. Forty specimens of each species were collected during winter 2024, and five apparently healthy individuals per species were used for metal and gene-expression analyses. Muscle tissues were analyzed for As, Hg, Cd, and Pb concentrations on a wet-weight basis, while liver tissues were examined by qPCR for metallothionein (MT), heat shock protein 70 (HSP70), catalase (CAT), glutathione S-transferase (GST), and cytochrome P450 1A1 (CYP1A1). Human dietary risk was assessed using estimated daily intake (EDI), estimated weekly intake (EWI), percentage of provisional tolerable weekly intake (PTWI%), maximum daily intake (MDI), target hazard quotient (THQ), and total carcinogenic risk (TCR). Metal concentrations followed the order Pb&#x2009;>&#x2009;As >&#x2009;Hg&#x2009;>&#x2009;Cd and were generally higher in M. cephalus than in O. niloticus, with Pb and Hg occasionally exceeding regulatory limits. All assessed biomarkers were upregulated, with stronger responses in M. cephalus. Positive associations were observed between metal concentrations and gene expression (r&#x2009;=&#x2009;0.52-0.88, p&#x2009;<&#x2009;0.01). Children and adolescents represented the most vulnerable population groups in the dietary risk assessment. Pb and As remain concerning in fish sampled from Edku Lake. The observed biomarker responses indicate measurable molecular stress and support the use of these species as bioindicators for ecotoxicological monitoring. Dietary risk assessment provides additional context regarding potential human exposure to heavy metals.",
+      "categories": [
+        "internalMedicine"
+      ]
     },
     {
       "pmid": "43025689",
@@ -85,13 +295,53 @@
       ]
     },
     {
-      "pmid": "43138488",
-      "title": "Detection of low-abundance urinary BRAF V588E mutation for early identification of subclinical urothelial carcinoma in dogs.",
-      "journal": "Journal of Veterinary Internal Medicine",
-      "authors": "Breen M, Thomas R, Harris T, Seiler GS, Nelson NC, Vaden SL",
-      "date": "2026 12 05",
-      "dateObject": "2026 12 05",
-      "abstract": "Due to overlap between the clinical presentations of urothelial carcinoma (UC) in dogs and more common lower urinary tract disorders, diagnosis of UC can be delayed until tumors have reached an advanced or invasive stage. To investigate the efficacy of identifying a low-abundance (<10%) BRAF V588E mutation in free catch urine as a non-invasive indicator of early, subclinical UC in dogs. Free-catch urine samples from 956 healthy household dogs were submitted from which 30 dogs were enrolled. In this prospective study, urine specimens from 956 dogs were screened for the presence of a low-abundance of BRAF V588E mutation and enrolled dogs were monitored for up to 27&#xa0;months to track clinical progression and assess additional molecular copy number signatures of UC. A low-abundance BRAF V588E mutation was detected in urine from 30 dogs, of which 29 (97%) progressed to a clinical diagnosis of UC within 24&#xa0;months. The remaining dog did not develop clinically evident UC within 27&#xa0;months and was subsequently lost to follow-up. Molecular detection identified the presence of UC several months (mean 7.8, median 4) before clinical signs or conventional diagnostic evidence were apparent. BRAF V588E mutation testing of free-catch urine is an effective method for detecting early-stage UC in dogs with subclinical disease. Implementation of this molecular diagnostic offers the potential to extend the window for medical intervention, potentially improving the quality and duration of life for affected dogs.",
+      "pmid": "42448039",
+      "title": "Concurrent Babesia gibsoni infection as a negative prognostics indicator of survival in dogs diagnosed with immune-mediated hemolytic anemia: A prospective cohort study.",
+      "journal": "Topics in Companion Animal Medicine",
+      "authors": "Bandaranayaka N, Dissanayake A, Jinadasa R, Govinna M, Satharasinghe D, Atapattu U, Ariyarathna H",
+      "date": "2026 12 06",
+      "dateObject": "2026 12 06",
+      "abstract": "Immune-mediated haemolytic anaemia (IMHA) is a common autoimmune disorder in dogs. Haemoparasites, particularly intracellular organisms, are well-recognized causes of secondary IMHA and are associated with poorer clinical outcomes. However, the prognostic impact of concurrent Babesia gibsoni infection in dogs with IMHA remains incompletely characterized. This study aimed to compare survival outcomes between dogs with primary IMHA and those with IMHA associated with B. gibsoni infection. Fifty-five dogs (34 purebred, 21 crossbred; age 7 months-9 years) diagnosed with IMHA, according to ACVIM guidelines, were included. Twenty-six dogs had primary IMHA (11 males, 15 females), and 29 dogs had IMHA with natural B. gibsoni infection (12 males, 17 females), confirmed by PCR. All dogs received immunosuppressive therapy consisting of prednisolone (1 mg/kg q12h PO) or dexamethasone sodium phosphate (0.2 mg/kg q24h IV). Dogs with B. gibsoni infection additionally received antibabesial treatment that included initial imidocarb dipropionate (6.6 mg/kg IM) in two weeks interval, and doxycycline up to three weeks (10 mg/kg q12h PO). Cases were followed for 60 days. Survival analysis was performed using Cox proportional hazards regression. During follow-up, 40 dogs died of IMHA and 2 from unrelated causes. In multivariable analysis, male sex (HR=2.1; 95% CI: 1.1-4.2; p=0.034), marked spherocytosis (HR=2.1; 95% CI: 1.1-4.3; p=0.032), and concurrent B. gibsoni infection (HR=2.6; 95% CI: 1.2-2.9; p=0.024) were independently associated with increased hazard of death. In conclusion, male sex, marked spherocytosis, and B. gibsoni co-infection are key independent predictors of a poor prognosis in dogs with IMHA.",
+      "categories": [
+        "internalMedicine"
+      ]
+    },
+    {
+      "pmid": "42448038",
+      "title": "Primary cervical aggressive fibromatosis with spinal cord compression in a cat.",
+      "journal": "Topics in Companion Animal Medicine",
+      "authors": "Pimenta BC, Fran&#xe7;a TN, Dos Santos LF, Araujo AS, Retamero PD, Nogueira VA, Costa TS",
+      "date": "2026 12 06",
+      "dateObject": "2026 12 06",
+      "abstract": "Desmoid tumors, also known as aggressive fibromatosis, are benign neoplastic proliferations with a high capacity for invasion into adjacent tissues and are incapable of promoting metastasis. Despite being rare, it is well described in medicine, whereas only isolated reports exist in veterinary medicine. Herein, we describe a case of primary aggressive fibromatosis affecting the cervical region of a young cat and associated with spinal cord compression and neurological signs. Magnetic resonance imaging revealed spinal cord compression and hypointensity on pulse sequences, which guided localization and facilitated excisional biopsy of the lesion. Histopathological examination suggested aggressive fibromatosis due to the benign proliferation of well-differentiated spindle-shaped mesenchymal cells with an abundant collagen matrix and invasion into the adjacent muscle tissue. After the surgical procedure and spinal cord decompression, the neurological symptoms improved. To date, no clinical signs of recurrence have been observed in this patient. The objective of this report was to describe a case of aggressive fibromatosis associated with neurological signs in a domestic cat, with an emphasis on clinical and diagnostic aspects, as this disease is rare and there is limited information in the veterinary literature regarding it.",
+      "categories": [
+        "oncology",
+        "surgery",
+        "neurology"
+      ]
+    },
+    {
+      "pmid": "42437610",
+      "title": "Vestibular syndrome associated with subcutaneous hemangiosarcoma in a cat.",
+      "journal": "Topics in Companion Animal Medicine",
+      "authors": "Tondo LA, Santi JP, Santos BB, Araujo AS, Mascarenhas MB, Nogueira VA, Fran&#xe7;a TN",
+      "date": "2026 12 06",
+      "dateObject": "2026 12 06",
+      "abstract": "Hemangiosarcomas (HSAs) are rare neoplasms in cats, with cutaneous and subcutaneous forms occurring more frequently than visceral HSAs and often associated with chronic ultraviolet radiation exposure. Herein, we report a case of vestibular syndrome secondary to subcutaneous hemangiosarcoma in a 2-year-old cat. The patient was presented with ataxia, proprioceptive deficits, cranial nerve palsy, mild nystagmus, and head tilt. The cat tested positive for feline leukemia virus (FeLV) and feline immunodeficiency virus (FIV), while complete blood count, serum biochemical profile, and albumin-to-globulin ratio were within normal limits. Based on the neurological findings and the absence of systemic abnormalities, central vestibulopathy was suspected. Corticosteroid therapy resulted in transient clinical improvement within 36 hours; however, 48 hours later, the cat developed vocalization and reduced consciousness. Due to the poor prognosis, euthanasia was elected. Necropsy revealed two dark-red subcutaneous nodules (&#x223c;1 cm) in the right thoracic region, multifocal omental nodules, and a red mass (3.2 &#xd7; 2.7 &#xd7; 1.3 cm) compressing and replacing part of the cerebellar parenchyma. Histopathologically, all nodules consisted of proliferating neoplastic endothelial cells forming irregular vascular channels filled with erythrocytes, consistent with hemangiosarcoma. Cerebellar metastasis accounted for the clinical signs of central vestibulopathy. Although meningoencephalitis is the most common cause of central vestibular disease in cats, neoplasms involving the cerebellum or brainstem should also be considered as differential diagnoses.",
+      "categories": [
+        "oncology",
+        "neurology",
+        "dermatology"
+      ]
+    },
+    {
+      "pmid": "42269826",
+      "title": "Solitary extramedullary plasmacytoma in the larynx of a domestic cat.",
+      "journal": "Topics in Companion Animal Medicine",
+      "authors": "Chiode WSN, Schiavi GDS, Konno C, Campos JVP, Azevedo YA, Ferraz LCP, Nishikawa JS, Miranda CRDP, Moncayo JR, Gasparello IF, de Souza AJS",
+      "date": "2026 12 06",
+      "dateObject": "2026 12 06",
+      "abstract": "Extramedullary plasmacytomas (EMPs) are uncommon neoplasms that rarely involve the feline larynx. This report details a solitary laryngeal EMP in a 12-year-old female domestic shorthair cat presenting with progressive dysphonia, dyspnea, and severe upper airway obstruction. Clinical and imaging examination revealed a mass originating from the epiglottis, causing severe chronic laryngeal stenosis. Due to the complexity and poor prognosis of the condition, euthanasia was elected. Histopathology demonstrated a non-encapsulated, submucosal proliferation of well-differentiated plasma cells within the epiglottis. The neoplastic cells exhibited mild to moderate cellular pleomorphism, characterized by anisocytosis, anisokaryosis, karyomegaly, occasional binucleation, and the presence of Mott cells. Immunohistochemistry (IHC) showed diffuse nuclear and cytoplasmic immunolabelling for MUM-1, confirming the plasma cell lineage. Based on the morphological and immunohistochemical findings, a diagnosis of solitary benign laryngeal EMP was established. This case emphasizes that while laryngeal EMPs are often histologically benign, their critical anatomical location can confer the potential for life-threatening obstructive respiratory disease. EMPs should thus be considered a key differential diagnosis for obstructive upper airway lesions in cats.",
       "categories": [
         "internalMedicine",
         "oncology"
@@ -120,30 +370,6 @@
       "abstract": "Vital pulp therapy (VPT) is an endodontic procedure aimed at preserving pulp vitality in compromised teeth. In veterinary patients, it is commonly performed on strategic teeth in cases of malocclusion or recent tooth fracture. This study retrospectively evaluated the clinical and radiographic outcomes of VPT in dogs using a resin-modified calcium silicate material (TheraCal LC) as the pulp dressing agent and explored clinical variables for association with treatment outcome. Medical records were reviewed to identify dogs treated with VPT between 2013 and 2025. Inclusion criteria required complete medical records, including dental radiographs, obtained both at the time of treatment and at least one anesthetized recheck examination. Outcomes were categorized based on clinical and radiographic evaluation. Odds ratios and 95% confidence intervals were calculated to compare treatment variables using two statistical models. 68 patients with 107 treated teeth met the inclusion criteria. Median time to final anesthetized recheck examination was 248 days. 100 teeth were treated to resolve traumatic malocclusion, and seven teeth were treated for fractures. Overall success was 91.6% (98/107): 96% (96/100) in cases of malocclusion and 28.6% (2/7) for fractures. Deep penetration of material into the pulp occurred in 2.8% (3/107) of treated teeth, all classified as successful. Treatment indication and pulp exposure duration >24 h were associated with significantly increased odds of failure ( p < 0.05) in both models. Outcomes were excellent in malocclusion cases where VPT was performed immediately following intentional pulp exposure under controlled conditions, and in the three cases where material penetrated into the pulp. Outcomes in fracture cases were poor, however marked variability in clinical presentation in just seven cases substantially limited analysis and therefore interpretation of results. Overall, small sample size and substantial dataset imbalance limited statistical interpretation, thus also limiting direct comparison to other studies. When considered alongside the favorable handling characteristics of TC compared with those of calcium hydroxide and MTA described in the literature, the present findings provide preliminary clinical evidence supporting further investigation of TC as a pulp dressing material in veterinary patients, particularly following controlled pulp exposure associated with treatment of traumatic malocclusion.",
       "categories": [
         "surgery"
-      ]
-    },
-    {
-      "pmid": "43142482",
-      "title": "Evaluation of testicular fine-needle aspiration cytology in domestic and wild animals: a review.",
-      "journal": "Veterinary Research Communications",
-      "authors": "Golher DM, Dongre VB",
-      "date": "2026 12 05",
-      "dateObject": "2026 12 05",
-      "abstract": "Male fertility is a primary determinant of reproductive sustainability, herd economics and genetic preservation across animal species. Conventional breeding soundness evaluations encompassing scrotal biometry, endocrinological profiles, trans-scrotal ultrasonography and routine spermiograms frequently fail to identify specific cellular lesions responsible for testicular degeneration, spermatogenic arrestor non-obstructive azoospermia. Testicular fine-needle aspiration cytology (TFNAC) has emerged as a valuable, minimally invasive diagnostic adjunct capable of providing direct morphological access to the seminiferous epithelium. This review compiles and critically evaluates current clinical evidence regarding procedural protocols, diagnostic utility, cytometric reference indices (SEI, SPI) and the biosafety profile of TFNAC across domestic livestock, companion animals and wildlife species, while highlighting the relative levels of evidence and procedural distinctions from invasive biopsy techniques. Standard clinical sampling typically utilizes fine-gauge needles (20-24 G) under local or regional analgesia, with smears stained via May-Gr&#xfc;nwald-Giemsa or rapid Romanowsky methods to quantify Sertoli cell and spermatic indices. Contemporary ultrasonography, microvascular blood flow assessments and histopathological investigations demonstrate that mechanical tissue disruption is localized to transient interstitial micro-hematomas that reabsorb spontaneously within 4-14 days without inducing chronic parenchymal fibrosis or disruption of the blood-testis barrier. Longitudinal assessments in multiple species confirm that properly executed fine-needle aspirations (typically 1-3 punctures per testis in ruminants and dogs and up to 8 punctures in cats) exert no adverse effects on scrotal thermoregulation, testicular volume, endocrine output, sperm kinematic parameters or downstream cryotolerance and field conception rates. Consequently, TFNAC constitutes a practical, field-adaptable diagnostic adjunct for the comprehensive investigation of sub-fertility and the clinical management of breeding males, although its routine diagnostic adoption varies depending on species-specific anatomical characteristics and the available clinical evidence.",
-      "categories": [
-        "internalMedicine"
-      ]
-    },
-    {
-      "pmid": "43133002",
-      "title": "Some heavy-metal contamination and biomarker responses in Nile tilapia (Oreochromis niloticus) and mullet (Mugil cephalus) from Edku Lake, Egypt: ecotoxicological and human risk assessment.",
-      "journal": "Veterinary Research Communications",
-      "authors": "Abdel-Kader HH, El-Sappah AH",
-      "date": "2026 12 05",
-      "dateObject": "2026 12 05",
-      "abstract": "Heavy metal contamination in aquatic ecosystems threatens environmental integrity and fish health. Fish are widely used as bioindicators because they accumulate metals and exhibit measurable physiological and molecular responses to environmental stressors. This study quantified arsenic (As), mercury (Hg), cadmium (Cd), and lead (Pb) in the muscle tissues of Nile tilapia (Oreochromis niloticus) and mullet (Mugil cephalus) from Edku Lake, Egypt, and assessed molecular biomarker responses in liver tissue. Human dietary exposure was also evaluated. Forty specimens of each species were collected during winter 2024, and five apparently healthy individuals per species were used for metal and gene-expression analyses. Muscle tissues were analyzed for As, Hg, Cd, and Pb concentrations on a wet-weight basis, while liver tissues were examined by qPCR for metallothionein (MT), heat shock protein 70 (HSP70), catalase (CAT), glutathione S-transferase (GST), and cytochrome P450 1A1 (CYP1A1). Human dietary risk was assessed using estimated daily intake (EDI), estimated weekly intake (EWI), percentage of provisional tolerable weekly intake (PTWI%), maximum daily intake (MDI), target hazard quotient (THQ), and total carcinogenic risk (TCR). Metal concentrations followed the order Pb&#x2009;>&#x2009;As >&#x2009;Hg&#x2009;>&#x2009;Cd and were generally higher in M. cephalus than in O. niloticus, with Pb and Hg occasionally exceeding regulatory limits. All assessed biomarkers were upregulated, with stronger responses in M. cephalus. Positive associations were observed between metal concentrations and gene expression (r&#x2009;=&#x2009;0.52-0.88, p&#x2009;<&#x2009;0.01). Children and adolescents represented the most vulnerable population groups in the dietary risk assessment. Pb and As remain concerning in fish sampled from Edku Lake. The observed biomarker responses indicate measurable molecular stress and support the use of these species as bioindicators for ecotoxicological monitoring. Dietary risk assessment provides additional context regarding potential human exposure to heavy metals.",
-      "categories": [
-        "internalMedicine"
       ]
     },
     {
@@ -239,162 +465,6 @@
       "abstract": "Canine adenovirus type 2 (CAV-2) is an important, globally distributed agent of the canine infectious respiratory disease complex (CIRDC). This study investigated CAV-2 in dogs in Vietnam, isolated a field strain, evaluated its replication in three cell lines, and performed whole-genome characterization. PCR targeting the E3 region detected CAV-2 in 17 of 70 (24.3%) clinical swabs from dogs with CIRDC-compatible signs. Partial E3 sequencing of three representative amplicons revealed co-circulation of vaccine-like strains (America-Europe lineage) and wild-type field strains (China-Turkey lineage). A representative field strain, CAV-2/Vietnam/H36/2023, was successfully isolated and serially propagated in MDCK, CRFK, and HeLa cells, producing characteristic cytopathic effects between 48- and 96-h post-inoculation. Illumina sequencing of the third MDCK passage yielded a 31,224-bp genome (50.2% G&#x202f;+&#x202f;C; mean read depth 71,204&#xd7;), collinear with the reference strain CAV-2/Toronto/A26-61, with conserved gene order, transcriptional orientation, and splicing across all 29 coding sequences. The genome shared 98.84% nucleotide identity with CAV-2/Toronto/A26-61 and was most closely related to recent Chinese field strains. Comparative analysis within 29 coding sequences identified 301 nucleotide substitutions corresponding to 83 amino acid changes, including 82 substitutions and a single in-frame codon deletion (&#x394;P367) in the pre-terminal protein. Amino-acid substitutions were unevenly distributed and concentrated in the E3 and E4 transcription units and in the L4-22&#x202f;kDa protein, whereas the major capsid proteins and the protein IX, pVI and Mu peptide precursors remained highly conserved. Phylogenetically, CAV-2/Vietnam/H36/2023 clustered within the China-Turkey lineage with recent Chinese genomes, and no recombination was detected. To our knowledge, this represents the first isolation and whole-genome characterization of a CAV-2 field strain from Vietnam. These findings emphasize the ongoing evolution and genetic diversification of CAV-2, providing a valuable reference for future molecular surveillance, pathogenesis studies, and vaccine efficacy evaluations.",
       "categories": [
         "internalMedicine"
-      ]
-    },
-    {
-      "pmid": "43025691",
-      "title": "A rare case of disseminated mucocutaneous candidiasis in a dog.",
-      "journal": "Topics in Companion Animal Medicine",
-      "authors": "Soares FS, Pimentel PAB, Almeida IO, Cravo DLM, Horta RDS",
-      "date": "2026 12 04",
-      "dateObject": "2026 12 04",
-      "abstract": "A 6-year-old, neutered, male, mixed-breed dog was referred to the oncology team with numerous ulcerated nodules distributed throughout the skin and mucocutaneous regions. With the initial suspicion of a recurrent canine transmissible venereal tumor, fine-needle aspiration cytology was performed on a 5&#x202f;&#xd7;&#x202f;4&#x202f;cm ulcerated nodule in the ventral abdomen; however, the findings were similar to reactive cutaneous histiocytosis. The dog was then referred for biopsy and histopathological examination, which confirmed chronic pyogranulomatous dermatitis with intralesional fungal structures. Culture enabled a conclusive diagnosis of a rare case of disseminated mucocutaneous candidiasis (DMC). Treatment with itraconazole was administered, with complete clinical remission achieved within two months, demonstrating the importance of appropriate diagnosis and therapy.",
-      "categories": [
-        "internalMedicine",
-        "oncology",
-        "dermatology"
-      ]
-    },
-    {
-      "pmid": "43020466",
-      "title": "Electrochemotherapy for urinary bladder botryoid rhabdomyosarcoma in a dog: case report.",
-      "journal": "Topics in Companion Animal Medicine",
-      "authors": "Holliday PB, Nakagaki KYR, Dias RG, Horta RDS, Pimentel PAB",
-      "date": "2026 12 04",
-      "dateObject": "2026 12 04",
-      "abstract": "Urinary bladder rhabdomyosarcoma (RMS) is a rare malignant neoplasm in dogs, most commonly affecting young animals and frequently arising from the trigone region, where complete surgical removal is challenging. Reported median survival time for dogs with vesical RMS is 45 days, ranging from 20 to 120 days. This report describes the diagnosis and multimodal treatment of a six-month-old intact female Golden Retriever diagnosed with vesical botryoid rhabdomyosarcoma. The patient presented with urinary incontinence, dysuria, and hematuria and was initially treated for suspected cystitis without clinical improvement. Ultrasonography identified a bladder mass located in the trigone region, and exploratory cystotomy with surgical debulking was performed. Intraoperative electrochemotherapy with bleomycin was administered, followed by six sessions of systemic doxorubicin chemotherapy. Complete remission was achieved, but recurrence was noted after 183 days, and the patient presented a survival time of 277 days, exceeding previously reported outcomes for this neoplasm. Although disease progression ultimately occurred, this case suggests that incorporating electrochemotherapy into a multimodal protocol may improve locoregional control in infiltrative vesical rhabdomyosarcoma and potentially prolong survival in dogs affected by this malignancy.",
-      "categories": [
-        "internalMedicine",
-        "oncology",
-        "surgery"
-      ]
-    },
-    {
-      "pmid": "42906717",
-      "title": "Histomorphometric characterization of cardiac nodes in cattle, ponies, and cats.",
-      "journal": "Topics in Companion Animal Medicine",
-      "authors": "G&#xf3;mez-Torres F, Ballesteros-Acu&#xf1;a L, Ru&#xed;z-Saur&#xed; A",
-      "date": "2026 12 04",
-      "dateObject": "2026 12 04",
-      "abstract": "The sinoatrial node (SAN) and atrioventricular node (AVN) are essential components of the cardiac conduction system and play a critical role in initiating and propagating the electrical impulse. To characterize these cardiac nodes across different species, we examined the hearts of ten cattle, ten cats, and five male ponies without evidence of cardiac disease using conventional histological and immunohistochemical techniques. Morphometric parameters of the nodes and their constituent cells were quantified at different magnifications. The SAN displayed an oval morphology in all species. Its diameter was 888.58&#x202f;&#xb1;&#x202f;6.36&#x202f;&#x3bc;m in cats, 2143.17&#x202f;&#xb1;&#x202f;199.13&#x202f;&#x3bc;m in ponies, and 2033.28&#x202f;&#xb1;&#x202f;939.44&#x202f;&#x3bc;m in cattle. Mean nodal density was significantly higher in ponies than in cattle (p&#x202f;=&#x202f;0.011). Pacemaker (P) cells of the AVN were significantly larger in ungulate species than in cats (p&#x202f;<&#x202f;0.001). Heart bone (os cordis) was identified in all ten cattle hearts and in one cat heart, showing typical features of compact bone and bone marrow. Cartilaginous metaplasia was observed in all pony hearts and in 60% of cat hearts and was associated with reduced AVN size and cellularity in cats. These findings highlight important interspecies differences and contribute to the understanding of conduction system pathology in veterinary cardiology. The structural changes in the cardiac nodes in these species warrant more in-depth functional research, given the lack of functional cardiac assessment and the small sample size.",
-      "categories": [
-        "cardiology"
-      ]
-    },
-    {
-      "pmid": "42854896",
-      "title": "Biological response stability of refrigerated cosacthen after opening and non-hormonal effects of ACTH stimulation testing in healthy dogs.",
-      "journal": "Topics in Companion Animal Medicine",
-      "authors": "de Oliveira MC, Nogueira TB, Gouv&#xea;a FL, Oliveira JM, Trevizan L, P&#xf6;ppl &#xc1;G",
-      "date": "2026 12 04",
-      "dateObject": "2026 12 04",
-      "abstract": "The adrenocorticotropic hormone stimulation test (ACTHST) is widely used to evaluate adrenal reserve in dogs. This study assessed the effects of refrigerated storage of tetracosactide (Cosacthen) after opening for up to three weeks and investigated hematological, biochemical, and electrolyte changes following ACTH stimulation. Ten healthy beagle dogs (five males and five females) were enrolled. Each dog received tetracosactide (5 &#x3bc;g/kg, IV) at vial opening (T0) and at 7-day intervals over 3 weeks (T1 to T3), using aliquots from the same vial stored at 2-8&#xb0;C. Blood samples were collected before and 1 hour after ACTH administration to measure cortisol, hematology, biochemistry, and electrolytes. Clinical monitoring was performed after each test. Cortisol concentrations increased significantly after ACTH administration at all time points (T0-T3). Delta-cortisol was higher at T1 than at T0 (P&#x202f;=&#x202f;0.0104) and lower at T2 than at T1 (P&#x202f;=&#x202f;0.0059), with no differences among T0, T2, and T3. After ACTH administration, red blood cell count, hematocrit, hemoglobin, albumin, alkaline phosphatase, triglycerides, cholesterol, potassium, and total calcium decreased significantly, whereas glucose increased. All values remained within reference intervals, and no adverse effects were observed. Refrigerated storage of Cosacthen after opening did not alter cortisol responses. Post-ACTH changes in laboratory variables should be considered when interpreting results.",
-      "categories": [
-        "internalMedicine"
-      ]
-    },
-    {
-      "pmid": "42790675",
-      "title": "Reassessing neonatal hypoglycemia in kittens: Clinical relevance beyond the laboratory value.",
-      "journal": "Topics in Companion Animal Medicine",
-      "authors": "de Oliveira NMS, Carneiro MD, Talieri IC, Milken VMF, Gouv&#xea;a FN, Borin-Crivellenti S, Crivellenti LZ",
-      "date": "2026 12 04",
-      "dateObject": "2026 12 04",
-      "abstract": "The underdeveloped metabolism in newborn kittens, along with the quick use of liver sugar reserves and the limited ability to produce glucose, makes them prone to low blood sugar levels during this time. This condition may be potentially fatal, although reduced blood glucose values do not necessarily manifest with clinical signs. Fifteen neonatal kittens born to three clinically healthy pregnant queens were evaluated during the first three days of life. Apgar scoring was done daily, and blood glucose measurements began within the first hour after birth (T1), followed by evaluations every 2 hours, with a total of six measurements each day from T2 to T6. Samples were obtained via capillary puncture with alternating digital pads and analyzed using a glucometer validated for cats. A total of 270 glycemic measurements were performed, demonstrating instability during the first hours of life. On the first day, there was a mean glucose concentration of 61.7 &#xb1; 22.2 mg/dL. On the second day, it dropped to 53.9 &#xb1; 16.5 mg/dL. On the third day, metabolic recovery occurred (68.5 &#xb1; 14.7 mg/dL). All neonates maintained adequate Apgar scores and showed no clinical signs of hypoglycemia (< 50 mg/dL; weakness, apathy, or reduced suckling reflex). Marked fluctuations in blood glucose levels were observed during the first 48 hours, characterized by wide glycemic variability (22-165 mg/dL on day 1 and 21-86 mg/dL on day 2). A high frequency of hypoglycemic values was recorded, reaching 51.1% on the first day and 60% on the second, indicating initial metabolic instability despite intermediate mean glucose levels. Progressive stabilization was observed by the third day (range 26-95 mg/dL), with the rate of hypoglycemic events dropping to 22.2%, reflecting the maturation of neonatal metabolic homeostasis. Despite the laboratory diagnosis of hypoglycemia, none of the kittens exhibited clinical manifestations or required intervention.",
-      "categories": [
-        "internalMedicine"
-      ]
-    },
-    {
-      "pmid": "42448039",
-      "title": "Concurrent Babesia gibsoni infection as a negative prognostics indicator of survival in dogs diagnosed with immune-mediated hemolytic anemia: A prospective cohort study.",
-      "journal": "Topics in Companion Animal Medicine",
-      "authors": "Bandaranayaka N, Dissanayake A, Jinadasa R, Govinna M, Satharasinghe D, Atapattu U, Ariyarathna H",
-      "date": "2026 12 04",
-      "dateObject": "2026 12 04",
-      "abstract": "Immune-mediated haemolytic anaemia (IMHA) is a common autoimmune disorder in dogs. Haemoparasites, particularly intracellular organisms, are well-recognized causes of secondary IMHA and are associated with poorer clinical outcomes. However, the prognostic impact of concurrent Babesia gibsoni infection in dogs with IMHA remains incompletely characterized. This study aimed to compare survival outcomes between dogs with primary IMHA and those with IMHA associated with B. gibsoni infection. Fifty-five dogs (34 purebred, 21 crossbred; age 7 months-9 years) diagnosed with IMHA, according to ACVIM guidelines, were included. Twenty-six dogs had primary IMHA (11 males, 15 females), and 29 dogs had IMHA with natural B. gibsoni infection (12 males, 17 females), confirmed by PCR. All dogs received immunosuppressive therapy consisting of prednisolone (1 mg/kg q12h PO) or dexamethasone sodium phosphate (0.2 mg/kg q24h IV). Dogs with B. gibsoni infection additionally received antibabesial treatment that included initial imidocarb dipropionate (6.6 mg/kg IM) in two weeks interval, and doxycycline up to three weeks (10 mg/kg q12h PO). Cases were followed for 60 days. Survival analysis was performed using Cox proportional hazards regression. During follow-up, 40 dogs died of IMHA and 2 from unrelated causes. In multivariable analysis, male sex (HR=2.1; 95% CI: 1.1-4.2; p=0.034), marked spherocytosis (HR=2.1; 95% CI: 1.1-4.3; p=0.032), and concurrent B. gibsoni infection (HR=2.6; 95% CI: 1.2-2.9; p=0.024) were independently associated with increased hazard of death. In conclusion, male sex, marked spherocytosis, and B. gibsoni co-infection are key independent predictors of a poor prognosis in dogs with IMHA.",
-      "categories": [
-        "internalMedicine"
-      ]
-    },
-    {
-      "pmid": "42448038",
-      "title": "Primary cervical aggressive fibromatosis with spinal cord compression in a cat.",
-      "journal": "Topics in Companion Animal Medicine",
-      "authors": "Pimenta BC, Fran&#xe7;a TN, Dos Santos LF, Araujo AS, Retamero PD, Nogueira VA, Costa TS",
-      "date": "2026 12 04",
-      "dateObject": "2026 12 04",
-      "abstract": "Desmoid tumors, also known as aggressive fibromatosis, are benign neoplastic proliferations with a high capacity for invasion into adjacent tissues and are incapable of promoting metastasis. Despite being rare, it is well described in medicine, whereas only isolated reports exist in veterinary medicine. Herein, we describe a case of primary aggressive fibromatosis affecting the cervical region of a young cat and associated with spinal cord compression and neurological signs. Magnetic resonance imaging revealed spinal cord compression and hypointensity on pulse sequences, which guided localization and facilitated excisional biopsy of the lesion. Histopathological examination suggested aggressive fibromatosis due to the benign proliferation of well-differentiated spindle-shaped mesenchymal cells with an abundant collagen matrix and invasion into the adjacent muscle tissue. After the surgical procedure and spinal cord decompression, the neurological symptoms improved. To date, no clinical signs of recurrence have been observed in this patient. The objective of this report was to describe a case of aggressive fibromatosis associated with neurological signs in a domestic cat, with an emphasis on clinical and diagnostic aspects, as this disease is rare and there is limited information in the veterinary literature regarding it.",
-      "categories": [
-        "oncology",
-        "surgery",
-        "neurology"
-      ]
-    },
-    {
-      "pmid": "42437610",
-      "title": "Vestibular syndrome associated with subcutaneous hemangiosarcoma in a cat.",
-      "journal": "Topics in Companion Animal Medicine",
-      "authors": "Tondo LA, Santi JP, Santos BB, Araujo AS, Mascarenhas MB, Nogueira VA, Fran&#xe7;a TN",
-      "date": "2026 12 04",
-      "dateObject": "2026 12 04",
-      "abstract": "Hemangiosarcomas (HSAs) are rare neoplasms in cats, with cutaneous and subcutaneous forms occurring more frequently than visceral HSAs and often associated with chronic ultraviolet radiation exposure. Herein, we report a case of vestibular syndrome secondary to subcutaneous hemangiosarcoma in a 2-year-old cat. The patient was presented with ataxia, proprioceptive deficits, cranial nerve palsy, mild nystagmus, and head tilt. The cat tested positive for feline leukemia virus (FeLV) and feline immunodeficiency virus (FIV), while complete blood count, serum biochemical profile, and albumin-to-globulin ratio were within normal limits. Based on the neurological findings and the absence of systemic abnormalities, central vestibulopathy was suspected. Corticosteroid therapy resulted in transient clinical improvement within 36 hours; however, 48 hours later, the cat developed vocalization and reduced consciousness. Due to the poor prognosis, euthanasia was elected. Necropsy revealed two dark-red subcutaneous nodules (&#x223c;1 cm) in the right thoracic region, multifocal omental nodules, and a red mass (3.2 &#xd7; 2.7 &#xd7; 1.3 cm) compressing and replacing part of the cerebellar parenchyma. Histopathologically, all nodules consisted of proliferating neoplastic endothelial cells forming irregular vascular channels filled with erythrocytes, consistent with hemangiosarcoma. Cerebellar metastasis accounted for the clinical signs of central vestibulopathy. Although meningoencephalitis is the most common cause of central vestibular disease in cats, neoplasms involving the cerebellum or brainstem should also be considered as differential diagnoses.",
-      "categories": [
-        "oncology",
-        "neurology",
-        "dermatology"
-      ]
-    },
-    {
-      "pmid": "42437608",
-      "title": "Influence of prior administration of gabapentin and integrative practices on sedation scores, physiological parameters, and propofol requirement in cats sedated with dexmedetomidine.",
-      "journal": "Topics in Companion Animal Medicine",
-      "authors": "de Freitas VR, Neves VBD, Versteg N, Rodrigues ME, Gil JM, da Costa JT, Gehrcke MI, Cleff MB",
-      "date": "2026 12 04",
-      "dateObject": "2026 12 04",
-      "abstract": "This study evaluated the influence of prior gabapentin administration, associated or not with integrative practices, on sedation scores, physiological parameters, and propofol requirement in cats sedated with dexmedetomidine undergoing elective orchiectomy. Forty healthy cats (3.76 &#xb1; 0.69 kg) were enrolled (T0) and randomized into four groups (n = 10). GAB group received gabapentin (100 mg administered orally) under standard housing, GAB-GCW group received the same treatment but was housed in a cat ward with integrative practices. Control groups received placebo in a cat ward with integrative practices (GCW) or standard housing (GC). After 120 minutes, all cats received dexmedetomidine (5 &#xb5;g/kg IM). Heart rate (HR), respiratory rate (RR), systolic blood pressure (SBP), temperature and sedation scores were assessed before (T1) and 30 minutes after dexmedetomidine (T2). Propofol induction dose, recovery times and quality were recorded. In T1, GAB-GCW showed higher sedation scores [6 (3-9)] than GAB [3 (2-5)] and GC [3 (1-5)], but not GCW. In T2, GAB [9 (2-12)] and GAB-GCW [7.5 (5-12)] scored higher than GC and GCW. Propofol requirements were lower in GAB (4.2 &#xb1; 1.9 mg/kg) than GCW (6.8 &#xb1; 1.5 mg/kg) and GC (7.2 &#xb1; 2 mg/kg) but not GAB-GCW (5.4 &#xb1; 1.7 mg/kg). Gabapentin had no effect on physiological variables or recovery. In conclusion, 100 mg of gabapentin given 120 minutes before handling enhances dexmedetomidine sedation and provides a significant propofol-sparing effect for anesthetic induction in cats, while integrative practices independently influenced sedation but did not produce an additive effect when combined with gabapentin.",
-      "categories": [
-        "cardiology",
-        "internalMedicine"
-      ]
-    },
-    {
-      "pmid": "42365928",
-      "title": "Imaging diagnosis of intrauterine fetal death in a cat with singleton pregnancy.",
-      "journal": "Topics in Companion Animal Medicine",
-      "authors": "Imran S, Dar MU, Athar H, Qureshi B, Lone FA, Bhat GR",
-      "date": "2026 12 04",
-      "dateObject": "2026 12 04",
-      "abstract": "A 4-year-old intact 3.4 kg domestic mixed-breed queen presented with a 48-hour history of lethargy, polydipsia, inappetence, and sanguineous vaginal discharge. Abdominal palpation identified a firm, painful mid-abdominal mass. Hematology indicated a stress leukogram with granulocytosis and lymphopenia. Abdominal radiography demonstrated intracardiac gas accumulation and calvarial bone overriding, pathognomonic signs of intrauterine fetal death. Fetal biometry confirmed term gestation; pelvimetry established fetopelvic compatibility, excluding obstructive dystocia. Absence of pendulous soft tissue opacities along the thoracoabdominal mammary chains radiographically corroborated the clinical absence of mammary development, atypical at term. Abdominal ultrasonography revealed a heterogeneous echotexture with diffuse dirty acoustic shadowing and reverberation artifacts consistent with intrauterine and intrafetal emphysematous gas, alongside discrete clean acoustic shadowing artifacts attributable to hyperechoic mineralized skeletal foci of the macerated fetus. Additionally, a round, non-peristaltic structure presumed to represent the nongravid uterine horn was suggestive of concurrent purulent metritis. Laparotomy revealed no peritonitis or intra-abdominal adhesions. Ovariohysterectomy confirmed a single emphysematous fetus, weighing 176 g, with fetid serosanguinous exudate in the gravid horn and hemopurulent fluid in the contralateral horn. Recovery was uneventful; hematologic parameters normalized by week 4. Fetal overgrowth combined with attenuated cumulative cortisol production and insufficient myometrial mechanostimulation were proposed to have precluded luteolysis, causing primary uterine inertia and failure of parturition initiation. Absent mammary development corroborated luteolysis failure through sustained progesterone-mediated suppression of prolactin-driven lactogenesis. Cervical patency most likely facilitated ascending bacterial contamination, yielding emphysematous maceration rather than sterile mummification. In conclusion, multimodal diagnostic imaging is highly valuable in feline obstetrical emergencies, suggesting that singleton gestations represent a documented risk factor for dystocia that may justify rigorous monitoring as the patient approaches term.",
-      "categories": [
-        "internalMedicine",
-        "surgery"
-      ]
-    },
-    {
-      "pmid": "42320561",
-      "title": "Methylation analysis of LINE-1 elements in canine cutaneous mast cell tumors.",
-      "journal": "Topics in Companion Animal Medicine",
-      "authors": "Giorgini GB, Xavier JG, da Silva RAF, Bondan EF",
-      "date": "2026 12 04",
-      "dateObject": "2026 12 04",
-      "abstract": "LINE-1 (long interspersed nuclear element-1) is a family of related class I transposable elements in the DNA that is dispersed throughout the entire genome and the study of its methylation pattern is used in the understanding of several neoplasms. Canine mast cell tumors represent a frequent cutaneous neoplasm in veterinary practice presenting different degrees of malignancy and being classified according to their histological differentiation. In view of the current scientific scarcity of information in relation to the epigenetic pattern of neoplasms in domestic animals, this study aimed to verify whether there is correlation between the methylation pattern of LINE-1 with the different grading of canine mast cell tumors according to Kiupel classification. DNA and RNA were extracted from paraffinized healthy and neoplastic (classified as low-grade and high-grade) tissue samples using the phenol/chloroform/isoamyl alcohol and TRIzol&#xae; methods, respectively. LINE-1 methylation pattern and expression were quantified by qPCR. A higher LINE-1 expression was observed in neoplasms characterized with a higher degree of malignancy in relation to healthy samples and tumors with a lower degree of malignancy. It was also noted hypomethylation of the LINE-1 promoter region in both neoplastic mast cell tumor grades in relation to the healthy tissue, but no significant difference was found between low-grade and high-grade groups. Thus, high-grade tumors presented higher expression of LINE-1, suggesting the potential use of LINE-1 as a biomarker of genomic instability.",
-      "categories": [
-        "oncology",
-        "dermatology"
-      ]
-    },
-    {
-      "pmid": "42269826",
-      "title": "Solitary extramedullary plasmacytoma in the larynx of a domestic cat.",
-      "journal": "Topics in Companion Animal Medicine",
-      "authors": "Chiode WSN, Schiavi GDS, Konno C, Campos JVP, Azevedo YA, Ferraz LCP, Nishikawa JS, Miranda CRDP, Moncayo JR, Gasparello IF, de Souza AJS",
-      "date": "2026 12 04",
-      "dateObject": "2026 12 04",
-      "abstract": "Extramedullary plasmacytomas (EMPs) are uncommon neoplasms that rarely involve the feline larynx. This report details a solitary laryngeal EMP in a 12-year-old female domestic shorthair cat presenting with progressive dysphonia, dyspnea, and severe upper airway obstruction. Clinical and imaging examination revealed a mass originating from the epiglottis, causing severe chronic laryngeal stenosis. Due to the complexity and poor prognosis of the condition, euthanasia was elected. Histopathology demonstrated a non-encapsulated, submucosal proliferation of well-differentiated plasma cells within the epiglottis. The neoplastic cells exhibited mild to moderate cellular pleomorphism, characterized by anisocytosis, anisokaryosis, karyomegaly, occasional binucleation, and the presence of Mott cells. Immunohistochemistry (IHC) showed diffuse nuclear and cytoplasmic immunolabelling for MUM-1, confirming the plasma cell lineage. Based on the morphological and immunohistochemical findings, a diagnosis of solitary benign laryngeal EMP was established. This case emphasizes that while laryngeal EMPs are often histologically benign, their critical anatomical location can confer the potential for life-threatening obstructive respiratory disease. EMPs should thus be considered a key differential diagnosis for obstructive upper airway lesions in cats.",
-      "categories": [
-        "internalMedicine",
-        "oncology"
       ]
     },
     {
@@ -517,18 +587,6 @@
         "internalMedicine",
         "neurology",
         "dermatology"
-      ]
-    },
-    {
-      "pmid": "43127463",
-      "title": "Host-derived lactic acid bacteria inhibit multidrug-resistant uropathogenic Escherichia coli in dogs: a genomic and in vitro study.",
-      "journal": "BMC Veterinary Research",
-      "authors": "de Moraes RS, Sonoda LT, de Brito Viana G, de Lima N&#xfa;&#xf1;ez TA, Paschoal NR, da Silva EC, Mogoll&#xf3;n-Garc&#xed;a HD, Ribeiro MG, Possebon FS, Melchert A, Andreatti Filho RL, Okamoto AS, Okamoto PTCG",
-      "date": "2026 12 03",
-      "dateObject": "2026 12 03",
-      "abstract": "Uropathogenic Escherichia coli (UPEC) is the leading cause of bacterial cystitis in dogs, and these infections are commonly linked to intensive antimicrobial use, which promotes the selection of resistant strains. Seeking alternative strategies to reduce antimicrobial pressure in veterinary medicine, this study evaluated the in vitro inhibitory activity of lactic acid bacteria (LAB) isolated from the urogenital tract of six healthy dogs against five UPEC serotypes obtained from dogs with cystitis, using the spot-on-the-lawn (SOTL) assay. All isolates were further characterized by next-generation sequencing (NGS). LAB belonged to the genera Lacticaseibacillus and Enterococcus, comprising L. casei (n&#x2009;=&#x2009;2) and E. faecalis (n&#x2009;=&#x2009;4) isolated from both male and female dogs. The UPEC serotypes identified were O1:H28, O11:H25, O1:H6, O6:H31, and O25:H4, distributed among phylogroups B2 (n&#x2009;=&#x2009;2), F (n&#x2009;=&#x2009;2), and E (n&#x2009;=&#x2009;1). After functional classification of the AMRFinderPlus output, few acquired antimicrobial resistance genes were detected (six in O1:H28, one in O25:H4, and non in the remaining serotypes), most detected genes being virulence-metal/biocides-resistance, or efflux-associated. One L. casei strain and one E. faecalis strain demonstrated strong inhibitory activity against all tested serotypes. Pairwise comparisons revealed significant inhibition (p&#x2009;<&#x2009;0.001), and Pearson's correlation analysis indicated moderate to strong positive associations among several LAB interactions. A significant LAB effect was observed in the linear mixed-effects model (F(5, 60)&#x2009;=&#x2009;154.8, p&#x2009;<&#x2009;0.001), with one L. casei strain exhibiting superior and consistent inhibitory capacity. Overall, canine UPEC isolates displayed genetic heterogeneity, a predominantly virulence-associated gene repertoire with few acquired resistance genes, and potential zoonotic relevance, whereas host-derived LAB, particularly L. casei, showed promising antagonistic activity, supporting their potential as alternative or adjunct approaches for controlling bacterial cystitis pending further mechanistic and in vivo studies.",
-      "categories": [
-        "internalMedicine"
       ]
     },
     {
@@ -1642,19 +1700,6 @@
       ]
     },
     {
-      "pmid": "43067099",
-      "title": "Intra-arterial vinblastine is well tolerated for the treatment of urothelial cell carcinomas and prostatic carcinomas in dogs.",
-      "journal": "American Journal of Veterinary Research",
-      "authors": "Vigouroux O, Horton A, O'Keeffe J, Letwin L, McLauchlan G",
-      "date": "2026 11 21",
-      "dateObject": "2026 11 21",
-      "abstract": "To describe the treatment and outcome for dogs with lower urinary tract carcinoma or prostatic carcinoma treated with intra-arterial vinblastine. 14 client-owned dogs from a single private referral center identified through a search of the medical records as having either urothelial cell carcinoma (n = 8) or prostatic carcinoma (6) treated with intra-arterial vinblastine from September 1, 2016, through September 30, 2023. The most commonly reported clinical signs were pollakiuria, stranguria, and hematuria alone or in combination. Median duration of clinical signs prior to vinblastine treatment was 5 weeks (range, 1 to 18 weeks). Median body weight and age at intra-arterial vinblastine treatment were 14.85 kg (range, 5.7 to 33.5 kg) and 8 years (range, 6 to 11 years). There were 9 castrated males and 5 spayed females. Vinblastine was successfully administered via the internal iliac arteries in all cases. Clinical outcome was reported in 10 dogs: 9 improved, and 1 had stable clinical signs. Restaging was available for 8 dogs, of which 2 of 8 were classified as having partial response, 4 of 8 stable disease, and 2 of 8 progressive disease. Intra-arterial vinblastine was well tolerated in dogs in this study and may contribute to rapid clinical improvement. Intra-arterial vinblastine shows promise in treating urothelial cell carcinoma and prostatic carcinoma in dogs; however, additional research is needed.",
-      "categories": [
-        "internalMedicine",
-        "oncology"
-      ]
-    },
-    {
       "pmid": "43062967",
       "title": "Feasibility and clinical safety of cytokine-activated anti-tumor lymphocytes infusion in dogs with diffuse large B-cell lymphoma: a pilot study.",
       "journal": "Journal of Veterinary Internal Medicine",
@@ -2732,19 +2777,6 @@
       ]
     },
     {
-      "pmid": "42400110",
-      "title": "Long-Term Outcome of Electrochemotherapy in the Treatment of Advanced Stages (T 3 -T 4 ) of Feline Nasal Planum Squamous Cell Carcinoma.",
-      "journal": "Veterinary and Comparative Oncology",
-      "authors": "Franchini D, Laino I, Perrone C, Di Bello A, Ciccarelli S",
-      "date": "2026 11 08",
-      "dateObject": "2026 11 08",
-      "abstract": "Electrochemotherapy is increasingly used as a locoregional treatment for feline squamous cell carcinoma, but its role in advanced nasal planum disease remains poorly defined. This retrospective study evaluated the long-term outcome of ECT as a sole treatment modality in 18 cats with T 3 -T 4 N 0 M 0 nasal planum squamous cell carcinoma. Adverse events were assessed according to VCOG-CTCAE v2. Response was assessed using RECIST v1.1 criteria, and progression-free survival (PFS), overall survival (OS) and time to progression (TTP) were analysed using Kaplan-Meier methods. At the end of treatment, 72.2% of cats achieved complete response, 16.7% partial response and 11.1% stable disease, resulting in an overall response rate of 88.8%. The 1-year complete response rate was 61.1%. Treatment response was significantly associated with PFS (p&#x2009;=&#x2009;0.006), OS (p&#x2009;<&#x2009;0.001) and TTP (p&#x2009;=&#x2009;0.006), while recurrence was associated with shorter PFS (p&#x2009;=&#x2009;0.003) and OS (p&#x2009;=&#x2009;0.002). The 1-year risk of recurrence was 50%. Adverse events were mostly low-grade (VCOG Grade I-II) and self-limiting, the most common being transient local pain, erythema/crusting and pruritus; no grade &#x2265;&#x2009;3 complications such as tissue necrosis or fistula formation were observed. These results suggest that ECT is an effective and well-tolerated treatment also in advanced stages nasal planum squamous cell carcinoma, with high response rates and long-term control disease. The risk of recurrence underscores the need for prolonged follow-up, as additional treatment sessions may be performed upon relapse, while ECT can also be used with palliative intent to prolong survival while preserving quality of life.",
-      "categories": [
-        "oncology",
-        "dermatology"
-      ]
-    },
-    {
       "pmid": "42998261",
       "title": "Chronic Recurrent Septic Peritonitis in a Diabetic Dog Caused by Staphylococcus pseudintermedius With Splendore-Hoeppli Reaction (Botryomycosis-Like/Bacterial Pseudomycetoma).",
       "journal": "Veterinary Medicine and Science",
@@ -2923,16 +2955,6 @@
       ]
     },
     {
-      "pmid": "42581418",
-      "title": "Prevalence and clinical relevance of hypocobalaminaemia and hypercobalaminaemia in cats.",
-      "journal": "Journal of Feline Medicine and Surgery",
-      "authors": "Casas C, Dye C",
-      "date": "2026 11 03",
-      "dateObject": "2026 11 03",
-      "abstract": "The aim of the present study was to investigate the prevalence of hypo- and hypercobalaminaemia in a cohort of cats with diverse disease pathologies and to assess associations with signalment and disease characteristics. Residual blood from cats presented to a large veterinary referral hospital during a 24-month period was used for serum B12 quantification. All cats requiring blood collection as part of diagnostic investigations were eligible for inclusion regardless of clinical presentation. Serum B12 concentration was assessed according to signalment, body weight, body condition score, primary affected body system and type of disease pathology as derived from the clinical notes. A total of 229 cats were enrolled:&#x2009;128 male&#x2009;(119 neutered, 9 entire) and&#x2009;101 female&#x2009;(88 neutered, 13 entire).&#x2009;Of these, 176 were domestic shorthair or longhair, and 53 were purebred. The median age was 9.9 years and median body weight 4.1&#x2009;kg. Of the 229 cats, 80 (34.9%) had high serum B12, 86 (37.6%) had normal, 18 (7.9%) had borderline and 45 (19.7%) had low serum B12. Median serum B12 concentration was higher in cats aged <8.0 years than &#x2a7e;8.0 years, and there was a&#x2009;weak but significant&#x2009;negative correlation between age and serum B12. Median serum B12 concentration was lower in cats weighing <3.0&#x2009;kg than in those &#x2a7e;3.0&#x2009;kg, and a&#x2009;weak but significant&#x2009;positive correlation was found between body weight and serum B12 concentration. No associations were found between serum B12 and sex, breed, body condition score, affected body system or pathology type. Vitamin B12 aberrations were common in this cohort of cats, with approximately one-third and one-fifth having abnormally high and low serum concentrations, respectively. Serum vitamin B12 concentration declined with advancing age, and hypocobalaminaemia was more prevalent in cats with body weights <3.0&#x2009;kg. Hypo- and hypercobalaminaemia were documented in cats with a wide variety of clinical presentations, and no specific disease associations were elucidated.",
-      "categories": []
-    },
-    {
       "pmid": "42973744",
       "title": "A case of pseudo-obstruction in a cat associated with amebiasis.",
       "journal": "JFMS Open Reports",
@@ -3041,28 +3063,6 @@
       "categories": [
         "surgery"
       ]
-    },
-    {
-      "pmid": "42934855",
-      "title": "EXPRESS:Management of Distal Hindlimb Injuries in Cats Using an Exvet External Skeletal Fixation System: A Multicenter Retrospective Study.",
-      "journal": "Journal of Feline Medicine and Surgery",
-      "authors": "Uygur S, Dogan A, Yard&#x131;mc&#x131; C, Ulusan S, Beale BS, Immler M, Vidoni B, Schnabl-Feichter E",
-      "date": "2026 10 27",
-      "dateObject": "2026 10 27",
-      "abstract": "To evaluate the clinical use of an Exvet external skeletal fixation (ESF) system applied using minimally invasive techniques for the management of distal hindlimb injuries in cats. Cats with distal hindlimb injuries treated using the Exvet Tarsal Fixator (ETF) at four institutions between September 2022 and January 2026 were included. Data collected included fracture type, surgical approach, postoperative complications and additional treatments, time to first limb use, time to fixator removal, radiographic findings, and clinical outcome. Of 73 cats evaluated, 35 cats with 36 distal hindlimb injuries met the inclusion criteria. Twenty-four cats (68.6%) were managed with a closed reduction, while 11 cats (31.4%) were managed with a limited open surgical fashion. Thirty-two of 35 cats (91.4%) started weight bearing immediately after surgery. Complications were recorded in 7 of 35 cases (20.0%), of which 5 cases (14.3%) were classified as minor and 2 cases (5.7%) as major complications. At a mean ESF removal time of 34 days (median: 28 days; range: 21-56 days), a full functional outcome was achieved in 25 of 35 cases (71.4%), while 10 cases (28.6%) showed an acceptable functional outcome. The ETF is an anatomically designed ESF implant specifically developed for feline distal hindlimb injuries. The findings of this multicenter retrospective study support its safe and effective use for the management of feline distal hindlimb injuries.",
-      "categories": [
-        "surgery"
-      ]
-    },
-    {
-      "pmid": "42934851",
-      "title": "EXPRESS: BENEFITS OF CONTRAST-ENHANCED COMPUTED TOMOGRAPHY OVER PLAIN COMPUTED TOMOGRAPHY FOR HEAD TRAUMA IN 41 CATS.",
-      "journal": "Journal of Feline Medicine and Surgery",
-      "authors": "Mariaud V, Arinal P, Masson A, Mortier J",
-      "date": "2026 10 27",
-      "dateObject": "2026 10 27",
-      "abstract": "The aim of this study is to evaluate whether contrast-enhanced computed tomography (CECT) provides clinically useful information beyond Plain computed tomography (PCT) in cats with head trauma, and whether this benefit is influenced by the radiologist's level of experience. Forty-one cats that underwent head CT with both pre- and post-contrast sequences were included. Images were independently reviewed by three radiologists with different experience levels, assessing extracranial soft tissue injuries, bone fractures, and intracranial abnormalities. Intra- and interobserver agreements were analyzed using Cohen's kappa statistics. Substantial to almost perfect agreement was obtained for extracranial soft tissue injuries and bone fractures. The most commonly fractured sites were the temporomandibular joints, hard palate, mandibular bones, and pterygoid bones. For intracranial lesions such as hemorrhage and cerebral edema, intra- and interobserver agreements were low and variable, regardless of contrast use or reviewer experience. There was no significant difference found between PCT and CECT for any of the three categories. These results suggest that contrast medium injection is not useful for assessment of bone fractures and extracranial soft tissue and that computed tomography of the head is poorly reliable for intracranial lesions in cats presented for trauma.",
-      "categories": []
     },
     {
       "pmid": "42904814",

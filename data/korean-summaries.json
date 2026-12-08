@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T02:35:28.980Z",
+  "updated_at": "2026-12-08T07:07:51.788Z",
   "summaries": {
     "41759291": {
       "brief_summary": "개에서 요로 증상으로 방문한 환자의 소변을 대상으로, 임상 수의 진료실에서 요중 세균 배양을 직접 도말·배양하는 기법을 시연한 연구이다. 멸균 1-µL 접종 루프로 혈액한천(5% sheep's blood)과 MacConkey 한천 이중배지에 도말한 뒤 35–37°C에서 16–24시간 배양하여 성장 여부를 확인했고, 전체의 대다수(70–80%)는 무성장이었다. 임상적 의의는 비용 효율적인 스크리닝으로서 음성 샘플에 대해 외부 참조실험실 의뢰를 줄여 항생제 관리(antimicrobial stewardship)와 클라이언트 자원 활용을 촉진한다는 것이다.",
@@ -10111,6 +10111,22 @@
       "title": "Mirror-image congenitally corrected transposition of the great arteries in a cat.",
       "journal": "Journal of Veterinary Internal Medicine",
       "generated_at": "2026-12-07T02:34:30.828Z",
+      "model": "gpt-5-mini"
+    },
+    "43145446": {
+      "brief_summary": "본 연구는 개 편평세포암(squamous cell carcinoma, SCC) 세포주를 대상으로 TP53 결손 관련 취약점을 규명하고자 수행되었다. 5개의 세포주 중 2개에서 종결코돈을 생성하는 TP53 절단 돌연변이(c.207_208insC, p.Thr70Hisfs*82 및 c.234_235delinsA, p.Trp78*)가 확인되었고, 해당 세포주에서는 TP53 단백질이 웨스턴 블롯에서 검출되지 않았다. PLK1 억제제 단독(volasertib, BI2536, GSK461364)은 선택적 성장을 억제하지 못했으나, volasertib와 CDK1/2 억제제 BMS-265246의 병용은 TP53 변이 세포주에서 선택적이고 상승작용을 보이며 성장을 억제했다. 이 결과는 TP53 결손과 연관된 PLK1–CDK1/2 신호 의존성을 표적으로 하는 공동표적화 전략의 추가 연구 필요성을 시사한다.",
+      "detailed_summary": "연구는 5개의 개 SCC 세포주에서 TP53 유전자를 서열분석하여 돌연변이를 탐색하고, 약물 감수성을 평가하는 in vitro 연구이다. 분석 결과 두 세포주에서 c.207_208insC (p.Thr70Hisfs*82) 및 c.234_235delinsA (p.Trp78*)와 같은 종결코돈을 유발하는 절단(truncating) TP53 돌연변이가 확인되었고, 해당 세포주에서는 TP53 단백질이 웨스턴 블롯에서 검출되지 않았다. PLK1 억제제들(volasertib, BI2536, GSK461364)을 단독 투여했을 때는 TP53 변이 세포주에 대한 선택적 성장억제 효과가 관찰되지 않았다. 반면 volasertib와 CDK1/2 억제제 BMS-265246의 병용은 TP53 변이 세포주에서 선택적이고 시너지(synergistic)한 성장억제를 나타냈다. 저자들은 PLK1과 CDK1/2가 TP53에 의해 음성 조절되는 G2/M 진행을 공동으로 조절하므로 TP53 손실 시 해당 경로에 대한 의존성이 증가할 수 있다고 기전적 근거를 제시했다. 결론적으로 TP53 손실과 연관된 취약점을 이용한 PLK1–CDK1/2 공동표적화가 개 SCC에 대한 잠재적 전략임을 제시하나, 본 연구는 세포주 기반의 전임상(in vitro) 결과로서 임상적 효능과 안전성은 추가 연구가 필요하다는 중요한 제한점을 가진다.",
+      "title": "Dual inhibition of PLK1 and CDK1/2 selectively suppresses the growth of canine squamous cell carcinoma cell lines with truncating TP53 mutations.",
+      "journal": "BMC Veterinary Research",
+      "generated_at": "2026-12-08T07:07:35.337Z",
+      "model": "gpt-5-mini"
+    },
+    "43146742": {
+      "brief_summary": "이 체계적 문헌고찰은 개와 고양이의 재방사선치료(reirradiation)가 국소 재발 종양에 미치는 임상 결과와 독성, 누적선량 보고 현황을 검토했다. 총 57편을 평가해 44편의 주요 보고를 포함했으며, 보고들의 대부분이 소규모 또는 증례 수준으로 중간값 재치료 동물 수는 2마리(해석 가능한 43편 기준)였고 19편은 단일 증례였다. 결론적으로 재방사선치료는 선별된 환자에서 추가적인 국소 조절 또는 완화를 제공할 수 있으나 평균 효과, 최적 간격, 또는 일반화 가능한 누적 조직 허용선량(EQD2)은 문헌만으로 규명할 수 없었다.",
+      "detailed_summary": "본 연구는 2026년 1월 5일 첫 검색을 시작해 2026년 8월 22일까지 업데이트하고 9월 25일 보완 민감도 검색을 시행한 체계적 검토이다. 전체 57편을 평가해 44편의 1차 보고서를 포함했으며, 재치료 분모를 해석할 수 있는 43편에서 재치료 중간값은 2마리였고 19편은 단일 증례였다. 코종양(비강) 관련 개 데이터셋 5건은 별도로 제시되었고, 한 시리즈에서는 두 번째 방사선치료(RT2) 후 임상적 이득이 5/11 마리에서 보고된 반면 불리한 사건은 8/11에서 발생했다. 다른 보고된 심각한 피해로는 9마리 중 2마리의 심한 늦은 실명과 11마리 고양이 중 2마리의 Grade 3 누공이 포함됐다. 누적선량 또는 플랜 합을 명시적으로 평가한 보고는 5편이었으나 어떤 보고도 수치적 누적 EQD2(EQD2)를 제시하지 않았다. 저자들은 재방사선치료가 신중히 선택된 환자에서 국소 조절이나 완화 효과를 제공할 수 있으나, 보고들의 이질성·소규모 표본·증례 중심 성격 때문에 평균 치료 효과, 최적 간격 또는 일반화 가능한 조직 허용 한계 등을 규정할 수 없다고 결론지었다. 또한 한 역사적 혼합종 시리즈에서 5개월 이후 합병증이 적었다고 하나 교란조정이 이뤄지지 않았고, 향후 임상 해석을 위해 환자 선택·이전 및 재치료 내역·공간적 중첩·누적 장기선량·결과 정의·추적기간·독성 등 최소 데이터셋이 필요하다고 제언했다.",
+      "title": "Reirradiation in Canine and Feline Oncology: A Systematic Review of Clinical Outcomes, Toxicity and Cumulative Dose Reporting.",
+      "journal": "Veterinary and Comparative Oncology",
+      "generated_at": "2026-12-08T07:07:51.766Z",
       "model": "gpt-5-mini"
     }
   }
