@@ -1,6 +1,41 @@
 {
-  "updated_at": "2026-12-08T07:07:11.969Z",
+  "updated_at": "2026-12-09T05:48:36.471Z",
   "papers": [
+    {
+      "pmid": "43151723",
+      "title": "Establishment of reference data for canine erythrocyte membrane fatty acid balance to reduce disease risk.",
+      "journal": "Frontiers in Veterinary Science",
+      "authors": "Harauma A, Nishida R, Hoshi Y, Yokoi C, Ozaki K, Shimizu T, Sato T, Kuno S, Tohi T, Osawa E, Shirahata S, Moriguchi T",
+      "date": "2026 12 08",
+      "dateObject": "2026 12 08",
+      "abstract": "The physiological functions of omega-3 (&#x3c9;3) and omega-6 (&#x3c9;6) fatty acids in mammals have been extensively investigated, establishing approximate optimal levels and balances in human health. The fatty acid balance in vivo is evaluated by measuring the erythrocyte membrane fatty acid composition, which reflects long-term dietary intake. Among the available indices, the erythrocyte membrane (EPA&#x202f;+&#x202f;DHA)% and the &#x3c9;6/&#x3c9;3 ratio have been widely used. However, there have been few veterinary studies of these indices in healthy dogs, and clinical optimal levels have not been established. Consequently, the fatty acid status of dogs remains poorly characterized, limiting the ability of veterinary professionals to provide nutritional guidance. Therefore, this study aimed to characterize the erythrocyte membrane (EPA&#x202f;+&#x202f;DHA)% and &#x3c9;6/&#x3c9;3 ratio in healthy dogs and to estimate relevant threshold and optimal levels for use in assessing their nutritional and health status regarding &#x3c9;3 fatty acids. We analyzed the erythrocyte membrane fatty acid composition of 280 clinically healthy dogs undergoing routine health examinations. The relationship between (EPA&#x202f;+&#x202f;DHA)% and the &#x3c9;6/&#x3c9;3 ratio was evaluated, and a hyperbola regression model was fitted to establish threshold values and categorize fatty acid balance regions. A strong inverse relationship was identified between erythrocyte membrane (EPA&#x202f;+&#x202f;DHA)% and the &#x3c9;6/&#x3c9;3 ratio, which was best described using a regression hyperbola. Four regions of distribution were defined: Low &#x3c9;3, Transition, Stable and High &#x3c9;3 regions. The boundary between the Transition and Stable regions was defined as an (EPA&#x202f;+&#x202f;DHA)% of 3.66%, and the High &#x3c9;3 region was defined as >5.17%. Of the 280 healthy dogs, only 39 (13.9%) were within the Stable or High &#x3c9;3 regions, whereas 241 (86.1%) were within the Transition or Low &#x3c9;3 regions. These findings suggest that many dogs may have excessive omega-6 and insufficient omega-3 fatty acid intake. Evaluating the relationship between (EPA&#x202f;+&#x202f;DHA)% and the &#x3c9;6/&#x3c9;3 ratio allowed the clinical classification of individual dogs into four categories occurred to their omega-3 fatty acid intake. These findings provide a practical framework for individualized nutritional management and health assessment in canine clinical practice.",
+      "categories": []
+    },
+    {
+      "pmid": "43151069",
+      "title": "Case Report: Change in the 18 F-fluorodeoxyglucose avidity of the pituitary lesion following trilostane treatment in a dog with presumptive pituitary-dependent hypercortisolism.",
+      "journal": "Frontiers in Veterinary Science",
+      "authors": "Lee Y, Koo Y, Chae Y, Hyun SH, Yun T, Kim H, Kang BT",
+      "date": "2026 12 08",
+      "dateObject": "2026 12 08",
+      "abstract": "A 6-year-old spayed female Maltese dog was presented with an 11-month history of polyuria and polydipsia and four seizure episodes within 24&#x202f;h before referral. The clinical presentation, adrenocorticotropic hormone-stimulation test results, clinicopathological findings, and abdominal ultrasonography were consistent with pituitary-dependent hypercortisolism (PDH). Magnetic resonance imaging (MRI) revealed a pituitary microtumor, measuring 5.25&#x202f;&#xd7;&#x202f;3.88&#x202f;&#xd7;&#x202f;9.1&#x202f;mm, supporting a presumptive diagnosis of PDH. At diagnosis, initial 18 F-fluorodeoxyglucose positron emission tomography/computed tomography (FDG-PET/CT) demonstrated a contrast-enhancing pituitary mass measuring 4.66&#x202f;&#xd7;&#x202f;3.75&#x202f;&#xd7;&#x202f;8.02&#x202f;mm with increased FDG uptake, a mean standardized uptake value (SUV mean ) of 2.73, a maximum SUV (SUV max ) of 2.81, and a tumor-to-brain ratio (TBR) of 1.28. No other intracranial lesions with abnormal FDG uptake were identified. Trilostane and zonisamide were initiated for PDH management and seizure control, respectively. To monitor structural changes and measured FDG uptake in the pituitary lesion during trilostane therapy, follow-up FDG-PET/CT was performed on day 127. Contrast-enhanced CT demonstrated the interval enlargement of the pituitary mass to 11.2&#x202f;&#xd7;&#x202f;6.65&#x202f;&#xd7;&#x202f;8.7&#x202f;mm, which was consistent with progression from a microtumor to a macrotumor; the lesion showed increased measured FDG uptake, with an SUV mean of 3.45, an SUV max of 3.49, and a TBR of 1.37. In summary, this report presents serial FDG-PET/CT findings demonstrating progressive pituitary tumor enlargement with a concurrent increase in measured FDG uptake in a dog with presumptive PDH undergoing trilostane treatment.",
+      "categories": [
+        "oncology",
+        "neurology"
+      ]
+    },
+    {
+      "pmid": "42844719",
+      "title": "Assessment of caregiver burden in feline chronic kidney disease.",
+      "journal": "Journal of Feline Medicine and Surgery",
+      "authors": "Lim L, Quimby JM, Caney SMA",
+      "date": "2026 12 08",
+      "dateObject": "2026 12 08",
+      "abstract": "The aim of this study was to investigate caregiver burden associated with the management of cats with chronic kidney disease (CKD). Caregivers who had experience of managing a cat with CKD were recruited through social media to anonymously participate in an online Qualtrics survey. The modified Zarit Burden Interview (mZBI) was incorporated into the survey to objectively assess caregiver burden. An mZBI score of &#x2a7e;18 represents a clinically significant burden. A total of 339 surveys were completed, with 46% of caregivers reporting an mZBI score of &#x2a7e;18. Caregivers of cats with International Renal Interest Society (IRIS) stages 3/4 had significantly higher mZBI scores (median 20.0, range 3-50) than caregivers of cats with IRIS stages 1/2 (median 14.5, range 0-58; P &#x2009;=&#x2009;0.0007). Caregivers who reported never to rarely sharing care responsibilities had significantly higher mZBI scores (median 20.0, range 0-50) than those who reported sometimes to always sharing care responsibilities (median 15.0, range 2-58; P &#x2009;=&#x2009;0.0007). Caregivers who reported the need to coax their cat to eat on a daily basis had higher mZBI scores (median 22.8, range 2-50) than those who never coaxed their cat to eat (median 14.5, range 0-49) or coaxed their cat 1-2 days/week (median 19.2, range 3-42; both P &#x2009;<0.001). Caregivers who always felt supported by the veterinary care team had lower mZBI scores (median 13, range 0-58) than those that only felt supported sometimes to never (median 23, range 5-45; P &#x2009;<0.001). Significant caregiver burden is present in feline CKD, emphasizing the need for clinicians to provide empathetic advice and practical support.",
+      "categories": [
+        "internalMedicine"
+      ]
+    },
     {
       "pmid": "43144579",
       "title": "Mirror-image congenitally corrected transposition of the great arteries in a cat.",
@@ -1188,19 +1223,6 @@
       ]
     },
     {
-      "pmid": "43104872",
-      "title": "Establishment of an ultrasound protocol for monitoring the morphometric and analgesic effects of photobiomodulation on the iliopsoas muscle of dogs undergoing rehabilitation.",
-      "journal": "Frontiers in Veterinary Science",
-      "authors": "Dos Santos JD, Pinto L, Oliveira C, Alves-Pimenta S",
-      "date": "2026 11 28",
-      "dateObject": "2026 11 28",
-      "abstract": "Musculoskeletal ultrasound is a non-invasive emerging clinical tool for diagnosis and longitudinal monitoring of musculoskeletal disorders. In humans, morphological alterations of iliopsoas muscle have been associated with chronic low back pain. In dogs, we found no reports regarding morphometric evaluation, nor the therapeutic effect of photobiomodulation on this muscle. This study aimed to describe a repeatable ultrasonographic protocol for morphometric assessment of the canine iliopsoas muscle and to characterize clinical and ultrasonographic changes following photobiomodulation therapy in dogs with chronic bilateral muscle pain on physical examination. Seventeen client-owned small- to medium-sized dogs (13 females, 4 males; mostly Dachshunds, n &#x202f;=&#x202f;8), presenting concurrent neurological, orthopedic and/or overweight conditions, with mean&#x202f;&#xb1;&#x202f;standard deviation of 7.7&#x202f;&#xb1;&#x202f;3.5&#x202f;years and 8.5&#x202f;&#xb1;&#x202f;5.1&#x202f;kg were included. Each animal underwent ultrasonographic examination (Mindray Vetus E7) (three repeated measurements R1, R2 and R3) before (T0) and after treatment with therapeutic laser sessions (LaserFlex LT16 Class IV) over 3&#x202f;months (T1). Images were acquired at muscle origin, belly, and insertion on the lesser trochanter of the femur. Statistical analysis was performed considering each side individually. Iliac wings distance and thigh girth measurement were acquired to calculate ratios. Repeatability of measurements was statistically adequate, with lower limits of 95% confidence intervals for intraclass correlation coefficients &#x2265;0.75, and good agreement between repeated measurements in Bland-Altman analysis. Between T0 and T1, significant reductions were observed in both orthogonal linear dimensions of iliopsoas muscle, at origin ( p &#x202f;&#x2264;&#x202f;0.003) and belly ( p &#x202f;&#x2264;&#x202f;0.014). These differences remained significant after normalization to iliac wings distance and thigh girth ( p &#x202f;&#x2264;&#x202f;0.041). Significant reductions in pain scores ( p &#x202f;<&#x202f;0.001) and ultrasonographic injury grades at origin ( p &#x202f;<&#x202f;0.001) and insertion ( p &#x202f;<&#x202f;0.001), with increased hip extension ( p &#x202f;=&#x202f;0.003), occurred. Concurrent reduction in muscle dimensions and injury severity was compatible with improvement in pathological tissue changes, including possible reduction in inflammation and intramuscular oedema. The proposed protocol provided repeatable quantitative assessment of canine iliopsoas muscle and allowed longitudinal characterization of ultrasonographic changes following photobiomodulation. To the authors' knowledge, this is the first study to describe a standardized approach for serial morphometric assessment. Results highlight clinical utility of musculoskeletal ultrasound for early diagnostic of muscle injury and monitoring treatment.",
-      "categories": [
-        "surgery",
-        "neurology"
-      ]
-    },
-    {
       "pmid": "43104514",
       "title": "Antibiotic use in canine breeding: What German-speaking breeders do, think and expect.",
       "journal": "BMC Veterinary Research",
@@ -1237,18 +1259,6 @@
       "categories": [
         "internalMedicine",
         "surgery"
-      ]
-    },
-    {
-      "pmid": "43100950",
-      "title": "Development and application of a quadruplex nanoplate-based RT-dPCR assay for the simultaneous detection of canine parvovirus, canine coronavirus, canine distemper virus, and giant panda rotavirus in captive giant pandas.",
-      "journal": "Frontiers in Veterinary Science",
-      "authors": "Wang H, Zheng J, Zhang J, Ling S, Wang M, Fei L, An W, Deng L, Tao Q, Xue C, Zheng Q, Yu X, Chen Y, Yang X, Lin H",
-      "date": "2026 11 27",
-      "dateObject": "2026 11 27",
-      "abstract": "Infection with canine coronavirus (CCoV), canine distemper virus (CDV), canine parvovirus (CPV), and giant panda rotavirus (GPRV) poses important threats to the conservation of giant pandas, especially in juveniles. Given that mixed infections of these viruses are common in giant panda populations, early and accurate differential diagnosis is essential. To detect these four viruses simultaneously, we developed a one-step quadruplex reverse transcription digital PCR (RT-dPCR) assay and compared it with RT-qPCR. We evaluated the specificity, sensitivity, linearity, and repeatability of the assay using recombinant plasmids and nontargeted nucleic acids. Its analytical sensitivity (1.82 copies/&#x3bc;L) was comparable to RT-qPCR on a per-reaction basis (7.28 copies) after adjusting for template volume. The assay was then applied to 475 clinical samples, including 214 giant panda fecal samples, 134 dog rectal swabs samples and 127 cat rectal swabs samples. RT-dPCR outperformed RT-qPCR in detecting positive cases, particularly in canine and feline CPV. Furthermore, all discordant samples positive in RT-dPCR but negative in qPCR were confirmed positive after concentration and RT-qPCR retesting, validating the detection of low viral loads. RT-dPCR also identified four mixed infections that were missed by RT-qPCR, confirming its advantage in multiplex detection. Our results indicate that the RT-dPCR assay exhibited higher analytical sensitivity, detecting more low-load positive samples for the simultaneous detection and quantification of four viral targets in a single reaction and may support early viral surveillance in giant pandas and other susceptible animals.",
-      "categories": [
-        "internalMedicine"
       ]
     },
     {
@@ -1925,18 +1935,6 @@
       "dateObject": "2026 11 19",
       "abstract": "The aim of this study was to compare the pull-out strength of cannulated compression headless screws (CCHSs) of two different lengths with that of cortical screws in the feline sacrum. In this experimental study, 30 cadavers of adult domestic shorthair cats were randomly assigned to three groups: single 2.4&#x2009;mm cortical screws engaging 60% of the sacral width (CS 60, n&#x2009;=&#x2009;10), 2.5&#x2009;mm CCHSs engaging 60% of the sacral width (CCHSs 60, n&#x2009;=&#x2009;10), and 2.5&#x2009;mm CCHSs engaging 40% of the sacral width (CCHS 40, n&#x2009;=&#x2009;10). Screws were inserted into feline sacra and tested for pull-out strength using a universal testing machine at a constant displacement rate of 0.2&#x2009;mm/s up to 20&#x2009;mm. Peak pull-out force (PPF), displacement at PPF, and stiffness were calculated from the load-displacement curves and compared among groups using Fisher's ANOVA and the Welch test. Post-hoc pairwise comparisons were performed using Student's t -tests and the Games-Howell test. Statistical significance was set at P &#x2a7d;0.05. Pairwise comparison of PPF showed significant differences between the CS 60 and CCHS 60 groups ( P &#x2009;=&#x2009;0.05) and between the CS 60 and CCHS 40 groups ( P &#x2009;=&#x2009;0.05). No significant difference was detected between the CCHS 60 and CCHS 40 groups ( P &#x2009;=&#x2009;0.98). For displacement at PPF and stiffness, no significant differences were identified in the pairwise comparison. Fully threaded cortical screws provide greater holding strength than partially threaded CCHSs in cadaveric feline sacra. In addition, a single short CCHS offers holding strength comparable to that of a CCHS of the conventionally recommended length.",
       "categories": []
-    },
-    {
-      "pmid": "42590897",
-      "title": "Renal health in cats with feline infectious peritonitis treated with GS-441524: Baseline findings and longitudinal effects.",
-      "journal": "Journal of Feline Medicine and Surgery",
-      "authors": "de Witt Curtius CC, Meli ML, Crespo Bouzon A, Wenk J, Stachowski JM, Cerchiaro I, Pineroli B, Unterer S, Felten S, Major A, Meunier SM, Howard J, Zwicklbauer K, Dorsch R, Hartmann K, Hofmann-Lehmann R, Spiri AM",
-      "date": "2026 11 19",
-      "dateObject": "2026 11 19",
-      "abstract": "The aim of the present study was to assess renal health in cats with feline infectious peritonitis (FIP) undergoing antiviral treatment. GS-441524 is effective against FIP but its potential renal toxicity remains debated. Cats with confirmed FIP (n&#x2009;=&#x2009;80) receiving oral GS-441524 for 42 days were assessed before (day 1; D1), during (D7, D42) and after treatment (D84, D183). Assessments included urine specific gravity (USG), urine protein:creatinine (UPC) ratio, urinary cystatin B (uCysB), urine protein electrophoresis, serum creatinine, urea and symmetric dimethylarginine (SDMA). The term potential renal dysfunction was used for cats fulfilling the following criteria: creatinine &#x2a7e;140&#x2009;&#xb5;mol/l or SDMA &#x2a7e;18&#x2009;&#xb5;g/dl and USG <1.035. Serum amyloid A (SAA) and alpha-1-acid glycoprotein (AGP) were assessed in serum, feline coronavirus (FCoV) RNA in blood and urine (D1-D42). At baseline, 97.5% of cats had creatinine concentrations <140&#x2009;&#xb5;mol/l; by D183, 23.8% exceeded this threshold (D1-D183: P D <0.0001). Potential renal dysfunction criteria were met in 2.5% of cats at baseline and 8.8% at D183. In contrast, uCysB was increased in 83.8% of cats at D1 and declined during treatment (D1-D183: P D <0.0001). Cats with uCysB >100&#x2009;ng/ml had higher UPC values ( P MWU <0.0001). Most cats had elevated AGP and SAA at baseline, which normalised during treatment (D1-D42: P D <0.0001). Proteinuria (UPC >0.2) was present in 91.3% on D1 and 3.8% on D183; urine protein electrophoresis at D1 revealed predominantly tubular and mixed patterns. Urine was more frequently FCoV RNA-positive than blood on D1 (68.8% vs 61.3%), but not on D7 (16.3% vs 45.0%). Treatment reversed FIP-associated renal abnormalities and inflammation observed at baseline. A small subset of cats met criteria compatible with potential renal dysfunction during the study. Even though it remains unknown whether these findings reflect delayed FIP-related renal insults or adverse antiviral effects, treatment duration should, in accordance with antimicrobial stewardship principles, be kept to the shortest effective period.",
-      "categories": [
-        "internalMedicine"
-      ]
     },
     {
       "pmid": "43052231",

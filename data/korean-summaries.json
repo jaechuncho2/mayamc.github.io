@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T07:07:51.788Z",
+  "updated_at": "2026-12-09T05:49:31.478Z",
   "summaries": {
     "41759291": {
       "brief_summary": "개에서 요로 증상으로 방문한 환자의 소변을 대상으로, 임상 수의 진료실에서 요중 세균 배양을 직접 도말·배양하는 기법을 시연한 연구이다. 멸균 1-µL 접종 루프로 혈액한천(5% sheep's blood)과 MacConkey 한천 이중배지에 도말한 뒤 35–37°C에서 16–24시간 배양하여 성장 여부를 확인했고, 전체의 대다수(70–80%)는 무성장이었다. 임상적 의의는 비용 효율적인 스크리닝으로서 음성 샘플에 대해 외부 참조실험실 의뢰를 줄여 항생제 관리(antimicrobial stewardship)와 클라이언트 자원 활용을 촉진한다는 것이다.",
@@ -10127,6 +10127,22 @@
       "title": "Reirradiation in Canine and Feline Oncology: A Systematic Review of Clinical Outcomes, Toxicity and Cumulative Dose Reporting.",
       "journal": "Veterinary and Comparative Oncology",
       "generated_at": "2026-12-08T07:07:51.766Z",
+      "model": "gpt-5-mini"
+    },
+    "43151069": {
+      "brief_summary": "6세 스플레이트 암컷 말티즈 1두에서 다뇨·다갈증과 발작을 주소로 한 의뢰로, 부신피질자극호르몬(ACTH) 자극검사 등으로 추정되는 뇌하수체 의존성 고코르티솔혈증(PDH)이 진단되었다. 초기 18F-FDG PET/CT에서 뇌하수체 부위의 FDG 섭취가 증가했으며, 삼로스타네(trilostane) 투여 중 127일째 추적에서 병변이 미세종양에서 대종양으로 커지는 동시에 SUVmean 및 SUVmax와 종양-뇌비(TBR)가 증가함이 관찰되었다. 이 보고는 PDH 의심 증례에서 삼로스타네 치료 기간 중 병변의 구조적 진행과 FDG 섭취의 동반 증가를 직렬 FDG-PET/CT로 보여준다.",
+      "detailed_summary": "단일 증례보고로서 대상은 11개월 간의 다뇨·다갈증 병력과 내원 전 24시간 내 4회의 발작을 보인 6세 암컷 말티즈 한 마리이다. 임상 소견, ACTH 자극검사 결과, 임상병리 및 복부 초음파 소견이 뇌하수체 의존성 고코르티솔혈증(PDH)을 시사했으며, MRI에서 5.25×3.88×9.1 mm 크기의 뇌하수체 미세종양이 확인되었다. 초기 18F-FDG PET/CT에서는 4.66×3.75×8.02 mm 크기의 조영증강 병변이 FDG 섭취 증가를 보였고 SUVmean 2.73, SUVmax 2.81, TBR 1.28이었다; 다른 두개내 병변의 비정상적 FDG 섭취는 관찰되지 않았다. 치료로는 PDH 조절을 위해 삼로스타네와 발작 조절을 위한 조니사미드(zonisamide)가 시작되었다. 치료 127일째 시행한 추적 FDG-PET/CT에서는 병변이 11.2×6.65×8.7 mm로 확대되어 미세종양에서 대종양으로의 진행이 확인되었고, FDG 섭취도 증가하여 SUVmean 3.45, SUVmax 3.49, TBR 1.37로 측정되었다. 결론적으로 이 증례는 삼로스타네 치료 중 뇌하수체 종양의 구조적 확대와 함께 FDG 섭취가 증가하는 양상이 직렬 영상에서 관찰되었음을 보고하되, 단일 증례라는 점에서 일반화는 할 수 없다는 제한을 명시한다.",
+      "title": "Case Report: Change in the 18 F-fluorodeoxyglucose avidity of the pituitary lesion following trilostane treatment in a dog with presumptive pituitary-dependent hypercortisolism.",
+      "journal": "Frontiers in Veterinary Science",
+      "generated_at": "2026-12-09T05:49:31.457Z",
+      "model": "gpt-5-mini"
+    },
+    "43151723": {
+      "brief_summary": "280마리의 임상적으로 건강한 개의 적혈구막 지방산 조성에서 (EPA+DHA)%와 ω6/ω3 비율을 분석해 개의 오메가-3 상태 평가용 기준값을 제시하고자 했다. (EPA+DHA)%와 ω6/ω3 비율은 강한 역상관을 보였고, 초곡선(하이퍼볼라) 회귀로 네 구간(Low, Transition, Stable, High)을 설정하여 Transition과 Stable의 경계는 (EPA+DHA)% 3.66%, High는 >5.17%로 정의했다. 전체의 13.9%(39/280)만 Stable 또는 High 영역에 속해 86.1%(241/280)는 Transition 또는 Low에 해당했으며, 이는 많은 개들이 ω-6 과다 및 ω-3 부족 섭취 가능성을 시사하고 임상적 영양관리의 개별화에 적용할 수 있는 실무적 틀을 제공한다.",
+      "detailed_summary": "연구는 일상 건강검진을 받는 임상적으로 건강한 개 280마리의 적혈구막 지방산 조성(장기적 식이 반영)을 분석하여 (EPA+DHA)%와 ω6/ω3 비율의 관계를 규명하고 임상적 기준값을 산정하는 것을 목적으로 했다. 두 지표 간의 관계는 강한 역상관을 보였고, 이를 설명하기 위해 하이퍼볼라 회귀 모델을 적합했다. 분석 결과 네 개의 분포영역(Low ω-3, Transition, Stable, High ω-3)을 설정하였으며 Transition과 Stable의 경계는 (EPA+DHA)% 3.66%, High 영역은 (EPA+DHA)% >5.17%로 정의되었다. 280마리 중 39마리(13.9%)만 Stable 또는 High에 속했고 241마리(86.1%)는 Transition 또는 Low에 속했다. 이러한 분포는 많은 개에서 ω-6 대비 ω-3 섭취가 상대적으로 낮을 가능성을 시사한다. 연구는 개별 개체를 네 범주로 임상 분류하여 영양관리와 건강평가에 활용할 수 있는 실무적 프레임워크를 제시한다. 다만 초록에서 밝힌 바와 같이 임상적 최적 수준은 아직 확립되지 않았고 본 연구는 개의 지방산 상태를 특성화하는 기초 자료를 제공하는 것에 해당한다.",
+      "title": "Establishment of reference data for canine erythrocyte membrane fatty acid balance to reduce disease risk.",
+      "journal": "Frontiers in Veterinary Science",
+      "generated_at": "2026-12-09T05:49:07.792Z",
       "model": "gpt-5-mini"
     }
   }
