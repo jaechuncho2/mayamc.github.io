@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T05:49:31.478Z",
+  "updated_at": "2026-12-10T09:43:34.038Z",
   "summaries": {
     "41759291": {
       "brief_summary": "개에서 요로 증상으로 방문한 환자의 소변을 대상으로, 임상 수의 진료실에서 요중 세균 배양을 직접 도말·배양하는 기법을 시연한 연구이다. 멸균 1-µL 접종 루프로 혈액한천(5% sheep's blood)과 MacConkey 한천 이중배지에 도말한 뒤 35–37°C에서 16–24시간 배양하여 성장 여부를 확인했고, 전체의 대다수(70–80%)는 무성장이었다. 임상적 의의는 비용 효율적인 스크리닝으로서 음성 샘플에 대해 외부 참조실험실 의뢰를 줄여 항생제 관리(antimicrobial stewardship)와 클라이언트 자원 활용을 촉진한다는 것이다.",
@@ -5697,6 +5697,22 @@
       "generated_at": "2026-09-20T23:18:05.188Z",
       "model": "gpt-5-mini"
     },
+    "42762824": {
+      "brief_summary": "이 전향적 관찰자간 일치도 연구는 수술 후 8주차 TPLO(경골 고원 평탄화 절골술) 방사선 촬영이 처방된 추후 관리 계획을 변경하는 빈도와 이를 수술 거주자와 선임 임상의가 평가할 때의 차이를 규명하려 했다. 97마리 개(291회 평가)를 대상으로 신체검사(PE)와 방사선 평가(RE)를 독립적으로 시행한 결과, PE와 RE에 따른 권고는 대부분 일치했으며(173/291, 59.5%) 방사선 소견 중 슬개건염(patellar desmitis)이 가장 흔했으나 실제 관리 변경은 드물었다(18/99, 18.2%). 관찰자 간 일치도는 전체 및 PE에서 fair 수준(κ≈0.22), RE에서는 slight 수준(κ≈0.20)이었다. 저자들은 일상적 8주 방사선 촬영의 비용·위험과 예상되는 처방 변경 빈도를 저울질할 것을 권고했다.",
+      "detailed_summary": "연구는 2024년 10월부터 2025년 7월까지 단일 수의 의뢰 병원에서 진행된 전향적 관찰자간 일치도 연구이다. 참가 대상은 수술 후 8주차 TPLO 검사로 방문한 개들로, 총 97마리에서 총 291회의 독립 평가가 이루어졌다. 평가자는 2인의 선임 임상가와 1인의 수술 거주자로, 각 평가자는 먼저 신체검사(PE)를 수행하고 이후 방사선 평가(RE)를 독립적으로 검토해 소견과 관리 결정을 표준 양식에 기록했다. PE와 RE에 따른 권고는 173건(59.5%)에서 일치했으며, 선임 임상가의 경우 평가 후 관리 계획이 더 자주 달라졌다(45.4%)고 보고된 반면 거주자는 30.5%에서 차이를 보였다. 관찰자 간 신뢰도는 전체 κ = 0.2233(약간-보통), PE κ = 0.2252(보통), RE κ = 0.1965(약간)로 제시되었다. 방사선 소견 중 슬개건염이 가장 흔했으나(99건, 34.2%) 실제로 관리 계획을 바꾼 경우는 18건(18.2%)에 불과했다. 또한 RE 결과는 최대 40.5%의 증례에서 운동 제한 연장으로 이어졌으며, 저자들은 일상적 방사선 촬영의 비용·위험 대비 예상되는 임상적 변화에 대해 신중히 고려할 것을 권고했다.",
+      "title": "Eight-week postoperative tibial plateau leveling osteotomy radiographs do not change the prescribed management plan for most dogs.",
+      "journal": "Journal of the American Veterinary Medical Association",
+      "generated_at": "2026-12-10T09:41:58.081Z",
+      "model": "gpt-5-mini"
+    },
+    "42762828": {
+      "brief_summary": "본 연구는 개의 경골 고원면 평형화 절골술(TPLO) 후 수술부위감염(SSI) 발생률의 보편적 추정을 위해 2000년~2024년 문헌을 대상으로 한 체계적 문헌고찰 및 메타분석이다. 총 10,125편을 선별해 119편(후향 93, 전향 26)을 포함했으며, 메타분석 결과 통합 SSI 발생률은 5.6%(95% CI 4.4%–7.2%)로 보고되었다. 이 결과는 TPLO 관련 SSI를 줄이기 위한 기준선으로 활용할 수 있으며, 표준화된 다기관 SSI 등록 데이터베이스 구축과 트리클로산 코팅 봉합사 시험 등의 추가 연구가 권고된다.",
+      "detailed_summary": "연구는 PRISMA 지침에 따라 2000년 1월~2024년 8월 사이 발표된 TPLO 결과를 포함해 AGRICOLA 등 여러 데이터베이스와 회색문헌을 검색하여 수행된 체계적 문헌고찰 및 무작위효과 메타분석이다. 포함 기준은 TPLO 수술을 받은 개 대상, 영어 논문, 2000년 이후 출판, 원저(1차 연구), 전문 수의사가 시행한 수술, 학술 또는 전문 병원에서의 연구 등이었다. 총 10,125편을 선별해 119편을 최종 포함(후향 93편, 전향 26편)했고, 연구들에서 보고된 SSI 수와 SSI에 영향을 미친 인자를 추출해 분석했다. 무작위효과 메타분석으로 산출한 통합 SSI 발생률은 5.6%(95% 신뢰구간 4.4%–7.2%)였고, 후향·전향 논문에서 각각 69%·73%가 영구 임플란트가 포함된 수술에 대해 1년 추적 시간을 보고하지 않았다. 연구 제한점으로는 AI를 사람과 함께 활용한 점, 임상 외과 연구에 적합한 민감도 도구의 제한, 적은 수의 전향 비교 연구, 보고 간 이질성, 저자들로부터 원자료를 확보하지 못해 임상적 조절변수에 대한 메타회귀를 수행할 수 없었던 점이 지적되었다. 저자들은 이 통합 추정치가 개별 또는 묶음 개입의 평가를 위한 기초선으로 사용될 수 있다고 제시했으며, 감염 감소 연구의 통계적 파워 확보와 최선의 진료방침 수립을 위해 표준화된 다기관 SSI 등록 데이터베이스를 권장했다. 또한 TPLO에서 트리클로산 코팅 봉합사의 효과를 독립적으로 시험해볼 수 있음을 제안했다.",
+      "title": "Surgical site infections in canine tibial plateau leveling osteotomy: a systematic review and meta-analysis.",
+      "journal": "Journal of the American Veterinary Medical Association",
+      "generated_at": "2026-12-10T09:41:40.673Z",
+      "model": "gpt-5-mini"
+    },
     "42762832": {
       "brief_summary": "2020년 1월부터 2024년 12월까지 전원 병원에서 난소자궁적출술을 받은 자궁농양(pyometra) 개 278마리를 후향적으로 분석해 배양 결과와 항균제 감수성을 조사한 연구이다. Escherichia coli가 전체 분리균의 73.1%로 가장 흔했고, CLSI VET01S 판정 기준을 적용했을 때 E. coli의 아목시실린-클라불란산(amoxicillin-clavulanic acid) 감수성은 30.3%에 불과했으며 엔로플록사신(enrofloxacin)은 96.9%였다. CLSI 기준판이 VET01S 판 4에서 판 7로 바뀌며 대부분의 항균제가 감수성 재분류되어 아목시실린-클라불란산은 46.9%p, 엔로플록사신은 3.1%p 감소하는 등 감수성 분류가 전반적으로 낮아졌다. 임상적으로는 아목시실린-클라불란산이 자주 처방됐으나 제한된 실험실 감수성을 고려해 항균제 선택 시 항생제 관리 원칙에 따라 신중히 결정해야 함을 시사한다.",
       "detailed_summary": "후향적 관찰 연구로, 2020년 1월~2024년 12월 사이 전원 병원에서 난소자궁적출술을 받고 자궁액 배양 양성 또는 조직병리에서 pyometra 소견이 확인된 개 278마리를 포함했다. 수집한 변수는 내원 시 증상, 혈액학·생화학 이상, 호기성·혐기성 배양 결과, 항균제 감수성 결과 및 수술 전후 투약 내역 등이다. 호중구증가증(neutrophilia)은 74.2%에서 관찰되었고, 단일 균 분리례가 88.8%, 다균종(다중감염)은 10.4%였다. Escherichia coli가 전체 분리균의 73.1%로 가장 흔했으며, 수술 후 처방은 아목시실린-클라불란산이 77.6%, 엔로플록사신이 51.1%였다. CLSI VET01S 판 4 기준으로는 E. coli의 아목시실린-클라불란산 감수성이 30.3%, 엔로플록사신이 96.9%였으나, 동일한 최소억제농도(MIC) 데이터에 대해 CLSI VET01S 판 7로 재분류하자 10개 평가 항목 중 9개에서 낮은 감수성으로 재분류되어 아목시실린-클라불란산은 46.9%p, 엔로플록사신은 3.1%p 감소했다. 결론적으로 아목시실린-클라불란산이 자주 처방되었음에도 E. coli에 대한 감수성은 제한적이었고, 최신 CLSI 기준 적용으로 감수성 분류가 크게 바뀌므로 지역별 항생제 감수성표(antibiogram)를 참고하고 항생제 관리 원칙에 따라 경험적 항생제 선택을 신중히 해야 한다. 참고로 초록에는 연구의 추가적인 제한점이 구체적으로 명시되어 있지 않다.",
@@ -6351,6 +6367,14 @@
       "title": "Clinical and molecular genetic description of a Marfan-like syndrome in a Golden Retriever puppy.",
       "journal": "Journal of Veterinary Internal Medicine",
       "generated_at": "2026-10-02T00:49:44.372Z",
+      "model": "gpt-5-mini"
+    },
+    "42815526": {
+      "brief_summary": "이 논문은 개의 라임 보렐리오시스(Lyme borreliosis, 라임병) 중 가장 흔한 임상형태인 라임성 관절염(lyme arthropathy)을 대상으로, 전통적으로 사용되는 28일 도독시사이클린(doxycycline) 치료가 근거 기반인지 재평가할 필요가 있음을 제기한다. 저자들은 임상적 균형(equipoise)이 존재한다고 보고, 증상이 단순한(복잡하지 않은) 라임성 관절염에서는 10일 치료를 평가하는 무작위 대조시험의 필요성을 주장한다. 짧은 치료가 효과적이면 항생제 노출을 줄여 항생제 관리(antimicrobial stewardship)에 긍정적 영향을 줄 수 있음을 강조한다.",
+      "detailed_summary": "저널의 Viewpoint로서 기존의 28일 도독시사이클린 치료가 역사적 관례에 기반해 왔음을 지적하고, 대부분의 개는 Borrelia burgdorferi에 노출되어 항체가 생겨도 임상증상이 없다는 점을 언급한다. 증상이 발생하는 경우 가장 흔한 양상은 급성 또는 재발성으로 다리 위치가 바뀌는 절뚝거림(shifting-leg lameness)으로 설명된다. 저자들은 복잡하지 않은 라임성 관절염이 있는 개들을 대상으로 10일 대 28일 도독시사이클린 요법을 비교하는 전향적 평행군 무작위배정 대조시험(prospective parallel-group randomized controlled trial)을 개획하는 방안을 제안한다. 주요 평가항목은 초록에 구체적 수치는 없으나 임상적 효과성(예: 절뚝거림의 호전 등)과 치료 기간 재평가로 이해할 수 있다. 논문은 단편적 근거가 아닌 무작위 대조시험을 통해 치료기간을 재검증할 임상적 근거가 마련되어야 한다고 결론지으며, 짧은 치료가 유효할 경우 불필요한 항생제 노출과 항생제 내성 선택 압력을 줄이는 데 중요한 함의를 가짐을 강조한다. 본 글은 실제 임상시험 결과를 제시하지 않으며, 제안된 시험 설계와 임상적 근거의 필요성을 논하는 관점문임을 중요한 제한점으로 명시한다.",
+      "title": "Is 28 days of doxycycline still justified for canine Lyme arthropathy? A call for a randomized controlled trial.",
+      "journal": "Journal of the American Veterinary Medical Association",
+      "generated_at": "2026-12-10T09:41:22.757Z",
       "model": "gpt-5-mini"
     },
     "42815528": {
@@ -7367,6 +7391,14 @@
       "title": "The use of cold-stored platelets to provide hemostasis in dogs with thrombocytopenia.",
       "journal": "Journal of Veterinary Internal Medicine",
       "generated_at": "2026-10-23T23:52:14.262Z",
+      "model": "gpt-5-mini"
+    },
+    "42915224": {
+      "brief_summary": "본 체계적 문헌고찰은 개의 이상 음식반응(canine adverse food reactions) 진단에 사용된 검사들의 임상적 타당성과 EDT+OFC(제거식이검사+경구유발검사)의 기준표준과의 일치도를 평가하는 것을 목적으로 하였다. Scopus와 PubMed를 PRISMA 지침에 따라 검색해 1986–2025년 사이 16개국의 59개 연구를 포함했으며 이질성으로 메타분석은 시행되지 않았다. 주요 결과는 제거식이검사+경구유발검사(EDT+OFC)가 가장 일관되게 검증된 방법으로 남아 있으며, 혈청 IgG/IgE 및 타액 검사 등 대부분의 특이항원 검사들은 임상 결과와 상관성이 낮았고, 표준화된 패치검사가 음성 예측도는 높았으나 실무적 유용성은 제한적이라는 점과 림프구 증식 등 세포검사가 OFC와 가장 근접한 일치도를 보였다는 것이다.",
+      "detailed_summary": "연구는 PRISMA 2020 지침에 따라 Scopus와 PubMed를 연도 제한 없이 검색하고 제목·초록·전문을 이중 독립으로 선별한 체계적 문헌고찰이다. 총 59개 연구(1986–2025년, 16개국)를 포함했고 연구들을 제거/유발 식이, 혈청(serological), 피부(cutaneous), 세포(cellular), 분자/프로테오믹 방법으로 분류하였다. 저자들은 각 검사법의 임상적 타당성, 적용성, 그리고 제거식이검사+경구유발검사(EDT+OFC)라는 기준표준과의 일치도를 중심으로 평가했다. 이질성 때문에 메타분석은 불가능했으며 전반적 결론은 EDT+OFC가 가장 일관되게 검증된 접근법이라는 점이었다. 혈청 IgG/IgE 및 타액 검사는 임상 결과와 상관성이 낮았고, 표준화된 패치검사는 피부검사 중 음성 예측도가 높게 나타났으나 실무적 가치는 제한적이었다. 세포검사(림프구 증식 검사)는 OFC와 가장 근접한 일치도를 보였고 분자·프로테오믹 방법은 알레르겐 특성 규명과 교차반응 이해를 앞당겼다. 결론적으로 현재로서는 어떤 대체 검사도 EDT+OFC를 신뢰할 만하게 대체하지 못하며, 표준화된 프로토콜과 잘 설계된 전향적 연구가 필요하다고 제시하였다.",
+      "title": "Systematic review supports the idea that no alternative test presently replaces elimination diet test and oral food challenge to diagnose canine adverse food reactions.",
+      "journal": "Journal of the American Veterinary Medical Association",
+      "generated_at": "2026-12-10T09:41:08.585Z",
       "model": "gpt-5-mini"
     },
     "42915569": {
@@ -10143,6 +10175,46 @@
       "title": "Establishment of reference data for canine erythrocyte membrane fatty acid balance to reduce disease risk.",
       "journal": "Frontiers in Veterinary Science",
       "generated_at": "2026-12-09T05:49:07.792Z",
+      "model": "gpt-5-mini"
+    },
+    "43153805": {
+      "brief_summary": "Dog Aging Project 코호트의 사망견 5,420두를 대상으로, 안면·학습 행동 설문(Canine Social and Learned Behavior, CSLB) 점수로 개 인지 기능 저하(CCD) 유무를 분류하여(≥50: CCD-affected, 40–49: CCD-potentially-affected, <40: CCD-unaffected) 말기(사망 직전) 삶의 질(QoL)과 안락사 이유의 연관성을 분석했다. CCD-affected(831두) 및 CCD-potentially-affected(1,606두) 개체는 CCD-unaffected(2,983두)에 비해 말기 QoL이 낮을 가능성이 유의하게 높았으며(CCD-affected: OR 4.35, 95% CI 3.57–5.07; CCD-potentially-affected: OR 2.01, 95% CI 1.75–2.30), 통증/고통이 안락사 가장 흔한 이유였고 CCD군에서는 ‘낮은 QoL’이 두번째 이유로 보고되었다. 시각·청각 결손은 CCD-affected에서 더 흔하게 보고되었고(시각 17.5%, 청각 12.3% vs CCD-unaffected 시각 0.4%, 청각 0.6%), 연구진은 CCD가 있는 반려견의 QoL 기대치 및 관리 논의에 대비할 필요가 있음을 강조한다.",
+      "detailed_summary": "후향적 코호트 분석으로, 안락사를 사망 원인으로 선택한 Dog Aging Project 참여견 중 사망 12개월 이내 제출된 CSLB 설문이 있는 개 5,420두를 포함했다. CSLB 점수에 따라 CCD-affected(≥50, 831두, 15.3%), CCD-potentially-affected(40–49, 1,606두, 29.6%), CCD-unaffected(<40, 2,983두, 55.0%)로 분류하였다. 말기 QoL은 7점 리커트 척도로 평가 후 1–2를 ‘나쁨’, 3–5를 ‘보통’, 6–7을 ‘좋음’으로 범주화하여 분석했다. CCD-affected와 CCD-potentially-affected는 CCD-unaffected에 비해 나쁜 QoL을 보고할 오즈가 각각 유의하게 높았고(OR 4.35 [95% CI 3.57–5.07], OR 2.01 [95% CI 1.75–2.30]), 모든 그룹에서 안락사 이유로 통증/고통이 가장 흔하게 보고되었다. CCD 관련 그룹에서는 ‘낮은 QoL’이 두번째로 흔한 안락사 사유였으나, CCD-unaffected에서는 ‘예후 불량’이 두번째로 많았다. 시각 및 청각 결손은 CCD-affected에서 각각 17.5%와 12.3%로 더 자주 보고되었고(CCD-unaffected 0.4%, 0.6%), 연구진은 이러한 연관성이 반려견 소유자 및 수의사와의 QoL 기대치 및 관리 논의에 실질적 영향을 미칠 수 있음을 제시했다.",
+      "title": "Indicators of canine cognitive decline are associated with quality of life and euthanasia decisions in a Dog Aging Project cohort.",
+      "journal": "American Journal of Veterinary Research",
+      "generated_at": "2026-12-10T09:40:57.721Z",
+      "model": "gpt-5-mini"
+    },
+    "43155764": {
+      "brief_summary": "본 연구는 다중중심 B세포 림프종을 가진 개 20마리와 건강 대조군 16마리를 대상으로 B-mode·도플러 초음파와 ARFI 탄성영상법(ARFI elastography)을 이용해 진단 및 CHOP 화학요법 중 치료 반응을 모니터링하는 전향적 연구이다. 진단 시 림프절은 대조군에 비해 더 구형이며 이질적이고 유의하게 더 단단했다(p<0.001). 전단파 속도(SWV)는 완전 관해를 보인 개에서 치료 중 유의하게 감소(p=0.033)하고 재발 시 다시 증가했으며, 진단 시 SWV>3.11 m/s는 단축된 생존을 예측했다(HR=6.27, p=0.006). 콜라겐 분석에서는 미성숙한 III형 콜라겐이 우세하고 성숙한 I형 콜라겐 비율이 낮았다(p=0.021).",
+      "detailed_summary": "전향적 연구로서 다중중심 B세포 림프종 개 20마리와 건강 대조 개 16마리를 대상에 포함했다. 연구에서는 림프절의 형태(morphology), 에코텍스처(echotexture), 혈관화(도플러), 및 전단파 속도(SWV)를 진단 시점과 CHOP 화학요법 시행 중 여러 시점에 걸쳐 초음파로 분석했다. 진단 시 림프절은 대조군보다 더 구형이고 이질적이며 SWV로 측정한 강직도가 유의하게 높았다(p<0.001). 치료 반응 중 SWV는 완전 관해를 보인 개에서 유의하게 감소했고(p=0.033), 이후 재발 시 다시 증가하는 경향을 보였다. 진단 시 SWV 기준값 >3.11 m/s는 더 짧은 생존과 연관되어 예후 인자로서의 가능성을 보였으며(HR=6.27, p=0.006) 콜라겐 조직학에서는 III형(미성숙) 콜라겐 비율이 높고 I형(성숙) 콜라겐 비율이 낮았다(p=0.021). 결론적으로 ARFI 탄성영상법과 도플러 초음파는 개 다중중심 림프종의 치료 모니터링 및 예후 평가를 위한 유용한 비침습적 영상 도구가 될 수 있음을 시사한다.",
+      "title": "Applicability of B-mode ultrasound, Doppler, and ARFI elastography in the diagnosis and therapeutic monitoring of multicentric lymphoma in dogs.",
+      "journal": "BMC Veterinary Research",
+      "generated_at": "2026-12-10T09:43:10.490Z",
+      "model": "gpt-5-mini"
+    },
+    "43155776": {
+      "brief_summary": "브라질 UFMT 수의병원에서 전향적 관찰 코호트로 시행한 71마리의 개 리슈마니아증(LCan) 연구에서, 밀테포신(miltefosine)과 알로퓨리놀(allopurinol) 병용요법이 알로퓨리놀 단독요법보다 생존율이 유의하게 높았다(720일 생존확률 71.5% vs 46.5%). 체형 점수(BCS) ≤2, 임상 중증도 점수 ≥17, 빈혈, 아조테미아(azotemia), 저알부민혈증 및 알부민/글로불린 비율 감소는 사망 위험과 연관되었고, 혈소판감소증과 과글로불린혈증은 연관성이 없었다. 임상적 의미로 저체중·고중증도·신기능 악화·저알부민은 예후 예측에 중요하며, 치료 순응도 부족은 여전히 해결 과제로 제시되었다.",
+      "detailed_summary": "본 연구는 브라질 쿠이아바 UFMT 수의병원에서 치료받은 71마리의 개를 대상으로 한 전향적 관찰 코호트 연구로, 목적은 두 가지 치료 프로토콜과 임상·검사적 변수들이 개 리슈마니아증(LCan) 생존에 미치는 영향을 평가하는 것이었다. 대상은 밀테포신+알로퓨리놀 병용군과 알로퓨리놀 단독군으로 나뉘어 임상 추적과 혈액검사 등 검사로 모니터링되었다. 생존곡선은 Kaplan–Meier법으로 분석했으며 위험요인은 시간의존 공변량을 포함한 Cox 회귀분석으로 평가했다. 주요 결과로 병용요법군의 720일 생존확률이 71.5%였고 단독요법군은 46.5%로 병용요법이 더 높은 생존과 연관되었다. Cox 회귀에서는 체형 점수(BCS) ≤2, 임상 중증도 점수 ≥17, 빈혈, 아조테미아, 저알부민혈증, 알부민/글로불린 비율 감소가 사망 위험 증가와 연관되었고, 혈소판감소증 및 과글로불린혈증은 사망 위험과 관련이 없었다. 연구자들은 이러한 임상·검사 소견들이 예후 판정에 중요하다고 결론지었고, 연구에서 관찰된 치료 순응도 부족을 중요한 현실적 제약으로 지적했다.",
+      "title": "Influence of therapeutic protocols and clinicopathological parameters on survival of dogs with leishmaniasis.",
+      "journal": "BMC Veterinary Research",
+      "generated_at": "2026-12-10T09:42:49.642Z",
+      "model": "gpt-5-mini"
+    },
+    "43155783": {
+      "brief_summary": "세인트키츠네비스의 수의학 진단 사례(2016–2024)에서 개·고양이·포획 아프리카녹색원숭이에서 분리된 Enterobacterales 9주체(Escherichia coli 5, Klebsiella pneumoniae 3, Klebsiella quasipneumoniae 1)를 하이브리드(Illumina–Oxford Nanopore) 전장유전체로 완전 해독해 플라스미드와 염색체 기반 항생제내성 플랫폼을 규명했다. bla CTX-M-2, bla CTX-M-15, bla CTX-M-27, bla TEM-1, bla TEM-206 및 여러 bla SHV 계열을 포함한 β-락타마제와 아미노글리코사이드·테트라사이클린·퀴놀론·항엽산합성저해제 관련 유전자가 IncF, IncH, IncI, IncN, IncR 등 다양한 플라스미드 골격과 다제내성 영역, 이동성요소에 걸쳐 존재함을 보였다. 임상적 시사점으로는 동일한 약 40 kb 크기의 IncN 플라스미드(bla CTX-M-15)가 포획 아프리카녹색원숭이에서 분리된 E. coli와 K. quasipneumoniae에서 동일하게 확인되고, 한 E. coli에서는 bla CTX-M-2가 클래스 1 인테그론과 삽입서열이 연관된 다제내성 영역으로 염색체에 통합되어 있어 플라스미드 제거만으로 설명되지 않는 저항성 유지 양상을 보여 플라스미드 해상도가 높은 유전체 감시의 필요성을 강조한다.",
+      "detailed_summary": "연구는 세인트키츠네비스의 수의학 진단 사례에서 2016–2024 사이에 얻은 내성 Enterobacterales 9주체(대장균 5, K. pneumoniae 3, K. quasipneumoniae 1)를 대상으로 하이브리드 Illumina–Oxford Nanopore 염기서열분석으로 염색체와 플라스미드를 완전 재구성한 관찰 연구이다. 주요 평가항목은 β-락타마제(예: bla CTX-M-2, CTX-M-15, CTX-M-27, TEM-1, TEM-206, 여러 SHV 변이) 및 아미노글리코사이드·테트라사이클린·퀴놀론·항엽산합성저해제 관련 저항 유전자의 유전체 내 위치와 연관된 플라스미드 골격이었다. 결과는 이러한 저항 유전자들이 IncF, IncH, IncI, IncN, IncR 등 다양한 플라스미드 골격과 다제내성 영역 및 이동성 요소에 걸쳐 분포함을 보여주었다. 특히 약 40 kb 크기의 동일한 IncN 플라스미드(bla CTX-M-15)가 포획 아프리카녹색원숭이에서 분리된 E. coli와 K. quasipneumoniae에서 동일하게 확인되었다. 또한 한 E. coli에서는 bla CTX-M-2가 클래스 1 인테그론과 삽입서열이 연관된 다제내성 영역으로 염색체에 통합되어 있었고, 공개 데이터에서 bla CTX-M-2의 염색체 위치는 전체 168서열 중 5.4% (9/168)에 불과했다는 점이 보고되었다. 비교 분석은 인간·동물·식품·환경 유래의 보고들에서 유사한 플라스미드 골격이 광범위하게 존재함을 확인하여 다양한 숙주와 지리적 배경에서 유사한 저항 플랫폼이 공유될 수 있음을 시사했다. 초록에는 별도의 제한점 기술이 없으며, 저자들은 플라스미드 해상도가 높은 전장유전체 감시가 동물 관련 세균집단의 항생제내성 특성을 규명하는 데 유용하다고 결론내리고 있다.",
+      "title": "Complete-genome analysis reveals diverse and conserved antimicrobial resistance platforms in Enterobacterales from veterinary diagnostic cases in Saint Kitts and Nevis.",
+      "journal": "BMC Veterinary Research",
+      "generated_at": "2026-12-10T09:43:34.012Z",
+      "model": "gpt-5-mini"
+    },
+    "43156574": {
+      "brief_summary": "이 연구는 개의 만성 신장질환(CKD)에서 항산화 효소인 glutathione peroxidase 4 (GPX4)의 소변 농도와 소변 GPX4-대-크레아티닌 비율(UGCR)을 평가하여 CKD 중증도와의 연관성을 분석했다. 상업용 개용 ELISA로 측정한 결과, 소변 GPX4 농도는 건강군(21마리)에 비해 초기 CKD(주로 IRIS 2~3기)에서 낮았고(중앙값 6.4 vs 16.11 ng/mL), UGCR은 말기 CKD(IRIS 3~4기)에서 유의하게 증가했다(말기 0.93 [0.21–3.08]×10^-4 vs 건강 0.063 [0.04–0.09]×10^-4, p<0.001). UGCR은 신기능 장애 지표와 단백뇨와 연관되어 소변 GPX4가 CKD 진행 모니터링을 위한 잠재적 바이오마커임을 시사한다.",
+      "detailed_summary": "후향적으로 수집된 표본에서 상업용 개용 ELISA를 사용해 소변 GPX4 농도를 측정하고 소변 GPX4/크레아티닌 비율(UGCR)을 계산했다. 연구 대상은 건강한 개 21마리, CKD 개 47마리, 급성-만성 신부전(ACKD) 11마리였다. 원시 소변 GPX4 농도는 건강군(중앙값 16.11 [12.16–19.13] ng/mL)에 비해 초기 CKD(IRIS 단계 2 및 3)에서 낮았고(6.4 [4.76–12.66] ng/mL), UGCR은 말기 CKD(IRIS 3 및 4)에서 건강군 및 초기 CKD군보다 유의하게 높았다(말기 0.93 [0.21–3.08]×10^-4 vs 건강 0.063 [0.04–0.09]×10^-4, 초기 0.129 [0.056–0.40]; p<0.001). UGCR은 연령, BUN (혈중 요소질소), 크레아티닌, 인, 칼륨, UPC (소변 단백질/크레아티닌 비율)과 양의 상관관계가 있었고, 혈구용적(hematocrit), 헤모글로빈, 적혈구 수(RBC), 알부민과는 음의 상관관계를 보였다(모두 p<0.05). 또한 UGCR은 단백뇨, 고혈압, 빈혈과 유의하게 연관되었으나 철분 보충과는 연관이 없었다. 저자들은 UGCR이 CKD 중증도에 따라 증가하며 신기능 악화 및 단백뇨와 관련된 지표들과 연관되어 소변 GPX4가 CKD 진행 모니터링의 잠재적 바이오마커가 될 수 있다고 결론지었고, 초록에는 연구의 한계점이 구체적으로 명시되어 있지 않았다.",
+      "title": "Evaluation of urine glutathione peroxidase 4 in dogs with chronic kidney disease.",
+      "journal": "Frontiers in Veterinary Science",
+      "generated_at": "2026-12-10T09:42:33.469Z",
       "model": "gpt-5-mini"
     }
   }

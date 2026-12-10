@@ -1,6 +1,218 @@
 {
-  "updated_at": "2026-12-09T05:48:36.471Z",
+  "updated_at": "2026-12-10T09:40:41.322Z",
   "papers": [
+    {
+      "pmid": "43153805",
+      "title": "Indicators of canine cognitive decline are associated with quality of life and euthanasia decisions in a Dog Aging Project cohort.",
+      "journal": "American Journal of Veterinary Research",
+      "authors": "Franks BD, Patterson KM, Creevy KE, Bridges S, Dog Aging Project Consortium, Hoffman JM",
+      "date": "2026 12 09",
+      "dateObject": "2026 12 09",
+      "abstract": "To investigate relationships among canine cognitive decline (CCD), perimortem quality of life (QoL), and reasons for euthanasia and whether sensory deficits affect these relationships. Dog Aging Project participants with euthanasia as the manner of death and a Canine Social and Learned Behavior (CSLB) survey submitted within 12 months of death were included. Dogs were grouped by CSLB score (CCD-affected, &#x2265; 50; CCD-potentially-affected, 40 to 49; CCD-unaffected, < 40). Quality of life responses on a 7-point Likert scale were collapsed into poor (1 to 2), fair (3 to 5), and good (6 to 7). Sensory deficit reporting and dog and owner demographic factors were evaluated. Of 5,420 dogs, CCD-affected (831 [15.3%]) and CCD-potentially-affected (1,606 [29.6%]) dogs had worse QoL at death than CCD-unaffected (2,983 [55.0%]) dogs (CCD-affected: OR, 4.35; 95% CI, 3.57 to 5.07; CCD-potentially-affected: OR, 2.01; 95% CI, 1.75 to 2.30). The most frequently reported reason for euthanasia in all CSLB groups was pain/suffering; poor QoL was second most frequent in CCD-affected and CCD-potentially-affected-dogs (vs poor prognosis in CCD-unaffected dogs). Vision and hearing deficits were more common in CCD-affected (17.5% and 12.3%, respectively) compared to CCD-unaffected (0.4% and 0.6%, respectively) dogs. Sensory deficits are more common in CCD-affected dogs. Owners of dogs displaying signs of CCD are more likely to report lower QoL and to identify poor QoL as the primary reason for euthanasia. Better understanding of the impacts of CCD prepares owners and veterinarians for management discussions surrounding QoL expectations and outcome.",
+      "categories": []
+    },
+    {
+      "pmid": "42981719",
+      "title": "A case-case-control study of cefovecin use and third-generation cephalosporin-resistant Escherichia coli infections in cats.",
+      "journal": "Journal of the American Veterinary Medical Association",
+      "authors": "Frye A, Kim H, Rosenthal C, Angel CC, Chikara Y, Cummings KJ, Guarino CMB, Cazer CL",
+      "date": "2026 12 09",
+      "dateObject": "2026 12 09",
+      "abstract": "To determine if cefovecin administration increased the risk of third-generation cephalosporin (3GC)-resistant Escherichia coli infections in cats. In this retrospective case-case-control study, cases were cats with 3GC-susceptible or 3GC-resistant E coli infections at the Cornell University Hospital for Animals from 2009 to 2023; controls were randomly selected from all feline patients seen during the study period. Exposure data were collected via review of medical records. Direct acyclic graph-driven multivariable regression models of each potential exposure were built for each case-control grouping. 36 susceptible cases (3% cefovecin treated), 14 resistant cases (21% cefovecin treated), and 72 controls (6% cefovecin treated) were identified. Resistant cases had a higher proportion of cefovecin use (21%) than susceptible cases (3%) and controls (6%), but case numbers were too low to evaluate whether cefovecin use was associated with either infection type. Most of the cats that received cefovecin (75%) were underdosed. The overall frequency of cefovecin administration was low (7%) compared to previous studies. Cefovecin use was less frequent than previously reported, resulting in too few cases to determine whether cefovecin use is associated with 3GC-resistant E coli infections in cats. The sample size was too small to evaluate association between cefovecin and 3CG resistance. Based on prudent antimicrobial stewardship, veterinarians should limit cefovecin use to cases where oral antimicrobial treatment is impossible and, ideally, its use is supported by antimicrobial susceptibility testing to avoid selecting for antimicrobial resistance in treated cats. When using cefovecin, veterinarians should ensure they are administering the label-recommended 8-mg/kg dose.",
+      "categories": [
+        "internalMedicine"
+      ]
+    },
+    {
+      "pmid": "42915570",
+      "title": "New World screwworm in livestock production systems: biosecurity, economic considerations, and management for cattle, sheep, goat, horse, and swine producers.",
+      "journal": "Journal of the American Veterinary Medical Association",
+      "authors": "Campagnolo ER",
+      "date": "2026 12 09",
+      "dateObject": "2026 12 09",
+      "abstract": "New World screwworm (Cochliomyia hominivorax) is a transboundary obligate myiasis-causing parasite that poses serious threats to livestock production through infestation of living tissue, rapid lesion progression, animal suffering, and substantial economic loss. Between June 3 and June 16, 2026, the US confirmed 12 cases of New World screwworm in domestic animals across Texas and New Mexico, marking the first detections in production livestock in the continental US since 1966. Cases have involved cattle, sheep, goats, and a dog across multiple counties, with all 12 classified as active and no wild fly trap detections recorded as of the manuscript preparation date. This narrative review synthesizes current producer-facing evidence on production-level risk factors, herd and flock biosecurity, species-specific vulnerabilities, surveillance and reporting pathways, and the economic and trade implications of an active outbreak. Practical prevention measures examined include timing invasive husbandry procedures to low-risk periods, strengthening wound prevention and inspection protocols, and improving sanitation for vehicles, equipment, and personnel. Population-level control strategies (principally the sterile insect technique, now deployed via aerial and ground releases in and around the detection zone) and current regulatory responses, including multiple FDA emergency-use authorizations for animal drugs, are summarized to support preparedness planning across livestock systems. The principal contribution of this review is to reframe the producer and veterinary response to screwworm from individual-animal treatment to production-system prevention, consolidating 2023 to 2026 guidance from USDA, FDA, AVMA, and cooperative extension programs into a practical roadmap for reducing risk, preserving animal welfare, and protecting market access at the herd and flock level.",
+      "categories": [
+        "dermatology"
+      ]
+    },
+    {
+      "pmid": "42915224",
+      "title": "Systematic review supports the idea that no alternative test presently replaces elimination diet test and oral food challenge to diagnose canine adverse food reactions.",
+      "journal": "Journal of the American Veterinary Medical Association",
+      "authors": "Morales-Romero R, Gonzalez-Dominguez MS, Rold&#xe1;n-Villalobos W, Correa-Valencia NM",
+      "date": "2026 12 09",
+      "dateObject": "2026 12 09",
+      "abstract": "Adverse food reactions in dogs are clinically heterogeneous and overlap with canine atopic dermatitis, and diagnosis still relies on an elimination diet test followed by oral food challenge (EDT+OFC). Numerous allergen-specific tests have been proposed, but their diagnostic value remains controversial. Our objective was to identify, synthesize, and critically evaluate the diagnostic tests used or investigated for canine food allergy, with emphasis on their clinical validity, applicability, and agreement with the EDT+OFC reference standard. In accordance with PRISMA (ie, Preferred Reporting Items for Systematic Reviews and Meta-Analyses) 2020 guidelines, Scopus and PubMed were searched without publication-year restrictions, and records were independently screened in duplicate at the title, abstract, and full-text stages. A meta-analysis was not feasible owing to heterogeneity. Fifty-nine studies (1986 to 2025) from 16 countries were included and grouped into elimination/provocation diets and serological, cutaneous, cellular, and molecular tests. The most consistently validated approach remained EDT+OFC. Serological IgG/IgE (and salivary) tests were poorly correlated with clinical outcome; the standardized patch test showed the best cutaneous performance (high negative predictive value), cellular tests (lymphocyte proliferation) showed the closest concordance with the OFC, and molecular/proteomic methods advanced allergen characterization and the understanding of cross-reactivity. No alternative test reliably replaces EDT+OFC. Although patch testing may seem beneficial, its practical value is limited, and cellular assays represent a promising area for future biomarker research; standardized protocols and well-designed prospective studies are needed.",
+      "categories": [
+        "dermatology"
+      ]
+    },
+    {
+      "pmid": "42826750",
+      "title": "Dogs and cats undergoing surgery for penetrating thoracic trauma have high survival despite frequent complications, and imaging may underestimate injury severity.",
+      "journal": "Journal of the American Veterinary Medical Association",
+      "authors": "Pathak N, Lozano B, Wang YW, Berns C, Ahn R, Singh A, Lux CN, Glamann S, Ham K, Dickerson V",
+      "date": "2026 12 09",
+      "dateObject": "2026 12 09",
+      "abstract": "To describe clinical and radiographic findings in dogs and cats with surgically confirmed penetrating thoracic trauma and evaluate associations with outcomes. This retrospective, multicenter observational study reviewed records from 5 referral hospitals to identify dogs and cats with surgically confirmed penetrating thoracic trauma between July 1, 2010, and July 31, 2025. Inclusion required thoracic radiographs, surgical reports, and perioperative records. A total of 86 dogs and 5 cats were identified. Mean animal trauma triage score was higher in nonsurvivors (7.6 &#xb1; 2.4; n = 20) than survivors (5.2 &#xb1; 2.5; 71). Radiographic findings included pneumothorax (73.6%), pulmonary contusions (65.9%), and rib fractures (62.6%). Computed tomography findings often identified more injuries. Time from presentation to surgery did not differ in survivors versus nonsurvivors. Lung lobectomy was performed in 24.2% of patients and was more common in nonsurvivors (45.0% vs 18.3%). Intra- and postoperative complications occurred in 56% and 51.7% of patients, respectively. Survival to discharge was 78.0% (71 of 91 patients), with a median hospitalization of 3.3 days (range, 1 to 12 days). Among 55 patients with follow up, 11 (20%) had complications related to thoracic trauma. Surgical management of penetrating thoracic trauma was associated with a high survival rate despite frequent complications. Animal trauma triage is a useful prognostic indicator. Computed tomography may alter treatment plans. Clinicians should anticipate higher injury severity than anticipated based on routine imaging and examination. Higher animal trauma triage scores were associated with nonsurvival and may provide useful prognostic information. Close monitoring is needed following surgery for penetrating thoracic trauma.",
+      "categories": [
+        "surgery"
+      ]
+    },
+    {
+      "pmid": "42826748",
+      "title": "How can veterinary personnel recognize and protect themselves from domestic cats infected with highly pathogenic avian influenza A(H5N1) viruses?",
+      "journal": "Journal of the American Veterinary Medical Association",
+      "authors": "Durand LO, Olsen SJ, Wendling NM, Uyeki TM, Mirabito G, Shimabukuro TT, Basler CA",
+      "date": "2026 12 09",
+      "dateObject": "2026 12 09",
+      "abstract": "Highly pathogenic avian influenza A(H5N1) viruses circulate globally in wild birds, causing poultry outbreaks and spillover infections in mammals and sporadic human infections. Recent detections in domestic cats highlight occupational risks for veterinarians handling cats in areas where A(H5N1) virus is circulating. Although the potential risk for cat-to-human A(H5N1) virus-transmission is currently low, vigilance is warranted. Veterinarians can use published recommendations to evaluate exposure risks, implement infection control practices, use recommended personal protective equipment, train staff, and coordinate with health officials. The One Health approach can help reduce risks of A(H5N1) virus infection to veterinary staff, cat owners, and other animals.",
+      "categories": [
+        "internalMedicine"
+      ]
+    },
+    {
+      "pmid": "42826745",
+      "title": "Trauma, particularly vehicular strikes, causes substantial years of life lost in dogs and cats.",
+      "journal": "Journal of the American Veterinary Medical Association",
+      "authors": "Sullivan CG, Zersen KM, Pidcoke HF, Hall K",
+      "date": "2026 12 09",
+      "dateObject": "2026 12 09",
+      "abstract": "\"Years of life lost\" (YLL) describes the burden of a given cause of death on a population by measuring the years of remaining life expectancy at the time of death. The objective of this study was to quantify the YLL due to trauma in dogs and cats. In this retrospective descriptive study, fatal traumatic injury data for dogs and cats were obtained from the Veterinary Committee on Trauma registry from September 2013 to April 2025. Life expectancies for cats and 5 size categories of dogs were obtained from previously published life tables. Years of life lost were calculated by subtracting the years lived from the life expectancy. There were 5,980 animals included in this study: 4,083 dogs and 1,897 cats. Traumatic injury resulted in a median loss of 7.03 years in dogs and 8.18 years in cats. This loss equated to 55% of the canine life expectancy and 73% of the feline life expectancy. The traumatic injury subcategories associated with the most YLL were \"injured by falling object,\" \"struck by vehicle,\" \"fall from height,\" \"penetrating bite wound,\" and \"nonpenetrating bite wound.\" American Staffordshire Terriers were an over-represented breed and had a median YLL of 9.51 years, nearly 75% of their life expectancy. Trauma is responsible for a substantial loss of life in dogs and cats. Blunt traumas, particularly being struck by a vehicle, predominate in the total loss of life years. Quantifying YLL provides an additional perspective about the burden of trauma in dogs and cats.",
+      "categories": [
+        "dermatology"
+      ]
+    },
+    {
+      "pmid": "42826744",
+      "title": "Suspected acrylamide toxicosis associated with ingestion of consumer polyacrylamide-based hydrogel migraine caps, eye masks, and wraps in 45 dogs.",
+      "journal": "Journal of the American Veterinary Medical Association",
+      "authors": "Wegenast C, Haugen A, Waratuke K, Bader R, Spiegelberg S, Wilt B, Kane M",
+      "date": "2026 12 09",
+      "dateObject": "2026 12 09",
+      "abstract": "To describe suspected acute acrylamide toxicosis in dogs following ingestion of consumer polyacrylamide-based hydrogel migraine caps, eye masks, and wraps, and to quantify acrylamide monomer concentrations in associated products. Cases were identified from the American Society for the Prevention of Cruelty to Animals Poison Control's AnTox database (January 1, 2024, through June 1, 2026). Dogs with single product exposures to hydrogel-containing migraine caps, eye masks, or wraps and strong evidence of exposure were included. Analysis focused on 45 dogs with high or medium likelihood of exposure-related effects. Vomiting, tachycardia, seizures, ataxia, and tremors were the most prominent clinical signs across cases. Behavior changes were common and included anxiety, agitation, frantic behavior, restlessness, and aggression. In one dog, behavior consistent with hallucinations was described. Panting, hyperthermia, hyperesthesia, hypotension, and lethargy or depression were also reported. The most common clinicopathologic findings were hypokalemia, hyperglycemia, and hemoconcentration. Management was supportive and included anticonvulsants, muscle relaxants, IV fluids, and electrolyte supplementation. Among 21 dogs with known outcomes, 14 (67%) died or were euthanized. Analysis of polyacrylamide-based hydrogel samples revealed acrylamide monomer concentrations ranging from 12,900 to 51,800 ppm, substantially exceeding expected residual levels and indicating a clinically meaningful risk of acrylamide monomer exposure. Findings were consistent with acute acrylamide toxicosis. Consumer polyacrylamide-based hydrogel products contain variable levels of residual neurotoxic acrylamide monomer and represent a potentially life-threatening source of toxicosis.",
+      "categories": [
+        "internalMedicine",
+        "neurology"
+      ]
+    },
+    {
+      "pmid": "42815526",
+      "title": "Is 28 days of doxycycline still justified for canine Lyme arthropathy? A call for a randomized controlled trial.",
+      "journal": "Journal of the American Veterinary Medical Association",
+      "authors": "Emdin F, Daneman N, Weese JS",
+      "date": "2026 12 09",
+      "dateObject": "2026 12 09",
+      "abstract": "Canine Lyme borreliosis is commonly treated with a 28-day course of doxycycline, a regimen based on historical precedent rather than evidence. Most dogs exposed to Borrelia burgdorferi remain clinically normal despite seroconversion; of those that do develop clinical Lyme disease, the most common presentation is acute or recurrent shifting-leg lameness consistent with Lyme arthropathy. This Viewpoint proposes there is clinical equipoise to evaluate shorter durations of 10 days of doxycycline in dogs with uncomplicated Lyme arthropathy and outlines a prospective parallel-group randomized controlled trial to reassess treatment duration. Determining whether a shorter treatment course is clinically effective also has important implications for antimicrobial stewardship by minimizing unnecessary antimicrobial exposure and selection pressures for antimicrobial resistance.",
+      "categories": []
+    },
+    {
+      "pmid": "42762828",
+      "title": "Surgical site infections in canine tibial plateau leveling osteotomy: a systematic review and meta-analysis.",
+      "journal": "Journal of the American Veterinary Medical Association",
+      "authors": "Hansen GC, Todhunter RJ, Welbaum SR, Rassnick KM, Janzen MA, Cormillot SN, Bishop NE, Johnson LM, Lopez DJ",
+      "date": "2026 12 09",
+      "dateObject": "2026 12 09",
+      "abstract": "Surgical site infections (SSIs) following canine tibial plateau leveling osteotomy (TPLO) represent a significant clinical concern. A universal estimate of SSI incidence and identification of predisposing factors can guide preventive strategies. This systematic review and meta-analysis was reported according to the Preferred Reporting Items for Systematic Review and Meta-Analysis (ie, PRISMA) guidelines. Studies reporting outcomes of TPLO procedures published between January 2000 and August 2024 were included. AGRICOLA, BIOSIS Previews, ProQuest Dissertations and Theses Global, PubMed, Scopus, VetMed Resource, and Web of Science Core Collection were searched on August 23, 2024. The AVMA Clinical Trials Registry, International Veterinary Information Service, and World Organisation for Animal Health were searched on September 21, 2024. Two gray literature sources, American College of Veterinary Surgeons Surgery Summit Abstracts and Veterinary Orthopedic Society Conference Abstract Archive, were hand-searched by subject experts on the same date. Studies were excluded if they did not examine dogs that had undergone TPLO surgery, were written in a language other than English, were published before the year 2000, were not a primary study, did not report factors that affected incidence with included data, were performed by a nonspecialist surgeon, or were not performed at an academic or specialty private practice veterinary hospital. The number of SSIs and factors affecting SSI development were extracted. Random-effects meta-analysis was used to estimate a pooled SSI incidence rate. Relative risks with 95% CIs for SSI incidence were calculated for prospective interventions and for studies comparing TPLO with alternative procedures. Of 10,125 publications screened, 119 (93 retrospective and 26 prospective) were included. The pooled estimate for SSI incidence was 5.6% (95% CI, 4.4% to 7.2%); 69% and 73% of retrospective and prospective manuscripts, respectively, failed to report a follow-up time of 1 year for procedures with permanent implants. Limitations included the application of AI with a \"human in the loop,\" limited sensitivity tools available for clinical surgical research, a small number of eligible prospective comparative studies, heterogeneity across the reports, and inability to undertake meta-regression on clinically plausible moderators owing to a lack of raw original data from authors. This pooled estimate and CI can be used as a baseline to identify new single and bundled interventions to reduce the incidence of SSIs in TPLO procedures. Given the emotional and financial cost of SSIs in TPLOs and increasing antibiotic resistance, a standardized multi-institutional SSI reporting database is recommended to adequately power clinical research studies and establish best practices for reducing SSIs. The use of triclosan-coated suture material in TPLO procedures could be tested independently for its effect in reducing SSIs.",
+      "categories": [
+        "internalMedicine",
+        "surgery"
+      ]
+    },
+    {
+      "pmid": "42762824",
+      "title": "Eight-week postoperative tibial plateau leveling osteotomy radiographs do not change the prescribed management plan for most dogs.",
+      "journal": "Journal of the American Veterinary Medical Association",
+      "authors": "Hancock CL, Frederick SW, Israel SK",
+      "date": "2026 12 09",
+      "dateObject": "2026 12 09",
+      "abstract": "To determine how frequently routine 8-week tibial plateau leveling osteotomy (TPLO) radiographs resulted in a change to the prescribed postoperative management plan when evaluated by surgery residents versus senior clinicians, and how often the resident and senior clinician plans differed. In this prospective interobserver agreement study, dogs that presented for a routine 8-week TPLO evaluation at a single veterinary referral hospital between October 2024 and July 2025 were eligible for enrollment. Three evaluators (2 senior clinicians, 1 surgical resident) independently performed physical examinations (PEs) and later reviewed each dog's radiographic evaluation (RE). After each PE and RE, each evaluator documented their findings and management decision on standard forms. A Cohen &#x3ba; score was used to evaluate interrater reliability for PE and RE management choice. 97 dogs (291 evaluations) were enrolled. Corresponding PE and RE recommendations were consistent in most cases (173 [59.5%]). The elected case management plans after each evaluation differed more often for senior clinicians (45.4%) than residents (30.5%). Interrater reliability for overall, PE, and RE prescribed management plans were fair (&#x3ba; = 0.2233), fair (&#x3ba; = 0.2252), and slight (&#x3ba; = 0.1965), respectively. Patellar desmitis (99 [34.2%]) was the most common radiographic finding, but rarely resulted in a different management plan (18 [18.2%]). Management plans based on PE and RE evaluations were inconsistent, with REs resulting in prolonged exercise restriction in up to 40.5% of dogs. Clinicians should weigh the costs and risks associated with routine radiographs against their anticipated protocol changes until practical guidance about the clinical impact of common radiographic findings is available.",
+      "categories": [
+        "surgery"
+      ]
+    },
+    {
+      "pmid": "42716104",
+      "title": "Cefovecin selects for higher-level and more persistent antimicrobial resistance among gastrointestinal Escherichia coli in some cats compared to amoxicillin-clavulanic acid in an observational longitudinal study.",
+      "journal": "Journal of the American Veterinary Medical Association",
+      "authors": "Cazer CL, Siler J, Frye A, Reboul GC, Yu YT, Sams K, Berliner E, Henry E, Goodman LB, Cummings KJ",
+      "date": "2026 12 09",
+      "dateObject": "2026 12 09",
+      "abstract": "This observational study compared the development and persistence of antimicrobial resistance (AMR) in feline microbiota following treatment with cefovecin or amoxicillin-clavulanic acid. Cats treated with cefovecin or amoxicillin-clavulanic acid, at the attending veterinarian's discretion, were recruited from multiple sources between December 2022 and May 2024. Fecal samples were collected on the first day of treatment and 1, 2, 3, 4, 8, and 12 weeks afterward. Samples were cultured for Escherichia coli, Kirby-Bauer disk diffusion was performed, and isolates with decreased cefovecin susceptibility were enumerated. Samples were tested for AMR genes with a targeted deep amplicon sequencing panel. The proportions of nonsusceptible isolates were compared across time and treatments. 9 cats treated with cefovecin and 10 cats treated with amoxicillin-clavulanic acid were included. Both groups developed ampicillin-resistant E coli, which persisted longer in the cefovecin group. There were significantly greater odds of recovering E coli not susceptible to amoxicillin-clavulanic acid (OR, 72; 95% CI, 5.4 to 980), ceftriaxone (OR, 930; 95% CI, 81 to 11,000), and cefoxitin (OR, 46, 95% CI, 1.7 to 1,200) in the cefovecin group, driven by 1 cefovecin-treated cat shedding resistant E coli for weeks 1 through 4. A minority of cats may shed E coli resistant to &#x3b2;-lactams following cefovecin treatment, and the risk of AMR is likely lower after amoxicillin-clavulanic acid treatment. Since cats are commonly treated with cefovecin, some treated cats shedding high-level &#x3b2;-lactam-resistant E coli may pose a threat to feline and human health. Using amoxicillin-clavulanic acid instead may minimize resistance.",
+      "categories": [
+        "internalMedicine"
+      ]
+    },
+    {
+      "pmid": "42617659",
+      "title": "Carbapenem-resistant Enterobacterales in companion animals are an emerging One Health threat.",
+      "journal": "Journal of the American Veterinary Medical Association",
+      "authors": "Granick JL, Fellman CL, Curren EJ, Funk M, James A, Kollmann L, KuKanich K, McDermott D, Stull JW, Surendran-Nair M, Wagner R, Alroy KA, Beaudoin AL, DeStefano I, Diaz-Campos D, Frey E, King C, Louis S, Stapleton GS, Cole SD",
+      "date": "2026 12 09",
+      "dateObject": "2026 12 09",
+      "abstract": "Carbapenem-resistant Enterobacterales (CRE) are an emerging, multidrug-resistant threat to human and animal health. Emergence is driven by antimicrobial use and multidirectional transmission pathways between humans, animals, and the environment. Carbapenems are essential drugs for treatment of multidrug-resistant infections in humans and, although not approved for veterinary use, are infrequently prescribed in dogs and cats in an extralabel manner. In the US, CRE detections in companion animals have recently increased. While prevalence of CRE in US companion animals is estimated to be low, outbreaks in veterinary hospitals demonstrate that CRE can be transmitted within animal healthcare settings, persist in the environment, and cause operational disruption. Exchange of CRE between companion animals and people has been documented. There are several important knowledge gaps about CRE in companion animals, including (1) uncertainties in true prevalence due to infrequent testing and underreporting; (2) lack of understanding of carbapenem resistance mechanisms because of inconsistent access to testing; (3) limited data on colonization dynamics; and (4) lack of information characterizing risk factors for acquisition. A coordinated One Health approach for surveillance and preparedness is essential to identify, prevent, and contain CRE. Here we provide veterinary professionals with a comprehensive, practical overview of CRE epidemiology, mechanisms of resistance, diagnostic considerations, therapeutic limitations, and infection prevention and control (IPC) practices. The companion Currents in One Health article by Frey et al, AJVR, forthcoming 2026, reviews the current understanding of carbapenemase-producing CRE in companion animals; identifies gaps in epidemiology, diagnostics, and infection control; and outlines priorities for future research.",
+      "categories": [
+        "internalMedicine"
+      ]
+    },
+    {
+      "pmid": "42600641",
+      "title": "Severe azotemia, bilateral renomegaly, and anorexia in a 2-year-old female spayed mixed canine.",
+      "journal": "Journal of the American Veterinary Medical Association",
+      "authors": "Ye Z, Riker J, Griffith KM, Oliveira LJ",
+      "date": "2026 12 09",
+      "dateObject": "2026 12 09",
+      "abstract": "",
+      "categories": []
+    },
+    {
+      "pmid": "43156574",
+      "title": "Evaluation of urine glutathione peroxidase 4 in dogs with chronic kidney disease.",
+      "journal": "Frontiers in Veterinary Science",
+      "authors": "Hsu WL, Huang SH, Chang WH, Wu VC, Chen YH, Lee YJ",
+      "date": "2026 12 09",
+      "dateObject": "2026 12 09",
+      "abstract": "Ferroptosis is a regulated cell death pathway triggered by iron-dependent lipid peroxidation and this causes subsequent membrane damage. By reducing lipid peroxides, GPX4 functions as a critical antioxidant enzyme and a key regulator of ferroptosis. The role of GPX4 in dogs with chronic kidney disease (CKD) remains unknown. This study investigated the association between urine GPX4 concentration and CKD severity. Urine GPX4 concentrations were measured using a commercial canine ELISA kit, and the urine GPX4-to-creatinine ratio (UGCR) was calculated for 21 healthy dogs, 47 dogs with CKD, and 11 dogs with acute-on-chronic kidney disease (ACKD). Urine GPX4 concentrations were lower in dogs with early-stage CKD (IRIS stage 2 and 3; median [IQR], 6.4 [4.76-12.66]ng/mL) than in healthy controls (16.11 [12.16-19.13]ng/mL). After normalization against urine creatinine, UGCR was significantly higher in dogs with late-stage CKD (IRIS stages 3 and 4; 0.93 [0.21-3.08]&#x202f;&#xd7;&#x202f;10 -4 ) than in both healthy controls (0.063 [0.04-0.09]&#x202f;&#xd7;&#x202f;10 -4 ) and dogs with early-stage CKD (0.129 [0.056-0.40]; p &#x202f;<&#x202f;0.001). UGCR was positively correlated with age, BUN, creatinine, phosphate, potassium, and UPC, while it was negatively correlated with hematocrit, hemoglobin, RBC count, and albumin (all p &#x202f;<&#x202f;0.05). UGCR was also significantly associated with proteinuria, hypertension, and anemia (all p &#x202f;<&#x202f;0.05), but not with iron supplementation. UGCR increased with the severity of CKD and was significantly associated with markers linked to renal dysfunction and proteinuria. These findings suggest that urine GPX4 may serve as a novel biomarker for monitoring renal deterioration in dogs with CKD.",
+      "categories": [
+        "internalMedicine"
+      ]
+    },
+    {
+      "pmid": "43155776",
+      "title": "Influence of therapeutic protocols and clinicopathological parameters on survival of dogs with leishmaniasis.",
+      "journal": "BMC Veterinary Research",
+      "authors": "de Freitas MN, de Freitas MS, Bortolini J, Mendon&#xe7;a AJ, E Silva RDB, Pedroso YA, de Almeida ADBPF, Sousa VRF",
+      "date": "2026 12 09",
+      "dateObject": "2026 12 09",
+      "abstract": "Visceral leishmaniasis (VL) is a neglected disease caused by the protozoan Leishmania infantum, characterized by high lethality and predominantly affecting populations in conditions of social vulnerability. In Brazil, domestic dogs are the main urban reservoirs, and the treatment of canine infection is debated due to the absence of parasitological cure and the high cost of treatment. This study aimed to evaluate the survival of dogs with canine leishmaniasis (LCan) treated with two therapeutic protocols and to assess the impact of clinical and laboratory variables on canine survival. This prospective observational cohort study was conducted with 71 dogs treated at the Veterinary Hospital of UFMT-Cuiab&#xe1;. The dogs were treated with a combination of miltefosine and allopurinol or with allopurinol monotherapy and were clinically followed up and monitored through laboratory examinations. Survival curves were analyzed using the Kaplan-Meier method and Cox regression. The results showed that the combination of miltefosine and allopurinol was associated with higher survival compared with monotherapy, with a 720-day survival probability of 71.5% versus 46.5%, respectively. In the Cox regression with time-dependent covariates, an increased risk of death was associated with a body condition score&#x2009;&#x2264;&#x2009;2, a clinical severity score&#x2009;&#x2265;&#x2009;17, anemia, azotemia, hypoalbuminemia, and reduced albumin-to-globulin ratio. Thrombocytopenia and hyperglobulinemia were not associated with the risk of death. It is concluded that the body condition score, clinical severity score, anemia, azotemia, hypoalbuminemia, and decreased albumin-to-globulin ratio determine survival and prognosis. Low treatment adherence remains a challenge in LCan.",
+      "categories": [
+        "internalMedicine"
+      ]
+    },
+    {
+      "pmid": "43155764",
+      "title": "Applicability of B-mode ultrasound, Doppler, and ARFI elastography in the diagnosis and therapeutic monitoring of multicentric lymphoma in dogs.",
+      "journal": "BMC Veterinary Research",
+      "authors": "do Carmo Pereira Rocha M, da Cruz ICK, Lima BB, Carra GJU, Linhares LCM, Uscategui RAR, Fukumasu H, Evangelista GCL, de Morais Pazzini J, Feliciano MAR, de Nardi AB",
+      "date": "2026 12 09",
+      "dateObject": "2026 12 09",
+      "abstract": "High-grade multicentric B-cell lymphoma is one of the most common and clinically aggressive forms of canine lymphoma. Although most dogs initially respond to polychemotherapy, relapse is common and is thought to result from persistence of minimal residual disease. Current response evaluation methods based on caliper measurements may fail to detect early relapse. This prospective study aimed to evaluate the clinical utility of B-mode, Doppler ultrasonography, and Acoustic Radiation Force Impulse (ARFI) elastography for the diagnosis and therapeutic monitoring of multicentric B-cell lymphoma in dogs and to investigate their association with histopathological, immunohistochemical (IHC), and clinical findings. Twenty dogs with lymphoma and sixteen healthy control dogs were prospectively evaluated. Lymph node morphology, echotexture, vascularization, and shear-wave velocity (SWV) were analyzed by ultrasonography at different time points before and during CHOP chemotherapy in dogs with lymphoma. At diagnosis, lymph nodes from dogs with lymphoma were rounder, more heterogeneous, and stiffer than those from healthy controls (p&#x2009;<&#x2009;0.001). During treatment, SWV significantly decreased in dogs achieving a complete response (p&#x2009;=&#x2009;0.033) and increased again at relapse. An SWV cut-off value&#x2009;>&#x2009;3.11&#xa0;m/s measured at diagnosis predicted shorter survival (HR&#x2009;=&#x2009;6.27; p&#x2009;=&#x2009;0.006). Collagen analysis demonstrated a predominance of immature type III collagen and a lower proportion of mature type I collagen in the lymphoma group (p&#x2009;=&#x2009;0.021). These findings suggest that ARFI elastography and Doppler ultrasonography may represent valuable non-invasive imaging tools for monitoring therapeutic response and prognosis in canine multicentric lymphoma. Increased lymph node stiffness was associated with poorer outcomes and may indicate disease relapse.",
+      "categories": [
+        "oncology"
+      ]
+    },
+    {
+      "pmid": "43155783",
+      "title": "Complete-genome analysis reveals diverse and conserved antimicrobial resistance platforms in Enterobacterales from veterinary diagnostic cases in Saint Kitts and Nevis.",
+      "journal": "BMC Veterinary Research",
+      "authors": "Sampson M, Funiciello-Mendez S, Branford GC, Branford I, Hobson-Tyson S, Greene N, God&#xed;nez-Rojas A, Cordero-Laurent E, Duarte-Mart&#xed;nez F, Jim&#xe9;nez-Pearson MA, Guti&#xe9;rrez R",
+      "date": "2026 12 09",
+      "dateObject": "2026 12 09",
+      "abstract": "Antimicrobial resistance surveillance frequently identifies resistance genes in veterinary bacterial isolates, but the plasmid and chromosomal architectures responsible for their maintenance and potential mobility are often incompletely resolved. Here, we used hybrid Illumina-Oxford Nanopore sequencing to resolve the chromosomes and plasmids of nine resistant Enterobacterales (five Escherichia coli, three Klebsiella pneumoniae, and one Klebsiella quasipneumoniae) recovered from veterinary diagnostic cases involving dogs, cats, and captive African green monkeys in Saint Kitts and Nevis between 2016 and 2024. The isolates carried diverse &#x3b2;-lactamase genes, including bla CTX-M-2 , bla CTX-M-15 , bla CTX-M-27 , bla TEM-1 , bla TEM-206 and several bla SHV variants, along with determinants associated with resistance to aminoglycosides, tetracyclines, quinolones, and folate synthesis inhibitors. Resistance determinants occurred across diverse plasmid backbones, including IncF, IncH, IncI, IncN, and IncR, and were frequently associated with multidrug resistance regions and mobile genetic elements. Notably, an indistinguishable&#x2009;~&#x2009;40-kb IncN plasmid carrying bla CTX-M-15 was identified in E. coli and K. quasipneumoniae recovered from captive African green monkeys. One E. coli isolate carried chromosomally integrated bla CTX-M-2 within a multidrug resistance region associated with a class 1 integron and insertion sequences. Consistent with the unusual nature of this finding, only 5.4% (9/168) of publicly available bla CTX-M-2 sequences identified in our analysis were chromosomally located. Comparative analyses further identified highly similar plasmid backbones among previously reported human, animal, food, and environmental isolates from geographically diverse locations. Complete genome reconstruction revealed diverse plasmid and chromosomal architectures underlying antimicrobial resistance in Enterobacterales recovered from companion animals and captive primates in the Caribbean, including resistance platforms with close homologs previously reported from diverse hosts and geographic settings. The occurrence of an indistinguishable IncN-bla CTX-M-15 plasmid in two Enterobacterales species and the uncommon chromosomal integration of bla CTX-M-2 illustrate distinct genomic contexts through which resistance determinants may be maintained. These findings demonstrate the value of plasmid-resolved genomic surveillance for characterizing antimicrobial resistance in animal-associated bacterial populations.",
+      "categories": [
+        "internalMedicine"
+      ]
+    },
     {
       "pmid": "43151723",
       "title": "Establishment of reference data for canine erythrocyte membrane fatty acid balance to reduce disease risk.",
@@ -22,6 +234,18 @@
       "categories": [
         "oncology",
         "neurology"
+      ]
+    },
+    {
+      "pmid": "43119237",
+      "title": "Association between respiratory compensation and base excess in dogs with chronic kidney disease.",
+      "journal": "Topics in Companion Animal Medicine",
+      "authors": "da Silva Rueda L, Pessina ALR, Gabriel VFM, Dias MVM, Gomes LF, Senhorello ILS, Dos Santos PSP, Ferreira WL",
+      "date": "2026 12 08",
+      "dateObject": "2026 12 08",
+      "abstract": "To evaluate the ventilatory response across different magnitudes of metabolic acidosis defined by base excess (BE) in dogs with chronic kidney disease (CKD). An ambispective observational study was conducted using 42 dogs diagnosed with CKD. Animals were stratified according to BE values using a cutoff of -10 mmol/L to distinguish different magnitudes of metabolic acidosis. Venous pCO&#x2082; values were compared between groups using Welch's t-test, and Pearson correlation analysis was performed to assess the relationship between bicarbonate (HCO&#x2083;&#x207b;) concentration and venous pCO&#x2082;. Dogs with BE &#x2264; -10 mmol/L exhibited significantly lower venous pCO&#x2082; values compared with dogs with BE > -10 mmol/L (27.4 vs 32.2 mmHg; p&#x202f;=&#x202f;0.019). A strong positive correlation was observed between HCO&#x2083;&#x207b; and venous pCO&#x2082; (r&#x202f;=&#x202f;0.774; p < 0.001). Dogs with greater base deficit exhibited lower venous pCO&#x2082; values, consistent with a ventilatory response in the expected physiological direction. These findings suggest that venous pCO&#x2082; varies according to the magnitude of metabolic acid-base disturbance in dogs with CKD.",
+      "categories": [
+        "internalMedicine"
       ]
     },
     {
@@ -587,44 +811,6 @@
       ]
     },
     {
-      "pmid": "43127578",
-      "title": "Cross-sectional serological evidence of Brucella spp. exposure in dogs and occupationally exposed humans in Ghana: implications for a one health approach.",
-      "journal": "BMC Veterinary Research",
-      "authors": "Amemor E, Folitse RD, Faleke OO, Hoerauf A, Parcina M, Ritter M, Burimuah V, Emikpe BO",
-      "date": "2026 12 03",
-      "dateObject": "2026 12 03",
-      "abstract": "Brucellosis is a zoonotic disease of public health concern in Sub-Saharan Africa, including Ghana, where it is reported in livestock. Research on canine brucellosis in Ghana is limited. Due to the risk of Brucella spp. infection via the contact of human beings with dogs and dog reproductive materials. However, no previous documented study has assessed Brucella spp. exposure among companion dogs and dog-exposed human populations in Ghana. A cross-sectional survey was undertaken to collect serological data in the Ashanti and the Greater Accra Regions of Ghana. In this survey, 215 dogs and 117 people who were dog owners, dog breeders, and veterinarians along with veterinary students were selected for the study. Brucella-specific IgG antibodies were detected in sera using the DEMEDITEC Brucella Vet ELISA (Germany), which detects antibodies against smooth Brucella lipopolysaccharide and is not species-specific. Descriptive statistics and binary logistic regression were used to identify risk factors of Brucella seropositivity and the tests were analyzed at the 5% significance level. In our study, the seroprevalence of Brucella spp. was determined to be 7.9% in canines (17/215; 95% CI: 5.0-12.3%) and 7.7% in humans (9/117; 95% CI: 4.1-14.0%). Borderline results (3 dogs, 1.4%; 1 human, 0.9%) were classified as seronegative. No covariate was statistically significant for dog seropositivity, (p&#x2009;>&#x2009;0.05). In humans, the only statistically significant covariate for seropositivity was the handling of pregnant animals (Fisher's exact p&#x2009;=&#x2009;0.020). In our study, the interaction of dogs with other dogs showed a borderline associated with lower odds of seropositivity (aOR&#x2009;=&#x2009;0.24; 95% CI: 0.06-0.95; p&#x2009;=&#x2009;0.050) and participants who handled pregnant animals had significantly lower odds of seropositivity than those who did not, after controlling for profession (aOR&#x2009;=&#x2009;0.18; 95% CI: 0.04-0.78; p&#x2009;=&#x2009;0.0204). Our study is the first to document the serological presence of Brucella spp. in domesticated canines and in humans with dog exposure in Ghana. The similar seroprevalences in the two populations suggest shared exposure at the canine-human interface and further substantiate the need for a cohesive One Health system in Ghana which includes routine serological surveys, compulsory biosafety training, and the inclusion of canine brucellosis in the national zoonotic surveillance programs.",
-      "categories": [
-        "internalMedicine"
-      ]
-    },
-    {
-      "pmid": "43127486",
-      "title": "Epidemiology and temporal trends of gastrointestinal parasites and vector-borne pathogens in golden retriever dogs: an eight-year cohort study.",
-      "journal": "BMC Veterinary Research",
-      "authors": "Idris I, Awosile B, Oladoye M, Adekoya O, Mori HR, Akinkuotu O",
-      "date": "2026 12 03",
-      "dateObject": "2026 12 03",
-      "abstract": "Longitudinal studies evaluating gastrointestinal parasites and vector-borne pathogens in companion dogs are relatively uncommon despite their importance for animal health, veterinary public health, and One Health surveillance. This study investigated the cumulative occurrence, incidence rates, and temporal trends of gastrointestinal parasites and vector-borne pathogens among Golden Retrievers enrolled in the Golden Retriever Lifetime Study (GRLS). A retrospective longitudinal analysis was conducted using publicly available GRLS data collected across eight annual study years (study years 0-7). Following data cleaning and consolidation of duplicate dog-year observations, the final analytical dataset comprised 24,352 unique dog-year observations from 3,044 dogs. Cumulative occurrence and incidence rates per 1,000 dog-years at risk were estimated. Temporal trends were assessed using Mann-Kendall trend tests and Sen's slope estimation. Logistic regression and generalized estimating equation (GEE) models were performed as complementary analyses. Giardia demonstrated the highest cumulative occurrence (9.10%), followed by roundworms (8.21%), coccidia (5.45%), and Lyme disease (4.73%). Lyme disease exhibited the highest incidence rate (4.22 cases per 1,000 dog-years), followed by Giardia (3.31), Anaplasma spp. (3.09), and hookworms (2.97). Significant increasing temporal trends were identified for Giardia, roundworms, Lyme disease, Anaplasma spp. coccidia, hookworms, Ehrlichia. spp., Eimeria, Rocky Mountain spotted fever (RMSF), tapeworms, whipworms, and leptospirosis (all p&#x2009;<&#x2009;0.05). Sensitivity analyses yielded findings consistent with the primary analyses. Multiple pathogens showed increasing detection frequencies during the follow-up period; however, we cannot attribute these increases to genuine epidemiological changes versus aging cohort effects, testing practice changes, or other unmeasured factors. These findings highlight the need for multivariate analyses incorporating demographic and environmental covariates to clarify mechanism.",
-      "categories": [
-        "internalMedicine"
-      ]
-    },
-    {
-      "pmid": "43127589",
-      "title": "Polycythemia vera with unusual complications in a cat.",
-      "journal": "BMC Veterinary Research",
-      "authors": "Jang YT, Cho KY, Cha HW, Kim M, Jeon G, Jeong MB, Kim HJ",
-      "date": "2026 12 03",
-      "dateObject": "2026 12 03",
-      "abstract": "Polycythemia vera (PV) is an uncommon hematologic disorder in cats that typically manifests as erythrocytosis. Cases with concurrent increases in other cell lines such as leukocytes are rarely reported, and vascular complications other than neurologic abnormalities have not been well described. To the best of the authors' knowledge, this is the first report to document ocular and auricular vascular involvement in a cat with PV. A 7-year-old neutered male domestic shorthair cat presented with hematemesis, diarrhea, and episcleral congestion with elevated intraocular pressure (IOP). A complete blood count revealed marked erythrocytosis with leukocytosis. After excluding relative and secondary causes through thorough diagnostic evaluation, PV and glaucoma were diagnosed. Two sequential phlebotomies were performed, and hydroxyurea (15&#xa0;mg/kg PO BID; Hydrine cap., Korea United Pharm, Sejong, Korea) therapy was initiated. The gastrointestinal signs subsequently resolved, and the IOP stabilized with concurrent topical antiglaucoma treatment. A right-sided aural hematoma developed approximately seven months after treatment initiation. As there was no evidence of underlying dermatologic disease or trauma, the lesion was considered a vascular complication related to blood hyperviscosity and endothelial dysfunction; this condition resolved after several drainage procedures and adjustment of the hydroxyurea dosage. Dosage adjustments based on serial hematologic monitoring led to stabilization of the patient's red and white blood cell counts, and the cat remains clinically stable on hydroxyurea with no adverse drug reactions. This case report describes feline PV presenting with atypical manifestations including hematemesis and ocular and auricular vascular involvement. The findings highlight that feline PV may be associated with diverse complications other than neurologic abnormalities and underscore the importance of careful hematologic monitoring during cytoreductive therapy.",
-      "categories": [
-        "internalMedicine",
-        "neurology",
-        "dermatology"
-      ]
-    },
-    {
       "pmid": "43121957",
       "title": "Identification of animal suffering in images and videos intended to be entertaining-a comparison between laypeople and veterinary medical students.",
       "journal": "Frontiers in Veterinary Science",
@@ -1018,18 +1204,6 @@
       ]
     },
     {
-      "pmid": "42580778",
-      "title": "Computed tomography-derived liver volume is not detectably lower in dogs with histopathologic findings compatible with primary hypoplasia of the portal vein.",
-      "journal": "American Journal of Veterinary Research",
-      "authors": "Teramura Y, Park YT, Murakami M",
-      "date": "2026 12 01",
-      "dateObject": "2026 12 01",
-      "abstract": "To compare CT-derived liver volume and noncontrast attenuation variables between dogs with histopathologic findings compatible with primary hypoplasia of the portal vein (PHPV) and dogs without liver disease. Medical records were retrospectively reviewed for dogs with abdominal CT and liver histopathology compatible with PHPV. Controls were 121 dogs without liver disease from a published CT reference cohort and were not matched by breed, age, sex, or body weight. Liver volume was evaluated with allometric regression of log-transformed liver volume on log-transformed body weight and group. A body weight-restricted sensitivity analysis was performed. 26 dogs with PHPV-compatible histopathology and 121 controls were analyzed. Affected dogs were substantially lighter than controls (median body weight, 2.13 vs 38.0 kg). In the primary allometric model, the adjusted geometric mean ratio for liver volume in affected dogs versus controls was 0.887 (95% CI, 0.751 to 1.047; P = .156). The body weight-restricted sensitivity analysis was similar (0.923; 95% CI, 0.769 to 1.107; P = .377). Noncontrast hepatic attenuation did not differ significantly between groups, and qualitative CT abnormalities were uncommon. After allometric adjustment, CT-derived liver volume was not detectably lower in dogs with PHPV-compatible histopathology. This finding should be interpreted cautiously because groups differed substantially in body weight and closely body weight-matched controls were unavailable. These findings do not support using absence of CT-detectable microhepatia to exclude PHPV. Computed tomography volumetry should be interpreted with body size, vascular imaging, clinical findings, and histopathology, especially when controls are not closely matched by body weight.",
-      "categories": [
-        "internalMedicine"
-      ]
-    },
-    {
       "pmid": "43115495",
       "title": "Regenerating protein 3E is predominantly expressed in the exocrine pancreas and the small intestine in dogs.",
       "journal": "Frontiers in Veterinary Science",
@@ -1125,18 +1299,6 @@
       ]
     },
     {
-      "pmid": "43119237",
-      "title": "Association Between Respiratory Compensation and Base Excess in Dogs with Chronic Kidney Disease.",
-      "journal": "Topics in Companion Animal Medicine",
-      "authors": "da Silva Rueda L, Pessina ALR, Gabriel VFM, Dias MVM, Gomes LF, Senhorello ILS, Dos Santos PSP, Ferreira WL",
-      "date": "2026 12 01",
-      "dateObject": "2026 12 01",
-      "abstract": "To evaluate the ventilatory response across different magnitudes of metabolic acidosis defined by base excess (BE) in dogs with chronic kidney disease (CKD). An ambispective observational study was conducted using 42 dogs diagnosed with CKD. Animals were stratified according to BE values using a cutoff of -10 mmol/L to distinguish different magnitudes of metabolic acidosis. Venous pCO&#x2082; values were compared between groups using Welch's t-test, and Pearson correlation analysis was performed to assess the relationship between bicarbonate (HCO&#x2083;&#x207b;) concentration and venous pCO&#x2082;. Dogs with BE &#x2264; -10 mmol/L exhibited significantly lower venous pCO&#x2082; values compared with dogs with BE > -10 mmol/L (27.4 vs 32.2 mmHg; p&#x202f;=&#x202f;0.019). A strong positive correlation was observed between HCO&#x2083;&#x207b; and venous pCO&#x2082; (r&#x202f;=&#x202f;0.774; p < 0.001). Dogs with greater base deficit exhibited lower venous pCO&#x2082; values, consistent with a ventilatory response in the expected physiological direction. These findings suggest that venous pCO&#x2082; varies according to the magnitude of metabolic acid-base disturbance in dogs with CKD.",
-      "categories": [
-        "internalMedicine"
-      ]
-    },
-    {
       "pmid": "43120369",
       "title": "EXPRESS: Comparison of a modified once-every-3-week CHOP protocol (CHOP-3w) to CHOP-25 for feline large cell lymphoma: a retrospective study.",
       "journal": "Journal of Feline Medicine and Surgery",
@@ -1207,19 +1369,6 @@
       "categories": [
         "internalMedicine",
         "neurology"
-      ]
-    },
-    {
-      "pmid": "43104920",
-      "title": "Restoration of sinus rhythm after mitral valve plasty with concomitant left atrial appendage excision in four small-breed dogs with myxomatous mitral valve disease and atrial fibrillation: a case series.",
-      "journal": "Frontiers in Veterinary Science",
-      "authors": "Wada T, Mori T, Takemura R, Yotsuida H",
-      "date": "2026 11 28",
-      "dateObject": "2026 11 28",
-      "abstract": "Four dogs with mitral regurgitation (MR) secondary to myxomatous mitral valve disease (MMVD) were referred for mitral valve plasty (MVP). Electrocardiography revealed the absence of P waves and irregular RR intervals in all dogs, confirming atrial fibrillation (AF). Echocardiography showed mitral valve prolapse with regurgitation and enlargement of the left atrium (LA) and left ventricle. All dogs underwent MVP under cardiopulmonary bypass (CPB) with chordal reconstruction and annuloplasty, combined with left atrial appendage (LAA) excision as an adjunctive procedure to address potential LAA blood stasis, thrombus formation, and arrhythmogenic substrate. Postoperatively, episodes of AF or other supraventricular tachyarrhythmias occurred in all dogs; however, sinus rhythm (SR) was restored in all dogs and was documented on follow-up surface electrocardiograms (ECGs) more than 1&#x202f;year after surgery, although AF later recurred in one dog. LA size decreased after surgery, although LA enlargement persisted at 3&#x202f;months. These cases illustrate the postoperative rhythm changes following MVP with concomitant LAA excision and highlight the importance of longitudinal rhythm assessment. Larger comparative studies with systematic rhythm monitoring are needed to evaluate postoperative rhythm outcomes and the contributions of the individual procedures. Moreover, because all four dogs weighed less than 10&#x202f;kg, these findings cannot be generalized to medium- and large-sized dogs.",
-      "categories": [
-        "cardiology",
-        "surgery"
       ]
     },
     {
@@ -1774,58 +1923,6 @@
       ]
     },
     {
-      "pmid": "42716084",
-      "title": "BRAFV595E mutation detected across the disease spectrum from non-neoplastic urothelium to invasive urothelial carcinoma in dogs.",
-      "journal": "Journal of the American Veterinary Medical Association",
-      "authors": "Dhawan D, Sola MF, Nelson JB, Lanman NA, Enstrom AW, Fourez LM, Tersey SA, Knapp DW",
-      "date": "2026 11 20",
-      "dateObject": "2026 11 20",
-      "abstract": "The goal was to determine the presence of a driver mutation in dogs with and without detectable cancer to set the stage for future cancer prevention research exploiting processes that inhibit cancer development in the presence of such mutations. The objective was to detect the v-raf murine sarcoma viral oncogene homolog B (BRAF) mutation BRAFV595E across the disease spectrum from non-neoplastic urothelium to invasive urothelial carcinoma (UC) in dogs. Scottish Terriers &#x2265; 6 years old with no outward evidence of urinary disease (n = 120) were screened for UC by urinalysis, urinary tract ultrasonography, follow-up cystoscopic biopsy, and necropsy when possible. Initial results were published in 2022. Extended follow-up is presented here. The BRAFV595E mutation was detected in urine sediment by droplet digital PCR and in bladder tissues by immunohistochemistry. For 120 dogs screened, biopsy-confirmed UC was found in 41 dogs including 31 high-grade UC, 6 low-grade UC, 1 carcinoma in situ, and 3 dysplasias that progressed to high-grade UC. The BRAFV595E mutation was found in the urine of 23 of 26 dogs with high-grade UC, 4 of 5 dogs with low-grade UC, 2 of 3 dogs with dysplasia, and 12 of 66 dogs with no UC detected over a median of 14 months of follow-up (range, 4 to 71 months). The BRAFV595E mutation was detected in UC and non-neoplastic urothelium by immunohistochemistry. The BRAFV595E mutation is present in various stages of canine UC and non-neoplastic urothelium. This knowledge will contribute to future cancer prevention research. Urothelial carcinoma screening should be implemented for Scottish Terriers and potentially dogs in other high-risk breeds. Biopsy and standardized imaging remain essential in UC management.",
-      "categories": [
-        "internalMedicine",
-        "oncology"
-      ]
-    },
-    {
-      "pmid": "42710546",
-      "title": "Gilvetmab advances immune checkpoint inhibitor immunotherapy for canine cancer.",
-      "journal": "Journal of the American Veterinary Medical Association",
-      "authors": "Chon E, Greene LM, Stock ML",
-      "date": "2026 11 20",
-      "dateObject": "2026 11 20",
-      "abstract": "Immune checkpoint inhibitors (ICIs) have revolutionized human oncology and are emerging as a promising strategy in veterinary cancer care. These agents unleash antitumor immunity by targeting inhibitory pathways that suppress T-cell function, enabling durable responses in select patients. In dogs, the immune checkpoint programmed cell death protein 1 (PD-1) axis is a primary focus due to conserved structural and functional homology with the PD-1 axis in humans, documented PD-1/programmed death-ligand 1 (PD-L1) signaling in the canine tumor microenvironment, and its role in reversing tumor-induced immune exhaustion. Several caninized anti-PD-1 and anti-PD-L1 antibodies have demonstrated favorable safety profiles and notable antitumor activity in spontaneously occurring canine cancers, particularly melanoma and mast cell tumors. Gilvetmab, currently the only veterinary ICI available commercially, has conditional licensure in the United States for these indications. This caninized anti-PD-1 monoclonal antibody has demonstrated target engagement, acceptable tolerability, and clinical efficacy in a subset of treated dogs. Although reported adverse events are generally manageable, further work is needed to better characterize immune-mediated toxicities. Furthermore, response patterns may differ from those of cytotoxic therapies, including potential pseudoprogression, necessitating careful selection of response assessment methods. Key challenges remain in optimizing patient selection, refining biomarker development, establishing effective combination strategies, and defining the efficacy of immune checkpoint blockade across diverse tumor histologic subtypes (histotypes). Continued study of gilvetmab and related agents should advance the clinical application of immunotherapy in veterinary oncology and inform the next generation of comparative cancer care.",
-      "categories": [
-        "internalMedicine",
-        "oncology"
-      ]
-    },
-    {
-      "pmid": "42710541",
-      "title": "Electrochemotherapy with interleukin-12 gene electrotransfer can turn local tumor ablation into a systemic antitumor response in veterinary patients.",
-      "journal": "Journal of the American Veterinary Medical Association",
-      "authors": "&#x10c;ema&#x17e;ar M, Lampreht Tratar U, Milevoj N, Ser&#x161;a G, Tozon N",
-      "date": "2026 11 20",
-      "dateObject": "2026 11 20",
-      "abstract": "Veterinary medicine serves as an important translational bridge between preclinical studies and human medicine, offering a valuable model for investigating naturally occurring diseases and generating data unattainable from purely experimental animal models. This is particularly relevant for evaluating novel cancer treatment approaches. Electrochemotherapy (ECT) and gene electrotransfer represent 2 such approaches in both human and veterinary clinical oncology. Current evidence indicates that ECT achieves excellent local ablative control of treated tumors; however, its principal limitation is that ECT does not reliably control untreated or metastatic disease. One strategy to overcome this limitation is combining ECT with the systemic immunomodulatory action of IL-12 gene electrotransfer as both modalities rely on the same platform technology, electroporation. In veterinary medicine, this combined approach has been successfully applied across various tumor types in dogs, demonstrating excellent local antitumor control alongside indications of systemic effects. These have been clinically associated with prolonged survival, regression of distant untreated tumors and lymph node metastases, and reduced invasive tumor growth. Immunological studies are also consistent with systemic immune activation, with flow cytometry analysis of peripheral blood demonstrating transient increases in circulating CD8+ cells following each therapeutic session. Further studies are needed to find the suitable biomarkers for selecting the appropriate patients for the selected treatments.",
-      "categories": [
-        "oncology"
-      ]
-    },
-    {
-      "pmid": "42633775",
-      "title": "Feasibility of bone-targeted electrochemotherapy for palliation of bone tumors in dogs and cats.",
-      "journal": "Journal of the American Veterinary Medical Association",
-      "authors": "Zanasi A, Vigodny A, Finotello R, Tornago R, Cadossi M, Impellizeri JS, Impellizeri JA",
-      "date": "2026 11 20",
-      "dateObject": "2026 11 20",
-      "abstract": "Electrochemotherapy (ECT) is a minimally invasive locoregional treatment that combines reversible electroporation with cytotoxic agents to enhance intracellular drug delivery. Although its efficacy is well established in cutaneous malignancies, its role in bone tumors has only recently been explored in veterinary medicine. This narrative review integrates preclinical evidence, human clinical data, and early veterinary experience with an original 4-case series to evaluate the translational potential of ECT in bone oncology. Preclinical studies demonstrate effective tumor ablation within bone while preserving extracellular matrix integrity and enabling bone tissue regeneration. Clinical studies in humans report consistent pain relief, meaningful local tumor control, and acceptable safety profiles, including in complex scenarios, such as radiotherapy-resistant metastatic epidural spinal cord compression. In contrast, veterinary evidence remains limited to isolated case reports, in part due to limited dedicated technologies. Taken together, available data suggest that ECT may represent a function-preserving alternative for selected bone tumors. Prospective studies are warranted to define its clinical role in veterinary medicine.",
-      "categories": [
-        "oncology",
-        "neurology",
-        "dermatology"
-      ]
-    },
-    {
       "pmid": "43058768",
       "title": "Occurrence of Toxocara spp. in companion animals and serological evidence of human exposure at the human-companion animal interface in Giza, Egypt.",
       "journal": "BMC Veterinary Research",
@@ -2087,113 +2184,6 @@
       "categories": [
         "internalMedicine",
         "surgery"
-      ]
-    },
-    {
-      "pmid": "42716105",
-      "title": "Sepsis and elevated creatinine predict poor outcomes in uncomplicated canine pyometra, and empirically prescribed antibiotics do not match bacterial susceptibility or improve survival.",
-      "journal": "Journal of the American Veterinary Medical Association",
-      "authors": "Jones AE, Rishniw M, Raux IL, Rosselli D, Thomas D, Westmoreland C, Thieman K, Coleman KA, Gollnick H, Hildebrandt I, Gibson EA, Brison BA, Gao Q, Tillson M, Lux CN, Buote NJ",
-      "date": "2026 11 16",
-      "dateObject": "2026 11 16",
-      "abstract": "To identify variables associated with prolonged hospitalization or nonsurvival in the surgical management of pyometra in dogs and to report uterine bacterial susceptibility in comparison with empirically prescribed antibiotics. Retrospective study of dogs that underwent ovariohysterectomy for management of pyometra at 8 tertiary referral centers between December 1, 2008, and December 31, 2023. Data collected included signalment, preoperative/operative data, antibiotic utilization, and clinical follow-up. 625 dogs met inclusion criteria. Forty dogs (6.4%) experienced major short-term complications, and 604 dogs (96.6%) survived to discharge. Elevated preoperative creatinine concentration and sepsis increased the risk of nonsurvival. Survival to discharge did not differ between nonseptic dogs that received pre- or intraoperative antibiotics and those that did not. Sepsis, elevated creatinine, and interaction between elevated creatinine and altered mentation increased hospitalization duration. At least 1 inappropriate outpatient antibiotic was prescribed in 34.4% (116 of 337) of cases; most dogs that received inappropriate antibiotics were empirically prescribed amoxicillin-clavulanic acid (102 of 116 [87.9%]). Surgical management of pyometra in the tertiary referral setting had a good prognosis regardless of prescribed antibiotic bacterial susceptibility. Elevated creatinine and/or sepsis increased risk of mortality and prolonged hospitalization. The use of pre- and intraoperative antibiotics in nonseptic dogs was not associated with outcome. There was no clear clinical benefit of antibiotic use in the surgical management of pyometra in nonseptic dogs. If empiric antibiotics are indicated, the bacterial susceptibility profile of this patient population suggests a high likelihood of resistance to amoxicillin-clavulanic acid.",
-      "categories": [
-        "internalMedicine",
-        "surgery"
-      ]
-    },
-    {
-      "pmid": "42685771",
-      "title": "Skin fragility in a 12-year-old domestic shorthair cat.",
-      "journal": "Journal of the American Veterinary Medical Association",
-      "authors": "Athayde CO, Hartmann G, Bandinelli MB, P&#xf6;ppl &#xc1;G, Pavarini SP",
-      "date": "2026 11 16",
-      "dateObject": "2026 11 16",
-      "abstract": "",
-      "categories": [
-        "dermatology"
-      ]
-    },
-    {
-      "pmid": "42685768",
-      "title": "Comparing compressed 2-dose and 3-dose melarsomine protocols in the era of adjunctive therapy: a randomized clinical trial of 168 dogs with heartworm disease.",
-      "journal": "Journal of the American Veterinary Medical Association",
-      "authors": "Jacobson LS, Dyer JL, Van Vlake A, DiGangi BA, Horowitz MA, Levy JK",
-      "date": "2026 11 16",
-      "dateObject": "2026 11 16",
-      "abstract": "To test the hypothesis that, when used with doxycycline, moxidectin, and prednisone, 2-dose melarsomine would be as safe and effective as 3-dose melarsomine. A randomized clinical trial was conducted from April 2024 to December 2025, comparing compressed 2-dose and 3-dose melarsomine protocols. Dogs with Class 1 or 2 heartworm disease received sustained-release moxidectin, doxycycline, prednisone, and 2 or 3 injections of melarsomine. Melarsomine was administered on days 14 and 15 (2-dose group) or days 14, 44, and 45 (3-dose group). Dogs were exercise restricted for 4 weeks following melarsomine. Daily clinical observations were made until the last day of exercise restriction. Antigen tests were performed 6 or 9 months after melarsomine. 168 dogs completed treatment (2-dose group, n = 85; 3-dose group, 83), and 165 were retested (2-dose group, 85; 3-dose group, 80). There was no significant difference in efficacy between the 2-dose group (95.3%; 95% CI, 88.4% to 98.7%) and the 3-dose group (98.8%; exact 95% CI, 93.2% to 100.0%). The sample size was insufficient for conclusive noninferiority analysis at the predefined noninferiority margin of 4%. Survival was 100%. Complications were rare, with 7 dogs requiring thoracic radiographs with or without additional treatment, but none requiring intensive management. Incidence of post-melarsomine cough, increased respiratory effort, and weakness was not significantly different between groups. A compressed 2-dose melarsomine protocol, with doxycycline, moxidectin, and prednisone, was safe and effective. Compared with 3-dose protocols, the 2-dose melarsomine protocol reduces the cost, resources, and time required to treat heartworm disease.",
-      "categories": [
-        "internalMedicine"
-      ]
-    },
-    {
-      "pmid": "42674009",
-      "title": "Canine parvovirus cases (2010-2023): a retrospective study of 78,977 cases demonstrates declining incidence, but mortality risk remains.",
-      "journal": "Journal of the American Veterinary Medical Association",
-      "authors": "Morrison J, George CM, Kollasch TM, Pattee JC, Ryan WG, Moore GE",
-      "date": "2026 11 16",
-      "dateObject": "2026 11 16",
-      "abstract": "To investigate changes in characteristics of dogs diagnosed with canine parvovirus (CPV) disease presenting to a national network of primary care veterinary hospitals. Records were searched from January 1, 2010, through June 30, 2023. Data were collected on signalment, clinical signs, laboratory results, and mortality for CPV-affected dogs. Variables were assessed via stepwise logistic regression models for association with mortality. Across > 1,000 hospitals, CPV was diagnosed in 78,977 dogs, declining from 45.2 cases per 10,000 dogs per year in 2010 to 6.5 cases per 10,000 dogs per year in 2022. Diagnoses were greatest in April to June, while 46.3% of cases were aged between 8 and 16 weeks. From 2010 to 2022, median age at diagnosis declined from 17 to 14 weeks. The most commonly affected breeds were pit bull-type dog, Chihuahua, Labrador Retriever, German Shepherd Dog, and mixed breed (combined, 54.3% of the study population). Of 37,707 patients with 14-day survival information, 43.6% died or were euthanized. Being neutered or spayed (OR, 0.04; 95% CI, 0.02 to 0.08), having increased body weight, or having multiple intestinal parasites significantly reduced odds of mortality. Variables significantly associated with increased odds of mortality were hypoproteinemia (OR, 4.44; 95% CI, 2.01 to 9.81), underweight (OR, 2.99; 95% CI, 1.40 to -6.36), lymphopenia, leukopenia, and increased ALT. The number of CPV cases and mortality declined over the study period. However, CPV infections still occur in thousands of dogs annually, and risks of mortality persist. Dogs remain at risk of fatal CPV infection. Identification of mortality-associated factors may allow more targeted interventions and improve prognostic capabilities.",
-      "categories": [
-        "internalMedicine"
-      ]
-    },
-    {
-      "pmid": "42674007",
-      "title": "Retrospective analysis of 68 domestic ferrets with urethral obstruction shows high rate of euthanasia at presentation despite good survival to discharge.",
-      "journal": "Journal of the American Veterinary Medical Association",
-      "authors": "O'Malley B, Sadar MJ, Alexander AB, Bercier M",
-      "date": "2026 11 16",
-      "dateObject": "2026 11 16",
-      "abstract": "To establish a hospital proportional morbidity rate (HPMR) for urethral obstructions (UOs) in domestic ferrets; describe clinical presentation, interventions, and outcomes; and report associations with UO etiologies and survival. In this retrospective, descriptive, epidemiological study, electronic medical records were evaluated from ferrets presenting to 3 academic institutions in the US between 2013 and 2023. Descriptive and bivariate statistical analyses were performed. Parametric and nonparametric results are reported as mean &#xb1; SD or median (IQR). A total of 3,242 records were reviewed. The HPMR was 2.09% (68 of 3,242). Urethral obstruction etiologies included urolithiasis (57.4% [39 of 68]), adrenal disease-associated prostatic disease (19.12% [13 of 68]), and undiagnosed etiology (23.53% [16 of 68]). Twenty-seven of 66 ferrets (40.91%) were euthanized on presentation. Of the remaining ferrets, 92.31% (36 of 39) survived to discharge. Average hospitalization time was 2.82 &#xb1; 2.21 days. Complications occurred in 23.08% (9 of 39) of ferrets, and recurrence rate after discharge was 31.6% (6 of 19) with a median of 19 days (IQR, 1 to 1,164 days). Ferrets with urolithiasis were significantly younger (median, 2 years old) and had significantly higher blood glucose (median, 127 mg/dL) compared to ferrets with adrenal disease-associated prostatic disease (median age, 5 years old; median blood glucose, 91 mg/dL). Ferrets that survived to discharge had significantly higher body temperature on admission (median, 37.4 &#xb0;C [99.4 &#xb0;F]) compared to ferrets that were euthanized (median, 36.7 &#xb0;C [98 &#xb0;F]). Ferrets with UO had an HPMR, hospitalization times, and survival and recurrence rates that were similar to those of cats. These findings provide objective prognostic data to better inform treatment recommendations and client decision-making.",
-      "categories": [
-        "internalMedicine"
-      ]
-    },
-    {
-      "pmid": "42648350",
-      "title": "Diagnostic performance of 1,2-O-dilauryl-rac-glycero glutaric acid-(6'-methylresorufin) ester lipase activity in cats presenting to a veterinary referral hospital.",
-      "journal": "Journal of the American Veterinary Medical Association",
-      "authors": "Rodriguez Godoy J, Willems A, Ibarrola P, Rishniw M",
-      "date": "2026 11 16",
-      "dateObject": "2026 11 16",
-      "abstract": "To determine the prevalence of increased 1,2-O-dilauryl-rac-glycero glutaric acid-(6'-methylresorufin) ester (DGGR) lipase activity in cats with and without pancreatitis, and to evaluate its diagnostic performance relative to a clinical diagnosis of pancreatitis and ultrasonographic assessments. Serum DGGR lipase activity was measured with the Randox lipase assay and considered increased if > 25 U/L. A board-certified internal medicine clinician, blinded to DGGR results, gave each cat a clinician-assigned score from 0 (no pancreatitis) to 4 (definite pancreatitis). Ultrasonographic scores (0 to 4) were assigned on the basis of the number of changes supportive of pancreatitis. DGGR lipase performance was compared with clinical and ultrasonographic scores. A total of 231 cats were included; 59 of 231 (25.5%) had increased DGGR lipase activity. Clinical scores were 0 in 47 of 231 cats (20.3%), 1 in 128 of 231 (55.4%), 2 in 36 of 231 (15.6%), and 3 in 20 of 231 (8.7%); no cats had a score of 4. With the use of a clinical score of 3 as the reference, DGGR lipase activity had a sensitivity of 70% and specificity of 79% (positive predictive value, 24%; negative predictive value, 97%). DGGR lipase activity was significantly lower in cats with an ultrasound score of 0 compared to scores of 1, 2, and 3. DGGR lipase activity was lower in cats with clinician-assigned scores of 0 and 1 compared to scores of 2 and 3. DGGR lipase activity was lower in cats with lower clinical and ultrasonographic scores and demonstrated a high negative predictive value. In this low-prevalence referral population, a normal DGGR lipase result reduced the likelihood of clinician-suspected pancreatitis.",
-      "categories": [
-        "internalMedicine"
-      ]
-    },
-    {
-      "pmid": "42648349",
-      "title": "Poorly concentrated urine is associated with an increased risk of developing chronic kidney disease in apparently healthy cats.",
-      "journal": "Journal of the American Veterinary Medical Association",
-      "authors": "Rudinsky AJ, Morrison JA, Parker VJ, Spofford N, Topdjian K, Byron JM, Winston JA, Bechtold MA, Langston C, Quimby JM",
-      "date": "2026 11 16",
-      "dateObject": "2026 11 16",
-      "abstract": "To evaluate medical records from mature and senior cats stratified by urine specific gravity (USG; &#x2265; 1.035 or < 1.035) to examine the development of presumptive chronic kidney disease (CKD). 15,027 apparently healthy cats were evaluated for inclusion in a 2-year longitudinal retrospective study. Outcome during the study period was a presumptive CKD diagnosis or development of creatinine > 1.6 mg/dL and USG < 1.035 with consistent clinical signs. Cats were grouped by age (mature, 11 to 15 years; senior, > 15 years) and USG values for contingency and survival analyses. A CKD assignment was precluded in cases where historical information, physical examination findings, diagnoses for each visit, and available diagnostic results over the study period contradicted a CKD diagnosis. 504 mature cats with a USG < 1.035, 1,872 mature cats with a USG &#x2265; 1.035, 89 senior cats with a USG < 1.035, and 149 senior cats with a USG &#x2265; 1.035 were included. In mature cats, contingency analysis using &#x3c7;2 test found statistically significant differences in proportions of the population diagnosed presumptively with CKD during the study period, with an increased OR of 3.191 (CI, 1.611 to 6.231) as well as a shorter time to CKD diagnosis in the cats with USG < 1.035 at initial assessment. Identification of a USG < 1.035 appears to facilitate earlier renal disease detection and inform more individualized diagnostics in mature feline patients. Identification of inadequate urine concentration in mature cats should raise concern for future renal disease detection and impact clinical assessment and monitoring.",
-      "categories": [
-        "internalMedicine"
-      ]
-    },
-    {
-      "pmid": "42633783",
-      "title": "Survey of veterinarians' receptivity to a canine vaccine for Rocky Mountain spotted fever reveals a potential vaccine market and opportunities for education.",
-      "journal": "Journal of the American Veterinary Medical Association",
-      "authors": "Moore TS, Pikel L, Horiuchi K, Biggerstaff BJ, Brophy MK, Carpenter A, Szymanski D, Salzer JS",
-      "date": "2026 11 16",
-      "dateObject": "2026 11 16",
-      "abstract": "To understand veterinary practitioner awareness about Rocky Mountain spotted fever (RMSF) and their receptivity and clients' perceived receptivity to a vaccine to protect dogs from RMSF. The survey tool was developed in collaboration with the CDC and AVMA. Responses were collected June 9, 2025, through July 1, 2025. Respondents were surveyed on whether they had ever diagnosed a case of RMSF and their confidence in identifying the symptoms of RMSF, receptivity to a canine RMSF or anti-tick vaccine, and clients' perceived receptivity to a vaccine. We calculated survey-weighted estimates for the companion- and mixed-animal practitioner population for proportions (95% CIs) and multinomial logistic regression to compute ORs (95% CIs) for comparisons of interest. Free-text responses to questions on vaccines were also collected for educational purposes. Eligible respondents included 731 (91.3%) companion-animal practitioners and 70 (8.7%) mixed-animal practitioners. The odds of practitioners recommending a vaccine who felt very confident in recognizing symptoms were 3.9 (95% CI, 3.1 to 4.9) times that of those who felt not confident at all. Fifty-four percent (95% CI, 50% to 58%) of practitioners' clients would be interested in a canine RMSF vaccine, and 79% (95% CI, 76% to 82%) of practitioners were interested in a combined anti-tick vaccine. Vaccine interest was not limited to a single geographic or practice environment. A potential market for a canine RMSF vaccine and a more general combined anti-tick vaccine exists across geographic regions and practice environments. Vaccine receptivity and patient care could be improved through education about RMSF and vaccine technology.",
-      "categories": []
-    },
-    {
-      "pmid": "42617661",
-      "title": "Are common clinical protocols prioritizing detection over prevention in canine Dirofilaria immitis?",
-      "journal": "Journal of the American Veterinary Medical Association",
-      "authors": "Horvath M",
-      "date": "2026 11 16",
-      "dateObject": "2026 11 16",
-      "abstract": "Owner noncompliance, not preventive failure, drives most canine Dirofilaria immitis infections in established patients. Only 24.4% of dogs under care achieve full-year purchase compliance with monthly macrocyclic lactones. Informal data suggest far more practices send annual testing reminders than monthly dosing reminders. The primary goal is continuous chemical protection, not annual detection of prior failures. This viewpoint argues for tracking adherence rates, routine adherence counseling, and prospective evaluation of adherence-first protocols in standard prescription-renewal settings.",
-      "categories": [
-        "internalMedicine"
       ]
     },
     {
