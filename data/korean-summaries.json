@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T09:43:34.038Z",
+  "updated_at": "2026-12-11T10:56:24.402Z",
   "summaries": {
     "41759291": {
       "brief_summary": "개에서 요로 증상으로 방문한 환자의 소변을 대상으로, 임상 수의 진료실에서 요중 세균 배양을 직접 도말·배양하는 기법을 시연한 연구이다. 멸균 1-µL 접종 루프로 혈액한천(5% sheep's blood)과 MacConkey 한천 이중배지에 도말한 뒤 35–37°C에서 16–24시간 배양하여 성장 여부를 확인했고, 전체의 대다수(70–80%)는 무성장이었다. 임상적 의의는 비용 효율적인 스크리닝으로서 음성 샘플에 대해 외부 참조실험실 의뢰를 줄여 항생제 관리(antimicrobial stewardship)와 클라이언트 자원 활용을 촉진한다는 것이다.",
@@ -10215,6 +10215,62 @@
       "title": "Evaluation of urine glutathione peroxidase 4 in dogs with chronic kidney disease.",
       "journal": "Frontiers in Veterinary Science",
       "generated_at": "2026-12-10T09:42:33.469Z",
+      "model": "gpt-5-mini"
+    },
+    "43161536": {
+      "brief_summary": "토끼 정액을 냉장 보존(5°C, 4일)하는 동안 보존제의 난황(EY)을 달팽이 점액(SM)으로 대체하는 영향을 평가한 연구이다. SM 기반 보존액은 정자 생존율과 DNA 완전성을 증가시켰고, 지질과산화의 지표인 말론디알데히드(MDA)를 포함한 일부 산화 스트레스 표지자의 수준을 낮췄으며 카탈라아제(CAT) 활성을 높였다. 다만 최적 SM 농도(제안된 62.8%)는 실험적 검증과 번식성 시험이 필요하다.",
+      "detailed_summary": "정액은 인공질낭(artificial vagina)으로 채취해 풀링한 뒤 희석하여 네 가지 처리에 배정하고 5°C에서 4일간 보존하는 방식으로 실험을 수행했다. 주요 평가 항목으로는 정자 생존율, DNA 완전성, 형태, 원형질막 완전성, 운동학적 지표 및 산화 스트레스 표지자(MDA, 초과산화물디스무타아제 SOD, 카탈라아제 CAT, 환원형 글루타치온 GSH)를 측정했다. SM로 난황을 대체한 보존액은 정자 생존율과 DNA 완전성을 유의하게 증가시켰고(통계적 유의성 표기), 형태와 원형질막 완전성에는 유의한 변화가 없었으나 수치상 개선이 관찰되었다. 저장 시간이 지남에 따라 모든 운동학적 지표는 감소했으나 보존액 조성에 따른 차이는 없었다. 산화 스트레스 측정에서는 MDA, SOD, GSH 수준이 SM 기반 보존액에서 유의하게 감소했고 CAT 활성은 증가했으며, 특히 MDA만이 SM 농도에 대해 유의한 음의 선형 및 이차 반응을 보였다. 이차 모델에서 정자 생존율의 최대 반응은 62.8% SM에서 예측되었으나 저자들은 이 농도의 실험적 검증과 번식능(임신율) 시험이 필요하다고 결론지었다.",
+      "title": "Substituting egg yolk with snail mucus affects post-chilled rabbit sperm characteristics and oxidative stress markers.",
+      "journal": "Veterinary Research Communications",
+      "generated_at": "2026-12-11T10:56:24.385Z",
+      "model": "gpt-5-mini"
+    },
+    "43162709": {
+      "brief_summary": "7세 중성화되지 않은 수컷 저먼셔퍼드 믹스견 1두가 차량 외상으로 내원하여 비보행성 부분마비, 저혈량성 쇼크, 요도 파열 및 골반 골절 등을 보였고, 외상 4일째(탐색 개복술 및 카테터성 요도 방광조루술 시행 다음 날) 흉막삼출이 확인되어 흉관성(유미성) 삼출액으로 진단되었다. 유치 흉관을 통한 흉강배액과 식이요법 등 보존적 치료로 관리하였고, 2개월 추적에서 재발 없이 흉막삼출이 소실되었다. 이 증례는 둔기 외상성 유미성 흉막삼출(traumatic chylothorax)에 대해 보존적 관리가 유효할 수 있음을 시사하지만 단일 증례로 일반화할 수는 없다.",
+      "detailed_summary": "증례보고로, 연구 대상은 7세 중성화되지 않은 수컷 저먼셔퍼드 믹스견 1두이다. 외상으로 인한 주요 손상은 비보행성 부분마비, 저혈량성 쇼크, 요도 파열 및 골반 골절이었으며, 외상 4일째에 흉막삼출이 새로 발견되었다(이는 탐색 개복술 및 방광조루관 삽입 다음 날 발생). 영상 검사로 흉막삼출이 확인되었고, 흉막액 분석에서 유미성(흉관림프성) 삼출이 일치하였다. 치료는 유치 흉관을 통한 흉강 배액과 식이 조절 등 보존적 요법으로 이루어졌다. 결과적으로 2개월 추적에서 흉막삼출의 재발은 관찰되지 않았다. 저자들은 둔기 외상에 따른 유미성 흉막삼출이 보존적 치료로 호전될 수 있음을 제시하며, 본 증례가 해당 접근법의 첫 보고라고 기술하고 있다. 다만 본 연구는 단일 증례 보고이므로 다른 증례나 연구 없이 일반화해서는 안 된다.",
+      "title": "Spontaneous resolution of traumatic chylothorax managed conservatively in a dog: a case report.",
+      "journal": "Frontiers in Veterinary Science",
+      "generated_at": "2026-12-11T10:56:06.120Z",
+      "model": "gpt-5-mini"
+    },
+    "43162711": {
+      "brief_summary": "개 매개 인간 광견병 사망을 2030년 제로로 만들기 위해 원헬스(One Health) 약속을 실제 운영 행동으로 전환하는 문제를 다룬 관점(Perspective) 논문이다. 가나의 원헬스 정책 구조와 일상적 광견병 예방 실행 사이에 분절된 감시, 진단·자원 부족, 공중 인식의 불균형, 부처 간 데이터 공유 미흡 등 실무적 간극이 존재함을 지적했다. 저자들은 공통 지표, 명확한 기관 책임, 자원 풀링, 공동 성과검토의 네 가지 거버넌스 수단을 제안하며, 제안안은 더 넓은 이해관계자 협의와 기초평가로 검증되어야 한다.",
+      "detailed_summary": "이 논문은 관점 글로서 2023년 10월 23일 CSIR-ARI가 주최한 World Rabies Day 온라인 회의 녹화와 기존 출판 연구들을 근거로 가나의 원헬스 정책 구조와 일상적 광견병 예방 실행의 간극을 분석했다. 참가자들은 감시 시스템의 단편화, 자원 및 진단 역량의 부족, 공중 인식의 불균형, 부처 간 데이터 공유의 약화를 주요 문제로 보고했다. 이용 가능한 최근 연구와 국가 보고서는 맥락을 제공하지만, 광견병 부담, 개 백신 접종률, 감시 완전성, 노출 후 예방(PEP: post-exposure prophylaxis) 접근성에 대해 국가 대표성 있는 추정치를 제시하지 못한다고 논문은 지적한다. 저자들은 문제의 핵심을 정책이나 기술 개입의 부재가 아니라 공유된 우선순위를 잘 조정된, 측정 가능하고 책임성 있는 행위로 전환하는 난제로 규정한다. 이를 해결하기 위한 네 가지 연계된 거버넌스 수단으로 공통 지표(shared indicators), 명확한 기관 책임, 자원 풀링(resource pooling), 공동 성과검토(joint performance review)를 제안한다. 제안된 프레임워크는 실무적 제안이지만 하나의 이해관계자 회의에 부분적으로 근거하므로 실현 가능성과 효과는 보다 폭넓은 이해관계자 협의와 기초 평가를 통해 검증되어야 한다.",
+      "title": "From One Health policy to operational action: strengthening rabies elimination governance in Ghana.",
+      "journal": "Frontiers in Veterinary Science",
+      "generated_at": "2026-12-11T10:55:54.691Z",
+      "model": "gpt-5-mini"
+    },
+    "43165587": {
+      "brief_summary": "15세 중성화 수컷 시추 한 마리가 이미 진단된 급성 백혈병 상태에서 급성 심한 경부 통증을 주소로 내원했다. 입원 당시 혈소판감소증이 심하여 혈소판 수가 16 K/μL였고 신경학적 검사에서는 경부 과민증만 관찰되었다. MRI에서 두개내 및 경추 지주막하 공간 전반에 걸친 T2, T1, FLAIR의 고신호와 광범위한 T2* 신호 결손 소견이 나타나 지주막하출혈로 판단되었으며 통증이 조절되지 않아 안락사가 선택되었다. 본 증례는 급성 백혈병과 연관된 두개내 및 척추 지주막하출혈이 심한 통증을 주요 임상 징후로 보인 사례를 보고한다.",
+      "detailed_summary": "증례보고로, 대상은 이전에 급성 백혈병으로 진단된 15세 중성화 수컷 시추 1두였다. 발병 전 17일 동안 혈소판감소증이 진행되었고 입원 시 혈소판 수는 16 K/μL로 보고되었다. 임상적으로는 심한 경부 통증(경부 과민증)과 발작성 통증 에피소드가 주된 소견이었고, 의식 상태·보행·자세반응·척수반사·뇌신경 검사에서는 별다른 이상이 없었다. 다중요법 진통에도 통증이 악화되어 자기공명영상(MRI)을 시행했고, T2·T1·FLAIR에서의 광범위 고신호와 전두개내 및 경추 지주막하 공간 전반에 걸친 뚜렷한 T2* 신호 결손이 관찰되어 지주막하출혈로 해석되었다. 임상적 악화로 인해 보호자가 안락사를 선택하였다. 결론적으로 이 증례는 급성 백혈병과 동반된 두개내 및 척추 지주막하출혈이 심한 통증으로 나타난 사례를 보고하나, 단일 증례 보고로서 일반화에는 제한이 있다.",
+      "title": "Severe pain associated with intracranial and spinal subarachnoid hemorrhage in a dog with acute leukemia.",
+      "journal": "Journal of Veterinary Internal Medicine",
+      "generated_at": "2026-12-11T10:55:20.966Z",
+      "model": "gpt-5-mini"
+    },
+    "43165964": {
+      "brief_summary": "건강한 개에서 단회 경구 타다라필(tadalafil)의 약동학을 확인하기 위한 전향적 연구로, 6마리의 반려견에 단회 30 mg 경구 투여 후 혈중 농도를 48시간 추적했다. 평균 투여량은 2.5 ± 0.4 mg/kg이었고, 조화평균 소실 반감기는 3.19 ± 2.48시간, 평균 최고혈중농도(Cmax)는 41.0 ± 13.7 ng/mL이었다. 이상반응은 관찰되지 않았으며 사람보다 반감기가 짧아 하루 1회 투여로 지속적 혈중 노출 유지가 어려울 수 있다는 임상적 시사점이 있다; 암컷에서 피크농도 도달이 더 빨랐다는 관찰은 더 큰 연구로 확인이 필요하다.",
+      "detailed_summary": "본 연구는 2024년 2–4월 Midwestern University Companion Animal Clinic에서 전향적으로 실시된 약동학 연구로, 건강한 클라이언트 소유 개 6마리에게 단회 30 mg의 경구 타다라필을 투여하고 48시간 동안 혈액을 채취하였다. 혈장 타다라필 농도는 액체크로마토그래피-질량분석법(LC-MS)으로 측정되었고, 약동학 파라미터는 비구획법(noncompartmental analysis)으로 산출하였으며 1- 및 2-구획 모델을 비교하였다. 평균 투여량은 2.5 ± 0.4 mg/kg이었고, 조화평균 소실 반감기는 3.19 ± 2.48시간, 평균 Cmax는 41.0 ± 13.7 ng/mL로 보고되었다. 투여 후 이상반응은 관찰되지 않았다. 연구자는 개에서 타다라필의 소실 반감기가 사람보다 현저히 짧아 혈중 약물 노출의 지속성이 제한될 수 있으며, 따라서 하루 1회 투여로는 지속적 노출을 유지하기 어려울 수 있다고 결론지었다. 또한 이 표본에서는 암컷에서 최고농도 도달이 수컷보다 더 빨랐다는 관찰이 있었으나 이는 표본수가 적어 더 큰 연구로 확인이 필요하다고 명시하였다.",
+      "title": "Single-dose oral tadalafil exhibits a short elimination half-life in healthy dogs.",
+      "journal": "American Journal of Veterinary Research",
+      "generated_at": "2026-12-11T10:55:32.962Z",
+      "model": "gpt-5-mini"
+    },
+    "43165968": {
+      "brief_summary": "후향적 관찰 코호트 연구로 2022-01-01부터 2023-12-31까지 Humane Colorado Veterinary Hospital에서 회음부 요도 형성술(perineal urethrostomy, PU)을 받은 고양이 115례를 대상으로 외래(입원 없음)로 수술했을 때의 단기 생존율과 예후 인자를 평가했다. 전체의 14일 생존율은 92% (95% CI 86–96%)였고, 입원 없이 수술 후 귀가한 108마리의 14일 생존율은 94% (95% CI 87–97%)였다. 연구자는 외래 PU가 비전문화 환경에서도 입원 수술과 유사한 단기 임상 성적을 보여 요도 폐색(UO) 치료 옵션으로 고려할 수 있다고 결론지었다.",
+      "detailed_summary": "연구설계는 후향적 관찰 코호트 연구로, 2022년 1월 1일~2023년 12월 31일 기간에 Humane Colorado Veterinary Hospital에서 PU 수술을 받은 고양이 전례를 전자 의무기록으로 검색하여 포함하였다(총 115마리). 주요 평가항목은 수술 후 14일 생존 여부였으며, 14일 재검진에 내원하지 않은 경우 전화 설문을 시행하였다. 전체 14일 생존율은 92% (95% CI 86–96%)였고, 수술 후 입원하지 않고 외래로 귀가한 108마리의 생존율은 94% (95% CI 87–97%)였다. 수술 전의 기초 변수들 사이에는 생존자와 비생존자 간에 유의한 차이가 관찰되지 않았다. 생존자 중 27%에서 수술 후 합병증이 보고되었고, 그중 1마리는 재수술이 필요했으며 6마리는 14일 재검 시 요로 증상이 해결되지 않은 상태였다. 연구 결론은 비전문화(비전문) 환경에서 외래 PU 수술의 단기 생존율이 높아 UO 치료의 한 옵션으로 고려될 수 있다는 것이지만, 8례는 추적 관찰이 불가능(추적 손실)하였다는 점은 해석 시 제한점으로 남는다.",
+      "title": "Outpatient perineal urethrostomy surgeries performed in a nonspecialized setting have good clinical outcomes for cats suffering from urethral obstruction.",
+      "journal": "Journal of the American Veterinary Medical Association",
+      "generated_at": "2026-12-11T10:55:42.067Z",
+      "model": "gpt-5-mini"
+    },
+    "43167265": {
+      "brief_summary": "호흡기 질환이 폐혈관 저항과 우심실(RV) 기능에 미칠 수 있다는 가정 하에, 제한성 폐질환(RLD)과 폐쇄성 기도/폐질환(OALD) 고양이에서 종격적 폐고혈압(PH) 소견 유무와 RV 종축 수축기능을 비교했다. 총 30마리(건강 14, 호흡기 질환 16: RLD 6, OALD 10)를 대상으로 RV 수축속도(RVs')와 삼첨판륨판 이동량(TAPSE)을 측정한 결과, 명백한 PH를 시사하는 심초음파 소견은 관찰되지 않았다. 그러나 RLD군에서 RVs'와 TAPSE가 건강한 대조군보다 유의하게 낮았고, 이들의 임상적 의미는 불확실하다고 결론지었다.",
+      "detailed_summary": "단면 관찰로 실시된 연구에서 총 30마리의 고양이가 등록되었고(건강 14, 호흡기 질환 16: RLD 6, OALD 10), 모든 개체는 신체검사와 경흉부 심초음파를 받았으며 호흡기 질환군은 추가로 흉부 방사선, 맥박산소포화도(SpO2) 및 정맥 혈가스 검사를 시행했다. 연구의 주요 평가지표는 RV 종축 수축 기능을 평가하는 삼첨판륨륨 수축속도(RVs')와 삼첨판 평면 수축 변위(TAPSE)였다. 심초음파상 명백한 PH를 시사하는 소견의 조합을 보인 개체는 없었고, SpO2와 정맥 혈가스 지표는 RLD와 OALD 간에 유의한 차이가 없었다. 통계적으로 RVs'는 세 군 간에 차이를 보였고(Welch의 일원분산검정 p < 0.001), RLD가 건강군보다 낮았다(p = 0.001). TAPSE도 그룹 간 차이를 보였고(one-way ANOVA p = 0.033), RLD가 건강군보다 낮았다(p = 0.026)며 RLD와 OALD 간에는 RVs'와 TAPSE의 유의한 차이는 관찰되지 않았다. 우심방 직경, 우심실 유출로 가속시간(RVOT AT), AT/ET 비율 또는 우심실 속도적분(VTI)에서는 그룹 간 유의한 차이가 없었고, 저자들은 명백한 PH 소견이 없는 상태에서도 RLD 고양이에서 종축 RV 수축기능의 미세한 저하가 있을 수 있으나 그 임상적 의미는 불확실하다고 결론지었다.",
+      "title": "EXPRESS: Right ventricular longitudinal systolic function in cats with restrictive versus obstructive respiratory disease.",
+      "journal": "Journal of Feline Medicine and Surgery",
+      "generated_at": "2026-12-11T10:56:15.714Z",
       "model": "gpt-5-mini"
     }
   }
