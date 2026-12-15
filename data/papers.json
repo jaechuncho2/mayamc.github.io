@@ -1,6 +1,179 @@
 {
-  "updated_at": "2026-12-14T09:30:46.824Z",
+  "updated_at": "2026-12-15T15:26:24.319Z",
   "papers": [
+    {
+      "pmid": "43189520",
+      "title": "Case Report: Complete reconstruction of extensive traumatic nuchal ligament rupture in a dog using autologous fascia lata graft with suture tape augmentation.",
+      "journal": "Frontiers in Veterinary Science",
+      "authors": "Oh J, Yoon J, Bae S, Jeon Y, Kim DH, Jeong SM, Lee H, Jeong J",
+      "date": "2026 12 15",
+      "dateObject": "2026 12 15",
+      "abstract": "This case report describes single-stage reconstruction of an extensive traumatic nuchal ligament rupture in an 8-year-old castrated male mixed-breed dog. The dog was referred approximately 2 weeks after a dog-bite injury for persistent cervical ventroflexion unresponsive to wound care and external coaptation. Advanced imaging revealed complete nuchal ligament rupture with tears of the left cervical epaxial muscles. At surgery, approximately 4 weeks after the injury, the retracted stumps left a defect of approximately 4 cm that could not be closed without excessive tension. A folded autologous fascia lata graft was secured to the stumps with bidirectional Krackow sutures in a Giftbox configuration and augmented with a 2 mm suture tape anchored to the C2 spinous process and the T1-T2 supraspinous ligament, with fixation performed in mild cervical extension. A cervicothoracic orthosis was used and gradually discontinued by 5 months postoperatively. Cervical posture improved from the immediate postoperative period, magnetic resonance imaging at 4 months showed an intact reconstruction, and normal head carriage was maintained at 8 months. In this dog, fascia lata graft reconstruction with suture tape augmentation was associated with a favorable outcome and may be an option for nuchal ligament defects that cannot be repaired primarily.",
+      "categories": [
+        "surgery",
+        "dermatology"
+      ]
+    },
+    {
+      "pmid": "43189330",
+      "title": "Quantitative assessment of anterior segment structures in dogs with primary angle-closure glaucoma using ultrasound biomicroscopy.",
+      "journal": "Frontiers in Veterinary Science",
+      "authors": "Kim D, Kim S, Park KM",
+      "date": "2026 12 15",
+      "dateObject": "2026 12 15",
+      "abstract": "Primary angle-closure glaucoma (PACG) is the predominant form of primary glaucoma in dogs, yet the structural basis for disease predisposition remains incompletely characterized. This study used ultrasound biomicroscopy (UBM) to compare anterior segment structures across PACG disease stages in dogs and to identify parameters associated with PACG risk. Sixty-two eyes from 41 dogs were prospectively allocated to normal ( n &#x202f;=&#x202f;34), PACG-predisposed ( n &#x202f;=&#x202f;19), and postcongestive PACG ( n &#x202f;=&#x202f;9) groups. Eight UBM parameters of the iridocorneal angle, ciliary cleft, and ciliary body were measured, and inter-eye correlation was accounted for using generalized estimating equations. Compared with normal eyes, both PACG groups showed a larger iridocorneal angle ( p &#x202f;&#x2264;&#x202f;0.0065) and a smaller angle-opening distance ( p &#x202f;&#x2264;&#x202f;0.0310), and the iridocorneal angle also differed between the two PACG groups ( p &#x202f;=&#x202f;0.0375). Ciliary cleft width, length, and area were significantly reduced in PACG-predisposed eyes (all p &#x202f;&#x2264;&#x202f;0.0002) and were absent in postcongestive PACG eyes, differing across all pairwise comparisons (all p &#x202f;<&#x202f;0.0001). Ciliary body thickness was reduced in both PACG groups relative to normal eyes ( p &#x202f;&#x2264;&#x202f;0.0004) and was lower in postcongestive PACG than in PACG-predisposed eyes ( p &#x202f;=&#x202f;0.0270), whereas ciliary body length and area did not differ among groups. These findings indicate subclinical ciliary cleft narrowing and ciliary body thinning in PACG-predisposed fellow eyes that appeared clinically normal on gonioscopy. Ciliary cleft metrics and ciliary body thickness may serve as imaging indicators of PACG risk, and UBM may provide structural information complementary to gonioscopy.",
+      "categories": []
+    },
+    {
+      "pmid": "43189152",
+      "title": "Development of an anatomical body coding scheme toward automated full-body pose estimation of domestic cats.",
+      "journal": "Frontiers in Veterinary Science",
+      "authors": "Farhat N, Bremhorst A, Zamansky A, van der Linden D, Finka L, Waterman J, Barcelos AM, Martvel G",
+      "date": "2026 12 15",
+      "dateObject": "2026 12 15",
+      "abstract": "Assessing welfare in domestic cats presents significant challenges due to their tendency to exhibit subtle behavioral cues that are difficult for human observers to reliably identify and interpret. This is particularly difficult in shelter settings, where stress and disease risks are high, many cats must be monitored under time constraints, and individual cats may be adversely affected by the observer effect due to fear of unfamiliar humans. Automated camera-based solutions offer a promising direction in animal welfare assessment, helping to obviate some of the core issues of manual approaches. However, realizing this potential requires foundational infrastructure for objective, quantitative measurement of body configuration. While prior work has established anatomy-based facial landmark detection for cats, no equivalent framework exists for whole-body postural analysis, despite the relevance of body posture to welfare-relevant states, including pain, stress, and fear. In the current study, we present the Cat Body Coding Scheme (CatBCS), which was initially defined with 42 anatomically informed keypoints spanning the face, cervical and thoracic spine, forelimbs, hindlimbs, and tail; and subsequently refined to 35 landmarks based on visibility and annotatability in a real-world shelter-based image dataset. The scheme was developed by a behavioral researcher and cat behavior and welfare specialists, with each landmark selected for its anatomical relevance to welfare-related postural features. We annotated 1,500 images of cats in shelter environments with the CatBCS scheme and trained 27 pose estimation models (YOLO, two-stage and DeepLabCut). A fine-tuned SuperAnimal-Quadruped network placed 84.5% of visible landmarks within 10% of the cat's size (72.0% when hidden landmarks were included), ahead of the best YOLO and two-stage models (81.0% each). CatBCS represents the first automated, anatomy-based full-body landmark framework, laying the foundation for future objective, standardized feline welfare assessment and monitoring systems in shelter and clinical settings.",
+      "categories": []
+    },
+    {
+      "pmid": "43181862",
+      "title": "Whole-genome characterization and zoonotic potential of Alphacoronavirus from greater horseshoe bats (Rhinolophus ferrumequinum) collected on Jeju Island, Republic of Korea, 2009-2014.",
+      "journal": "BMC Veterinary Research",
+      "authors": "Kim J, Natasha A, Kim SG, Park K, Rajoriya S, Park J, Pangestu HS, Klein TA, Kim HC, Oh Y, Kim WK, Song JW",
+      "date": "2026 12 15",
+      "dateObject": "2026 12 15",
+      "abstract": "The genus Alphacoronavirus (&#x3b1;-CoV), belonging to the family Coronaviridae, comprises positive-sense RNA viruses that infect a broad spectrum of mammalian hosts, often facilitating cross-species transmission. Bats are recognized as the ancestral reservoirs for numerous &#x3b1;-CoVs that infect various mammals, including raccoon dogs and rodents. In the Republic of Korea (ROK), the existence of genetically distinct bat populations underscores the need for continuous viral surveillance to comprehensively understand CoV diversity and evaluate its zoonotic potential. Between 2009 and 2014, a total of 434 bat samples representing 15 species were collected across eight provinces in the Republic of Korea (ROK). The samples were screened for CoV RNA using nested reverse-transcription PCR (RT-PCR). Positive samples were further analyzed using metagenomic next-generation sequencing (mNGS) to obtain complete coding sequences, followed by phylogenetic classification and genome-based preliminary risk prioritization. CoV RNA was detected in 7 of 434 (1.6%) bat samples, all of which originated from Rhinolophus ferrumequinum on Jeju Island. Two complete coding sequences of CoVs were successfully characterized and classified within the Decacovirus subgenus of &#x3b1;-CoVs. Phylogenetic analyses revealed that these isolates share a recent common ancestor with bat CoVs identified in China. Furthermore, predictive spillover scoring and structural analyses classified these viruses as a medium priority for potential spillover risk. These findings highlight the circulation of &#x3b1;-CoVs, even in geographically isolated bat populations on Jeju Island. Furthermore, they contribute to a broader understanding of the genetic and geographic diversity of bat-borne coronaviruses in East Asia. Given their preliminary risk prioritization, continuous surveillance is necessary to anticipate and mitigate future spillover risks.",
+      "categories": [
+        "internalMedicine"
+      ]
+    },
+    {
+      "pmid": "43188360",
+      "title": "Development and Clinical Validation of a Deep Learning-Based Auto-Segmentation Model for Target and Organ-at-Risk Delineation in Radiotherapy Planning of Canine and Feline Nasal Carcinoma.",
+      "journal": "Veterinary and Comparative Oncology",
+      "authors": "Aumarm W, Theerapan W, Wattanagul N, Suntiwong S, Dechaworakul K, Wibulchan W, Thongsawad S",
+      "date": "2026 12 15",
+      "dateObject": "2026 12 15",
+      "abstract": "This study aimed to develop and evaluate a two-dimensional (2D) U-Net-based auto-segmentation model for delineating the gross tumour volume (GTV) and organs at risk (OARs) in canine and feline nasal tumours using computed tomography (CT) images. The model was trained using 56 CT datasets with expert-defined contours and fivefold cross-validation, and was evaluated on an independent hold-out test set of 13 datasets. Model performance was assessed using the Dice Similarity Coefficient (DSC), 95th percentile Hausdorff Distance (HD 95 ) and Average Surface Distance (ASD), comparing automated contours with manual delineations by an experienced veterinary radiation oncologist. For GTV delineation, the model achieved a DSC of 0.72&#x2009;&#xb1;&#x2009;0.10 (95% CI, 0.66-0.79), HD 95 of 3.67&#x2009;&#xb1;&#x2009;1.80&#x2009;mm (95% CI, 2.58-4.76) and ASD of 1.01&#x2009;&#xb1;&#x2009;0.48&#x2009;mm (95% CI, 0.72-1.30). For OAR segmentation, the model achieved a DSC of 0.92&#x2009;&#xb1;&#x2009;0.03 (95% CI, 0.90-0.94), HD 95 of 1.33&#x2009;&#xb1;&#x2009;0.57&#x2009;mm (95% CI, 0.99-1.68) and ASD of 0.37&#x2009;&#xb1;&#x2009;0.17&#x2009;mm (95% CI, 0.26-0.47) for the brain and a DSC of 0.83&#x2009;&#xb1;&#x2009;0.07 (95% CI, 0.79-0.87), HD 95 of 3.71&#x2009;&#xb1;&#x2009;1.84&#x2009;mm (95% CI, 2.59-4.82) and ASD of 1.22&#x2009;&#xb1;&#x2009;0.85&#x2009;mm (95% CI, 0.71-1.74) for the eyes. These results demonstrate good agreement between automated and manual delineations. The models generated contours for the GTV, brain and eyes in approximately 30&#x2009;s per case, which represents a potential for substantial time savings compared with manual delineation. In conclusion, the proposed U-Net auto-segmentation model demonstrates promising performance in delineating GTV and OARs in canine and feline nasal tumours, with predicted contours requiring review and editing by a radiation oncologist before clinical use. Its integration into clinical workflows has the potential to reduce contouring time, improve consistency and enhance the efficiency of radiation treatment planning in veterinary oncology.",
+      "categories": [
+        "oncology",
+        "neurology"
+      ]
+    },
+    {
+      "pmid": "43189055",
+      "title": "Response to 'Non-Malassezia Fungal Otitis Externa in Dogs and Cats: The Unresolved Question of Infection Versus Colonisation' by Di Zhang.",
+      "journal": "Veterinary Dermatology",
+      "authors": "Tang X, Luo X",
+      "date": "2026 12 15",
+      "dateObject": "2026 12 15",
+      "abstract": "",
+      "categories": [
+        "internalMedicine",
+        "dermatology"
+      ]
+    },
+    {
+      "pmid": "43189038",
+      "title": "Non-Malassezia Fungal Otitis Externa in Dogs and Cats: The Unresolved Question of Infection Versus Colonisation.",
+      "journal": "Veterinary Dermatology",
+      "authors": "Zhang D",
+      "date": "2026 12 15",
+      "dateObject": "2026 12 15",
+      "abstract": "",
+      "categories": [
+        "internalMedicine",
+        "dermatology"
+      ]
+    },
+    {
+      "pmid": "43173413",
+      "title": "Volatile essential oils as a non-antibiotic strategy against bacteria causing urinary tract infections in companion animals.",
+      "journal": "BMC Veterinary Research",
+      "authors": "Chambino I, Moita T, Sousa C, Menezes J, Martins J, Santos MI, Lima A, Belas A",
+      "date": "2026 12 14",
+      "dateObject": "2026 12 14",
+      "abstract": "Urinary tract infections (UTI) in companion animals are increasingly associated with multidrug-resistant (MDR) bacteria, highlighting the need to explore alternative antimicrobial approaches. This study aimed to evaluate the in vitro antimicrobial activity of three essential oils (EO): Tea Tree - Melaleuca alternifolia (TTEO), Lavender - Lavandula angustifolia (LEO), and bergamot - Citrus bergamia (BEO) against MDR bacterial isolates obtained from urine samples of dogs and cats.A total of twelve clinical isolates, comprising Gram-positive and Gram-negative bacteria, were characterized for antimicrobial resistance profiles and biofilm-forming capacity. Antimicrobial susceptibility testing revealed widespread resistance to multiple antibiotic classes, particularly among Gram-negative isolates, including isolates exhibiting extended-spectrum &#x3b2;-lactamases (ESBL) phenotypes. All isolates exhibited MDR phenotypes, and the majority demonstrated strong biofilm-forming ability. The antimicrobial activity of EO was assessed using an adapted disk diffusion method and two volatile exposure assays (M1 and M2). TTEO demonstrated the highest antimicrobial activity across all assays, producing significantly larger inhibition zones compared with LEO and bergamot EO (BEO) (p&#x2009;<&#x2009;0.001). LEO exhibited high activity, particularly against Gram-positive isolates, while BEO showed limited and inconsistent effects. Although direct contact assays resulted in greater inhibition than volatile exposure, TTEO and LEO maintained measurable antimicrobial activity in the vapour phase. No significant differences were observed between the two volatile methods for most comparisons.Minimum inhibitory concentrations were determined using serial two-fold dilutions starting at 1%. Gram-positive bacteria showed generally higher inhibition, particularly to TTEO and LEO, whereas Gram-negative isolates exhibited higher inhibition to TTEO compared with the other EO tested. Dose - response analysis indicated lower half-maximal Inhibitory Concentration (IC&#x2085;&#x2080;) values for TTEO in Gram-negative isolates whereas LEO showed the lowest IC&#x2085;&#x2080; for Gram-positive isolates.Notably, TTEO and LEO showed strong inhibition at higher concentrations, followed by a marked decrease with increasing dilutions, while BEO displayed a more uniform but weaker inhibitory profile. These findings suggest that selected EO, particularly TTEO, exhibit promising in vitro antimicrobial activity against MDR uropathogens of veterinary origin. However, given the exploratory nature of this study and its in vitro design, further research is required to evaluate their safety, pharmacokinetics, and clinical applicability in companion animals.",
+      "categories": [
+        "internalMedicine"
+      ]
+    },
+    {
+      "pmid": "43187877",
+      "title": "Intravenous lidocaine-ketamine infusions associated with long-term remission of refractory neuropathic orofacial pain in a cat: a case report.",
+      "journal": "Veterinary Research Communications",
+      "authors": "Mangini LT, Gasparotto JC, Freisleben P, Chaves JNF, Aiello G, Sekita AMT, da Silva AP, Beckmann DV, Mazzanti A",
+      "date": "2026 12 14",
+      "dateObject": "2026 12 14",
+      "abstract": "Chronic neuropathic orofacial pain is a challenging condition in cats, and therapeutic options remain limited, particularly in cases refractory to treatment. This report describes the long-term clinical management of a 14-year-old spayed female domestic shorthair cat presenting with persistent orofacial pain following multiple dental extractions and revision oral surgery. Despite complete healing of the oral tissues and approximately three months of gabapentin therapy, the patient continued to exhibit behaviors consistent with neuropathic orofacial pain, including repetitive licking movements, pawing at the mouth, hyporexia, and selective feeding. Oral radiographs and neurological examination failed to identify significant abnormalities that could explain the clinical presentation. Based on the clinical findings and exclusion of major differential diagnoses, a chronic trigeminal neuropathic pain condition was suspected, with feline orofacial pain syndrome remaining one of the principal differential diagnoses. The patient was treated with three intravenous lidocaine-ketamine infusions administered at 72-hour intervals. Improvement was observed after the first infusion, including increased voluntary food intake and reduction of abnormal oral behaviors. Complete resolution of clinical signs and return to normal feeding behavior occurred after the second infusion and were maintained following the third infusion. Apart from mild transient sedation following one administration, no clinically relevant adverse effects were observed. Notably, the patient remained free of clinical signs for approximately two years after treatment. Two years after the initial series of three intravenous infusions, during which the cat remained free of orofacial pain, a recurrence of clinical signs was observed. Administration of two additional lidocaine and ketamine infusions, followed by oral liquid gabapentin, again resulted in marked clinical improvement. Although a causal relationship cannot be established from a single case, the close temporal association between treatment and resolution of clinical signs suggests that intravenous lidocaine and ketamine infusions may represent a promising adjunctive therapeutic approach for cats with refractory neuropathic orofacial pain. Prospective controlled studies are warranted to evaluate the efficacy, safety, and optimal treatment protocols for this therapeutic strategy.",
+      "categories": [
+        "surgery",
+        "neurology"
+      ]
+    },
+    {
+      "pmid": "43187826",
+      "title": "Clinical application of a ventral approach for zygomatic sialoadenectomy in a dog with mucoepidermoid carcinoma.",
+      "journal": "Veterinary Research Communications",
+      "authors": "Calva CKN, Moreno J&#xfa;nior JR, Jark PC, Mambelli BM, Pimenta LB, Zapolla IFD, de Nardi AB",
+      "date": "2026 12 14",
+      "dateObject": "2026 12 14",
+      "abstract": "Salivary gland neoplasms are rare in dogs, accounting for less than 1% of all neoplasms in this species. Among them, mucoepidermoid carcinoma (MEC) is an infrequent epithelial neoplasm. This report describes a case of MEC in the zygomatic gland (ZG) of a 10-year-old Maltese dog presenting with right-sided facial swelling and an incisional biopsy consistent with mucoepidermoid carcinoma. Surgical excision of the gland was performed using a ventral approach to the zygomatic arch, an alternative to zygomatic arch ostectomy. This approach allowed gross removal of the gland without zygomatic arch ostectomy, with adequate visualization of the surgical field. The postoperative course was uneventful, and the patient exhibited no neurological sequelae. Histopathological analysis confirmed the diagnosis of MEC, with compromised surgical margins and no evidence of metastasis in the regional lymph nodes. Toceranib phosphate was used as adjuvant therapy. During 780 days of follow-up, no clinically apparent local recurrence or evidence of metastasis was detected. In this dog, the ventral approach allowed gross gland removal without zygomatic arch ostectomy and was followed by an uncomplicated postoperative recovery. However, compromised histopathological margins and concurrent adjuvant toceranib therapy limit interpretation of the oncological outcome. To the authors' knowledge, this is the first report describing the clinical application of the previously described ventral approach for zygomatic sialoadenectomy in a dog with MEC.",
+      "categories": [
+        "oncology",
+        "surgery",
+        "neurology"
+      ]
+    },
+    {
+      "pmid": "43187823",
+      "title": "Pyogranulomatous pneumonia caused by Nocardia sp. in a dog with canine distemper: a case report.",
+      "journal": "Veterinary Research Communications",
+      "authors": "Abreu GS, Dos Santos GS, de Camargo Gontscharow N, Dagli MLZ, Coelho BMP, Miyagi SAT, Brand&#xe3;o PE, Ferreira Neto JS, Heinemann MB",
+      "date": "2026 12 14",
+      "dateObject": "2026 12 14",
+      "abstract": "Nocardia spp. are environmental opportunistic pathogens and can affect domestic animals depending on the infectious dose, bacterial species, and host immune status; infection frequently results in pyogranulomatous inflammation. A pyogranulomatous pneumonia caused by Nocardia sp. was reported in a 6-month-old dog coinfected with canine distemper virus. The animal had alopecia, apathy, anorexia, lateral recumbency, and severe respiratory distress. Hematological analysis revealed normochromic anemia, toxic neutrophils, and intraleukocytic Lentz inclusion bodies. Lung histopathology confirmed severe pyogranulomatous pneumonia, and Gram staining revealed Gram-positive rods within histiocytes. White, powdery, catalase-positive colonies were isolated from pulmonary pyogranuloma samples and microscopically identified as branching, Gram-positive, partially acid-fast rods. Genus identification was performed by hsp65 gene sequencing. This case highlights the need for molecular tools for accurate diagnosis given the morphological similarities between Nocardia spp. and other actinomycetes.",
+      "categories": [
+        "internalMedicine",
+        "dermatology"
+      ]
+    },
+    {
+      "pmid": "43186880",
+      "title": "Redox Changes in CPDA-1- and CPD-SAGM-Stored Canine Blood and Recipient Vital Parameters Following Transfusion.",
+      "journal": "Topics in Companion Animal Medicine",
+      "authors": "Joshua U, Abidoye EO, Aluwong T, Sani D, Orakpoghenor O",
+      "date": "2026 12 14",
+      "dateObject": "2026 12 14",
+      "abstract": "Oxidative changes during blood storage may compromise the safety and efficacy of transfusion therapy; however, their physiological effects on recipients remain incompletely understood. This study evaluated changes in oxidative stress biomarkers in canine whole blood stored in citrate-phosphate-dextrose-adenine (CPDA-1) and citrate-phosphate-dextrose supplemented with saline-adenine-glucose-mannitol (SAGM) for up to 42 days and characterized recipient vital parameters following transfusion of stored blood. Forty-eight dogs (24 donors and 24 recipients) were enrolled. Donor blood was collected into CPDA-1 or CPD-SAGM blood bags and stored for up to 42 days. Malondialdehyde (MDA), superoxide dismutase (SOD), glutathione peroxidase (GPx), and reduced glutathione (GSH) were measured on storage days 7, 14, 21, 28, 35, and 42. Whole blood transfusions (15 mL/kg) were administered on storage days 21, 28, and 42. Recipient rectal temperature, heart rate, respiratory rate, systolic blood pressure, and peripheral oxygen saturation (SpO&#x2082;) were monitored before, during, and after transfusion. MDA concentrations generally increased during storage, although temporal fluctuations occurred, and were significantly higher in CPDA-1 than in CPD-SAGM at selected later storage intervals (P < 0.05). Antioxidant biomarkers also showed time-dependent variations, with higher SOD, GPx, and GSH values observed in CPDA-1 at selected time points. Recipients transfused with CPDA-1-stored blood had significantly higher heart rate, respiratory rate, and rectal temperature during later storage periods, whereas SpO&#x2082; was significantly higher following transfusion with CPD-SAGM-stored blood on day 28 and 42. Systolic blood pressure did not differ between groups. Storage solution was associated with differences in redox status and recipient physiological responses during transfusion, although the study did not directly evaluate the relationship between individual oxidative biomarker values and recipient physiological responses.",
+      "categories": [
+        "cardiology",
+        "internalMedicine"
+      ]
+    },
+    {
+      "pmid": "43187967",
+      "title": "HSP90AA1 Expression and HSP90&#x3b1; Immunoreactivity in Canine Mammary Tumours.",
+      "journal": "Veterinary and Comparative Oncology",
+      "authors": "Bhardwaj H, Kumar BVS, Singh C, Gupta K, Kashyap N, Kumar A",
+      "date": "2026 12 14",
+      "dateObject": "2026 12 14",
+      "abstract": "Canine mammary tumours (CMTs) are among the most common neoplasms in female dogs and exhibit considerable heterogeneity in their biological behaviour. Heat shock protein 90&#x3b1; (HSP90&#x3b1;), encoded by HSP90AA1, is a molecular chaperone implicated in tumour development and progression in several human cancers; however, its role in CMTs remains poorly understood. This study evaluated HSP90AA1 mRNA expression and HSP90&#x3b1; protein immunoreactivity in CMTs and examined the relationship between transcript and protein expression levels. Tumour (n&#x2009;=&#x2009;20) and healthy mammary gland tissues (n&#x2009;=&#x2009;20) from female dogs were subjected to histopathological examination, quantitative real-time PCR (qRT-PCR) and immunohistochemical analysis. Histopathological evaluation identified complex carcinoma as the predominant tumour type (40%), followed by anaplastic and papillary carcinomas (20% each). Relative expression analysis demonstrated a significant 4.61-fold upregulation of HSP90AA1 mRNA in CMT tissues compared to healthy mammary tissues (p&#x2009;&#x2264;&#x2009;0.05). Immunohistochemical evaluation revealed enhanced cytoplasmic HSP90&#x3b1; immunoreactivity in CMTs, with stronger staining generally observed in higher-grade lesions than in lower-grade lesions. A significant positive correlation was observed between HSP90AA1 transcript abundance and HSP90&#x3b1; protein immunoreactivity (Spearman's &#x3c1;&#x2009;=&#x2009;0.6970, p&#x2009;<&#x2009;0.005). No significant differences in expression were detected among the tumour histotypes. The present findings demonstrate significant HSP90AA1 overexpression accompanied by enhanced HSP90&#x3b1; immunoreactivity in CMT tissues. To the best of our knowledge, this is the first report describing HSP90AA1/HSP90&#x3b1; expression in canine mammary neoplasia and provides preliminary evidence supporting its potential relevance in CMTs.",
+      "categories": [
+        "oncology"
+      ]
+    },
+    {
+      "pmid": "43187062",
+      "title": "Plasma Metabolomic Profiling of Canine Mammary Tumours: Diagnostic Biomarkers and Metabolic Signatures.",
+      "journal": "Veterinary and Comparative Oncology",
+      "authors": "&#xc7;olako&#x11f;lu HE, Re&#xe7;ber T, Nemutlu E, Esen A, Al&#xe7;&#x131;&#x11f;&#x131;r ME, Anteplio&#x11f;lu T, Yazl&#x131;k MO, &#xd6;zmen &#xd6;, Fidan &#xc7;, Devrim E, Kaya U",
+      "date": "2026 12 14",
+      "dateObject": "2026 12 14",
+      "abstract": "Canine mammary tumours (CMTs) are common neoplasms in intact female dogs and represent a valuable translational model for human breast cancer. This study aimed to identify metabolic alterations associated with tumour presence and metastasis using untargeted metabolomics. Plasma samples from healthy dogs (n&#x2009;=&#x2009;20) and dogs with mammary tumours without (n&#x2009;=&#x2009;20) or with distant metastasis (n&#x2009;=&#x2009;20) were analysed using complementary GC-MS and LC-qTOF-MS platforms. Multivariate statistical analyses and machine-learning-based ROC analyses were performed to evaluate metabolic differences and biomarker potential. A total of 306 metabolites were putatively annotated, of which 79 exhibited nominal between-group differences (p&#x2009;<&#x2009;0.05). Compared with healthy controls, &#x3b1;-linolenic acid, gluconic acid, and trans-4-hydroxy-L-proline levels were increased in the non-metastatic group, whereas benzoic acid and 9-HODE levels were increased in the metastatic group. Tartaric acid, phenylethylamine, and gluconic acid levels were higher in metastatic than in non-metastatic dogs. Internally cross-validated ROC analyses yielded AUC values of 0.917 and 0.912 for healthy versus non-metastatic and healthy versus metastatic comparisons, respectively, whereas discrimination between metastatic and non-metastatic tumours was limited (AUC <&#x2009;0.60). These findings highlight alterations in amino acid, lipid and energy metabolism associated with CMTs and identify potential candidate biomarkers. However, age-related confounding, histopathological heterogeneity, and the absence of external validation warrant cautious interpretation. Further targeted analyses and validation in independent, age-matched cohorts are required to establish their clinical utility.",
+      "categories": [
+        "oncology"
+      ]
+    },
     {
       "pmid": "43177749",
       "title": "Serum (1&#x2794;3) &#x3b2;-D-Glucan concentrations in dogs with newly diagnosed coccidioidomycosis.",
@@ -9,18 +182,6 @@
       "date": "2026 12 13",
       "dateObject": "2026 12 13",
       "abstract": "Serum (1&#x2794;3) &#x3b2;-D-Glucan (BDG) is an established biomarker for invasive fungal infections in people, but its diagnostic utility in dogs with coccidioidomycosis remains unclear. To characterize serum BDG concentrations in dogs with newly diagnosed coccidioidomycosis compared with healthy controls and evaluate its ability to identify dissemination. One hundred fifty client-owned dogs with newly diagnosed coccidioidomycosis (pulmonary, n&#xa0;=&#xa0;100; disseminated, n&#xa0;=&#xa0;50) and 23 healthy controls. Retrospective, stratified case-control study using banked serum samples collected between July 2021 and May 2025. Serum BDG was measured using a commercial assay and coccidioidal antibody testing was performed at a single reference laboratory. Thirty-two percent (48/150) of dogs with coccidioidomycosis had positive BDG results. Dogs with coccidioidomycosis had higher BDG concentrations (median, interquartile range [IQR]; 47.5&#xa0;pg/mL, 31.0-106.5) than controls (31.0&#xa0;pg/mL, 31.0-57.0; P&#xa0;=&#xa0;.007). Diagnostic performance of BDG for identifying infection was poor (area under the curve [AUC]&#xa0;=&#xa0;0.67; 95% confidence interval [CI], 0.56-0.78), with sensitivity of 0.71 (95% CI, 0.62-0.79) and specificity of 0.61 (95% CI, 0.39-0.80) at a cutpoint of 31.50&#xa0;pg/mL. Discrimination of dissemination was also poor (AUC&#xa0;=&#xa0;0.56; 95% CI, 0.46-0.66), with sensitivity of 0.50 (95% CI, 0.36-0.64) and specificity of 0.63 (95% CI, 0.52-0.73) at a cutpoint of 40.5&#xa0;pg/mL. Serum BDG concentrations are modestly higher in dogs with coccidioidomycosis compared with controls but have limited sensitivity and poor discriminatory ability for dissemination. Moderately-to-markedly higher values might provide adjunctive diagnostic support in selected cases.",
-      "categories": [
-        "internalMedicine"
-      ]
-    },
-    {
-      "pmid": "43173413",
-      "title": "Volatile essential oils as a non-antibiotic strategy against bacteria causing urinary tract infections in companion animals.",
-      "journal": "BMC Veterinary Research",
-      "authors": "Chambino I, Moita T, Sousa C, Menezes J, Martins J, Santos MI, Lima A, Belas A",
-      "date": "2026 12 13",
-      "dateObject": "2026 12 13",
-      "abstract": "Urinary tract infections (UTI) in companion animals are increasingly associated with multidrug-resistant (MDR) bacteria, highlighting the need to explore alternative antimicrobial approaches. This study aimed to evaluate the in vitro antimicrobial activity of three essential oils (EO): Tea Tree - Melaleuca alternifolia (TTEO), Lavender - Lavandula angustifolia (LEO), and bergamot - Citrus bergamia (BEO) against MDR bacterial isolates obtained from urine samples of dogs and cats.A total of twelve clinical isolates, comprising Gram-positive and Gram-negative bacteria, were characterized for antimicrobial resistance profiles and biofilm-forming capacity. Antimicrobial susceptibility testing revealed widespread resistance to multiple antibiotic classes, particularly among Gram-negative isolates, including isolates exhibiting extended-spectrum &#x3b2;-lactamases (ESBL) phenotypes. All isolates exhibited MDR phenotypes, and the majority demonstrated strong biofilm-forming ability. The antimicrobial activity of EO was assessed using an adapted disk diffusion method and two volatile exposure assays (M1 and M2). TTEO demonstrated the highest antimicrobial activity across all assays, producing significantly larger inhibition zones compared with LEO and bergamot EO (BEO) (p&#x2009;<&#x2009;0.001). LEO exhibited high activity, particularly against Gram-positive isolates, while BEO showed limited and inconsistent effects. Although direct contact assays resulted in greater inhibition than volatile exposure, TTEO and LEO maintained measurable antimicrobial activity in the vapour phase. No significant differences were observed between the two volatile methods for most comparisons.Minimum inhibitory concentrations were determined using serial two-fold dilutions starting at 1%. Gram-positive bacteria showed generally higher inhibition, particularly to TTEO and LEO, whereas Gram-negative isolates exhibited higher inhibition to TTEO compared with the other EO tested. Dose - response analysis indicated lower half-maximal Inhibitory Concentration (IC&#x2085;&#x2080;) values for TTEO in Gram-negative isolates whereas LEO showed the lowest IC&#x2085;&#x2080; for Gram-positive isolates.Notably, TTEO and LEO showed strong inhibition at higher concentrations, followed by a marked decrease with increasing dilutions, while BEO displayed a more uniform but weaker inhibitory profile. These findings suggest that selected EO, particularly TTEO, exhibit promising in vitro antimicrobial activity against MDR uropathogens of veterinary origin. However, given the exploratory nature of this study and its in vitro design, further research is required to evaluate their safety, pharmacokinetics, and clinical applicability in companion animals.",
       "categories": [
         "internalMedicine"
       ]
@@ -471,18 +632,6 @@
       "abstract": "High-grade multicentric B-cell lymphoma is one of the most common and clinically aggressive forms of canine lymphoma. Although most dogs initially respond to polychemotherapy, relapse is common and is thought to result from persistence of minimal residual disease. Current response evaluation methods based on caliper measurements may fail to detect early relapse. This prospective study aimed to evaluate the clinical utility of B-mode, Doppler ultrasonography, and Acoustic Radiation Force Impulse (ARFI) elastography for the diagnosis and therapeutic monitoring of multicentric B-cell lymphoma in dogs and to investigate their association with histopathological, immunohistochemical (IHC), and clinical findings. Twenty dogs with lymphoma and sixteen healthy control dogs were prospectively evaluated. Lymph node morphology, echotexture, vascularization, and shear-wave velocity (SWV) were analyzed by ultrasonography at different time points before and during CHOP chemotherapy in dogs with lymphoma. At diagnosis, lymph nodes from dogs with lymphoma were rounder, more heterogeneous, and stiffer than those from healthy controls (p&#x2009;<&#x2009;0.001). During treatment, SWV significantly decreased in dogs achieving a complete response (p&#x2009;=&#x2009;0.033) and increased again at relapse. An SWV cut-off value&#x2009;>&#x2009;3.11&#xa0;m/s measured at diagnosis predicted shorter survival (HR&#x2009;=&#x2009;6.27; p&#x2009;=&#x2009;0.006). Collagen analysis demonstrated a predominance of immature type III collagen and a lower proportion of mature type I collagen in the lymphoma group (p&#x2009;=&#x2009;0.021). These findings suggest that ARFI elastography and Doppler ultrasonography may represent valuable non-invasive imaging tools for monitoring therapeutic response and prognosis in canine multicentric lymphoma. Increased lymph node stiffness was associated with poorer outcomes and may indicate disease relapse.",
       "categories": [
         "oncology"
-      ]
-    },
-    {
-      "pmid": "43155783",
-      "title": "Complete-genome analysis reveals diverse and conserved antimicrobial resistance platforms in Enterobacterales from veterinary diagnostic cases in Saint Kitts and Nevis.",
-      "journal": "BMC Veterinary Research",
-      "authors": "Sampson M, Funiciello-Mendez S, Branford GC, Branford I, Hobson-Tyson S, Greene N, God&#xed;nez-Rojas A, Cordero-Laurent E, Duarte-Mart&#xed;nez F, Jim&#xe9;nez-Pearson MA, Guti&#xe9;rrez R",
-      "date": "2026 12 09",
-      "dateObject": "2026 12 09",
-      "abstract": "Antimicrobial resistance surveillance frequently identifies resistance genes in veterinary bacterial isolates, but the plasmid and chromosomal architectures responsible for their maintenance and potential mobility are often incompletely resolved. Here, we used hybrid Illumina-Oxford Nanopore sequencing to resolve the chromosomes and plasmids of nine resistant Enterobacterales (five Escherichia coli, three Klebsiella pneumoniae, and one Klebsiella quasipneumoniae) recovered from veterinary diagnostic cases involving dogs, cats, and captive African green monkeys in Saint Kitts and Nevis between 2016 and 2024. The isolates carried diverse &#x3b2;-lactamase genes, including bla CTX-M-2 , bla CTX-M-15 , bla CTX-M-27 , bla TEM-1 , bla TEM-206 and several bla SHV variants, along with determinants associated with resistance to aminoglycosides, tetracyclines, quinolones, and folate synthesis inhibitors. Resistance determinants occurred across diverse plasmid backbones, including IncF, IncH, IncI, IncN, and IncR, and were frequently associated with multidrug resistance regions and mobile genetic elements. Notably, an indistinguishable&#x2009;~&#x2009;40-kb IncN plasmid carrying bla CTX-M-15 was identified in E. coli and K. quasipneumoniae recovered from captive African green monkeys. One E. coli isolate carried chromosomally integrated bla CTX-M-2 within a multidrug resistance region associated with a class 1 integron and insertion sequences. Consistent with the unusual nature of this finding, only 5.4% (9/168) of publicly available bla CTX-M-2 sequences identified in our analysis were chromosomally located. Comparative analyses further identified highly similar plasmid backbones among previously reported human, animal, food, and environmental isolates from geographically diverse locations. Complete genome reconstruction revealed diverse plasmid and chromosomal architectures underlying antimicrobial resistance in Enterobacterales recovered from companion animals and captive primates in the Caribbean, including resistance platforms with close homologs previously reported from diverse hosts and geographic settings. The occurrence of an indistinguishable IncN-bla CTX-M-15 plasmid in two Enterobacterales species and the uncommon chromosomal integration of bla CTX-M-2 illustrate distinct genomic contexts through which resistance determinants may be maintained. These findings demonstrate the value of plasmid-resolved genomic surveillance for characterizing antimicrobial resistance in animal-associated bacterial populations.",
-      "categories": [
-        "internalMedicine"
       ]
     },
     {
@@ -1069,36 +1218,6 @@
       "categories": [
         "internalMedicine"
       ]
-    },
-    {
-      "pmid": "43121957",
-      "title": "Identification of animal suffering in images and videos intended to be entertaining-a comparison between laypeople and veterinary medical students.",
-      "journal": "Frontiers in Veterinary Science",
-      "authors": "Br&#xfc;nker LC, Herbrandt S, Kemper N, Fels M",
-      "date": "2026 12 02",
-      "dateObject": "2026 12 02",
-      "abstract": "Pet depictions on social media may be associated with impaired animal welfare, often masked by humorous portrayals. The aim of this study was to ascertain to what extent participants without professional expertise (group 1, n &#x202f;=&#x202f;100) and veterinary medical students (group 2, n &#x202f;=&#x202f;156) are able to identify animal suffering in videos and images of dogs, cats and rabbits. Each participant was shown three illustrations, to be evaluated using a questionnaire. Each person was shown one harmless image or video, while two other illustrations depicted animal suffering. The study revealed that both groups were often uncertain of their interpretation (group 1: 29.0%, group 2: 30.5%). Overall, the analysis of all comments under the \"yes\" and \"unsure\" responses concerning animal suffering showed that 68.0% of the respondents in group 1 and 69.2% in group 2 identified at least one animal suffering category correctly. The categories that were most frequently identified by both study groups were obesity, anxiety/discomfort, clothing/costumes/accessories, escape intentions and restraining/holding the animal. The category agony breeding was generally poorly identified but was more frequently recognised in dogs than in cats and rabbits. Overall, animal suffering was more accurately identified in dogs compared to rabbits ( p &#x202f;<&#x202f;0.001). The majority of participants was able to correctly identify depictions without animal suffering as harmless (79.0% of the participants in group 1 and 85.9% in group 2). However, 13.5% in group 1 and 15.1% in group 2 even recognised animal welfare in illustrations where animal suffering was present. This study emphasises the necessity to further raise awareness for animal welfare issues on social media and the need for educational efforts on this topic, also in veterinary medicine curricula.",
-      "categories": []
-    },
-    {
-      "pmid": "43121923",
-      "title": "Editorial: Sports medicine and physical rehabilitation, volume IV.",
-      "journal": "Frontiers in Veterinary Science",
-      "authors": "Reesink HL, Levine D, Marcellin-Little DJ, Pechette Markley A, Manfredi JM",
-      "date": "2026 12 02",
-      "dateObject": "2026 12 02",
-      "abstract": "",
-      "categories": []
-    },
-    {
-      "pmid": "43121631",
-      "title": "Effect of dilution ratio on 0 &#xb0;C refrigerated storage of simmental bull semen.",
-      "journal": "Frontiers in Veterinary Science",
-      "authors": "Huang F, He XX, Hu K, Chen H, Deng XW, Qu HM, Li XP, Wang XY, Niu P, Fang D, Gao QH",
-      "date": "2026 12 02",
-      "dateObject": "2026 12 02",
-      "abstract": "This study was conducted to investigate the effects of different dilution ratios on the cryopreservation (0 &#xb0;C) of Simmental bull semen. The collected semen was diluted at ratios of 1:1, 1:3, 1:5, 1:7, and 1:9 and designated Groups I to V, respectively. The diluted semen samples were then subjected to low-temperature preservation at 0 &#xb0;C. The sperm viability, acrosome integrity, and plasma membrane integrity, as indicators of semen quality, were evaluated at 0 h, 24 h, 72 h, 120 h, 168 h, and 216 h. Between 72 h and 168 h, the ATP content, total antioxidant capacity (T-AOC), malondialdehyde (MDA) level, superoxide dismutase (SOD) activity, glutathione peroxidase (GSH-Px) activity, and catalase (CAT) were measured as antioxidant indicators of the sperm. The test results revealed that when semen was diluted at a ratio of 1:5, sperm motility, acrosome integrity and plasma membrane integrity were significantly greater than those in the other groups ( P < 0.05). At 168 h, the antioxidant indices of sperm ATP, T-AOC, SOD, GSH-Px and CAT in the 1:5 dilution group were significantly greater than those in the other four groups ( P < 0.05), and the sperm quality in the 1:9 dilution group was the worst. Under the conditions of this study, a dilution ratio of 1:5 was the optimal dilution ratio for the low-temperature preservation of Simmental bull semen. Excessive or insufficient dilution ratios are not conducive to the preservation of semen.",
-      "categories": []
     },
     {
       "pmid": "43120305",
@@ -1942,28 +2061,6 @@
       "categories": []
     },
     {
-      "pmid": "43070048",
-      "title": "Deep Fibromucinous Disease With Features of Scleromyxedema in a Dog Managed With Leflunomide.",
-      "journal": "Veterinary Dermatology",
-      "authors": "Sanchez MD, Bensignor E, Degorce-Rubiales F, Husson JC, Abadie J, Fusselier-Tesson M, Brement T",
-      "date": "2026 11 23",
-      "dateObject": "2026 11 23",
-      "abstract": "A 5-month-old female English bulldog was presented with firm, linear subcutaneous plaques associated with muscular involvement. Histopathological evaluation revealed mucin deposition, fibroblast proliferation and dermal fibrosis, consistent with fibromucinous disease with features consistent with scleromyxedema-like disease. Treatment with leflunomide resulted in clinical improvement and lesion stability during a 4-year follow-up period.",
-      "categories": []
-    },
-    {
-      "pmid": "43070043",
-      "title": "Preliminary Investigation of Ilunocitinib Versus Prednisolone for the Management of Atopic Dermatitis in Client-Owned Dogs: A Double-Blind, Randomised Comparative Study.",
-      "journal": "Veterinary Dermatology",
-      "authors": "Menegon FG, Risse SD, Lima ACC, Gmyterco VC, Ludwig LA, Weber SH, de Farias MR",
-      "date": "2026 11 23",
-      "dateObject": "2026 11 23",
-      "abstract": "Canine atopic dermatitis (cAD) is a chronic, inflammatory and pruritic skin disease characterised by skin barrier dysfunction and T-cell dysregulation. Ilunocitinib, a nonselective Janus kinase (JAK) inhibitor, is a promising therapeutic option for the control of cAD. To perform a preliminary comparison of the clinical efficacy and safety of ilunocitinib and prednisolone in cAD. Twenty dogs with cAD were randomly allocated into two experimental groups (n&#x2009;=&#x2009;10 each). Group 1 received oral prednisolone at 0.5-1&#x2009;mg/kg every 24&#x2009;h for 7&#x2009;days, followed by every 48&#x2009;h for 7&#x2009;days, and subsequently every 72&#x2009;h for 45&#x2009;days. Group 2 received oral ilunocitinib at 0.6-0.8&#x2009;mg/kg every 24&#x2009;h for 60&#x2009;days. Clinical evaluations were performed on Day D0, D7, D15, D30 and D60, including physical examination and scoring for pruritus (via pruritus Visual Analog Scale [pVAS]), lesions (via Canine Atopic Dermatitis Extent and Severity Index, 4th iteration [CADESI-4]) and otitis (via 0-3 Otitis Index Score [OTIS-3]). Median pVAS decreased from 9 to 4.5 in Group 1 and from 9.5 to 2.5 in Group 2. Median CADESI-4 scores decreased from 40 to 17 in Group 1 and from 35.5 to 5.5 in Group 2. Differences between groups were observed for pVAS on D7 and D60 and for CADESI-4 on D15 and D60. Prednisolone was associated with increased fibrinogen and triglyceride concentrations, while dogs treated with ilunocitinib showed eosinopenia. In this preliminary study, daily use of ilunocitinib was associated with improvements in pruritus and skin lesions, supporting its potential role in the management of cAD.",
-      "categories": [
-        "dermatology"
-      ]
-    },
-    {
       "pmid": "43069398",
       "title": "Creation of the Portuguese version of the Dog Impulsivity Assessment Scale and initial psychometric evaluation.",
       "journal": "Veterinary Research Communications",
@@ -2762,47 +2859,6 @@
       ]
     },
     {
-      "pmid": "42423133",
-      "title": "Comparison of Aerosolised and Traditional Tumour Margin Inking: A Prospective Blinded Histopathological Review in Canine Skin Tumours.",
-      "journal": "Veterinary and Comparative Oncology",
-      "authors": "Wouters KL, Snelling SR, Morton JM, Stokes S",
-      "date": "2026 11 08",
-      "dateObject": "2026 11 08",
-      "abstract": "Inking of canine skin tumours facilitates histopathological margin assessment. While traditional dab application is standard practice, aerosolised (spray) application may offer practical advantages. The objective of this study was to determine if aerosolised ink application provides comparable margin coverage to traditional dab methods and to compare time of application and volume of ink used. A blinded, randomised study on 19 canine skin tumours was performed. Each tumour was sectioned into two halves and one half randomly assigned a method (dab or spray) and ink colour (black or blue) with the other half receiving the alternative method and colour. Margin coverage (percentage of margin covered by ink), application time and ink volume were measured. Spray application was non-inferior to dab with respect to margin coverage, with mean margin coverage estimated as being 0.25 to 0.41 percentage points greater and lower limits of 95% confidence intervals -0.72 and -0.35 percentage points, respectively. Spray application was estimated as being 38&#x2009;s faster on average (p&#x2009;<&#x2009;0.001) but used approximately 0.5&#x2009;mL more ink (p&#x2009;<&#x2009;0.001). These findings suggest that aerosolised inking provides comparable margin coverage while reducing application time; however, ink placement fidelity was not assessed, and further evaluation is warranted to confirm full clinical equivalence.",
-      "categories": [
-        "oncology",
-        "dermatology"
-      ]
-    },
-    {
-      "pmid": "42421602",
-      "title": "Surgery and Adjuvant Electrochemotherapy Compared to Surgery Alone for Treatment of Canine Incompletely Excised Soft Tissue Sarcomas.",
-      "journal": "Veterinary and Comparative Oncology",
-      "authors": "Sofia R, Michael M, Gerry P, Joana GF, L&#xfa;cia LA, Patr&#xed;cia DP, Andreia S",
-      "date": "2026 11 08",
-      "dateObject": "2026 11 08",
-      "abstract": "The predominant challenge in canine soft tissue sarcomas (STSs) is achieving local tumour control, for which surgical excision remains the standard treatment. When complete margins are not attainable, adjuvant therapy may be recommended. Electrochemotherapy (ECT) combines cytotoxic drugs with electric pulses to enhance drug uptake and antitumour efficacy and has shown promising results. However, its role in incompletely excised STSs remains unclear, with limited control-group studies to confirm its efficacy. This retrospective study compared recurrence rate and time to recurrence (TTR) between dogs with incompletely excised cutaneous or subcutaneous low and intermediate-grade STSs treated with surgery alone or with adjuvant ECT and assessed ECT-related toxicity. Medical records from one oncology centre were reviewed. Dogs were included if completely staged, non-metastatic, and had a minimum follow-up of 10&#x2009;months. The ECT protocol consisted of two sessions, 2&#x2009;weeks apart, with intravenous bleomycin followed by biphasic pulses using plate electrodes. Forty-three dogs met the inclusion criteria: 22 underwent surgery alone, and 21 surgery followed by adjuvant ECT. Recurrence occurred in 68.2% and 33.3% of cases, respectively. Kaplan-Meier analysis showed a significantly longer TTR in the ECT group (median not reached vs. 534&#x2009;days; p&#x2009;=&#x2009;0.044). Treatment was well tolerated, with mild transient local inflammation in 38% of dogs. These findings support ECT as a safe and promising adjuvant therapy for improving local tumour control in incompletely excised canine STSs.",
-      "categories": [
-        "internalMedicine",
-        "oncology",
-        "surgery",
-        "dermatology"
-      ]
-    },
-    {
-      "pmid": "42405426",
-      "title": "Anti-Canine Mammary Carcinoma Effects of mPP-Based Nano-Micelles Encapsulating DPIA.",
-      "journal": "Veterinary and Comparative Oncology",
-      "authors": "Chen Y, Wang H, Wang Z, Xie Y, Xu F, Liang X",
-      "date": "2026 11 08",
-      "dateObject": "2026 11 08",
-      "abstract": "Triple negative breast cancer (TNBC) presents a significant challenge in breast cancer treatment. Canine mammary carcinoma, characterized by spontaneous tumours in female dogs, serves as a robust spontaneous model for TNBC. In this study, DPIA, a potent antitumor agent, was encapsulated into synthesized mPEG-PCL (mPP) to form nano-micelles, aiming to enhance its in&#xa0;vivo therapeutic efficacy. DPIA@mPP exhibited more uniform dispersion and a spheroid-like architecture, with a drug loading rate of 4.31% and an encapsulation rate of 13.10%. Both DPIA@mPP and free DPIA exhibited comparable and significant cytotoxicity against canine mammary carcinoma cells (CMT-7364) in&#xa0;vitro. Encapsulation into mPP enhanced DPIA uptake by CMT-7364 cells, increasing tumour inhibition from 30.31% to 48.55%, while markedly reducing in&#xa0;vivo toxicity. Overall, the DPIA@mPP group demonstrated superior in&#xa0;vivo antitumor efficacy and a good safety profile. Furthermore, preliminary mechanistic studies suggest that DPIA@mPP may promote apoptosis in CMT-7364 cells, potentially through the inhibition of the PI3K/AKT signalling pathway, offering novel insights into TNBC treatment strategies.",
-      "categories": [
-        "internalMedicine",
-        "oncology"
-      ]
-    },
-    {
       "pmid": "42998261",
       "title": "Chronic Recurrent Septic Peritonitis in a Diabetic Dog Caused by Staphylococcus pseudintermedius With Splendore-Hoeppli Reaction (Botryomycosis-Like/Bacterial Pseudomycetoma).",
       "journal": "Veterinary Medicine and Science",
@@ -2841,18 +2897,6 @@
       ]
     },
     {
-      "pmid": "42993417",
-      "title": "Short- and long-term effects of dapagliflozin as an adjunct to insulin therapy in diabetic dogs: a pilot study.",
-      "journal": "Veterinary Research Communications",
-      "authors": "Nogueira TB, Lopes JLX, Soares FAC, da Silva DI, Gusm&#xe3;o CB, Teixeira GG, P&#xf6;ppl &#xc1;G",
-      "date": "2026 11 06",
-      "dateObject": "2026 11 06",
-      "abstract": "This study evaluated adjunctive dapagliflozin therapy in insulin-treated diabetic dogs to assess short- and long-term glycemic, clinical, and laboratory outcomes in dogs with naturally occurring diabetes mellitus. Six diabetic dogs received a compounded liquid oral dapagliflozin (CLODapa) formulation (0.088&#x2009;&#xb1;&#x2009;0.013&#xa0;mg/kg once daily) in addition to ongoing insulin therapy for 100 days. We monitored continuous glucose monitoring (CGM) before and after treatment initiation, and serially assessed clinical, biochemical, and urinary parameters. Short-term dapagliflozin administration significantly reduced mean interstitial glucose, glucose nadir and peak values, and increased time within the target glucose range (60-250&#xa0;mg/dL), while decreasing time above range. Glycemic variability increased, although time spent&#x2009;<&#x2009;60&#xa0;mg/dL and clinical hypoglycemia did not increase; however, CLODapa's initial dosage was reduced in four dogs due to concerns about hypoglycemia, increased in one, and left unchanged in another. Long-term treatment was associated with reductions in fructosamine, systolic blood pressure, alanine aminotransferase, aspartate aminotransferase, alkaline phosphatase, and cholesterol concentrations. No evidence of diabetic ketoacidosis, urinary tract infection, electrolyte imbalance, or acid-base disturbance was detected. Unintentional weight loss was documented in three patients and required a&#x2009;~&#x2009;25% increase in food intake. Adjunctive dapagliflozin showed promise in improving glycemic control in diabetic dogs despite posing a risk of hypoglycemia, supporting further investigation of SGLT2 inhibition in canine diabetology.",
-      "categories": [
-        "internalMedicine"
-      ]
-    },
-    {
       "pmid": "42988773",
       "title": "Chemodectoma Arising From the Abdominal Aorta in a 9-Year-Old Female Dog: Clinical, Histopathological and Immunohistochemstric Study.",
       "journal": "Veterinary Medicine and Science",
@@ -2876,31 +2920,6 @@
       "date": "2026 11 05",
       "dateObject": "2026 11 05",
       "abstract": "Traditional biomarkers such as serum creatinine and urea often fail to reflect early renal dysfunction, particularly in emaciated animals, as they depend on muscle mass or dietary protein intake. Symmetric dimethylarginine (SDMA), a novel renal biomarker, has shown promise in other species for earlier and more sensitive detection of kidney disease. However, reference intervals for SDMA in ovine species remain undocumented. This study aimed to establish reference intervals for serum SDMA in clinically healthy Lacaune sheep. A reference population of 143 healthy sheep, stratified by age (juvenile&#x2009;<&#x2009;1&#xa0;year, adult&#x2009;&#x2265;&#x2009;1&#xa0;year), was selected based on clinical health, body condition score, and serum creatinine concentration. Serum SDMA was quantified using an ELISA validated for cats and dogs. Reference intervals were calculated as 0.59-1.72&#xa0;&#xb5;mol/l for all sheep, 0.59-1.56&#xa0;&#xb5;mol/l for adults, and 0.59-1.83&#xa0;&#xb5;mol/l for juveniles, with juveniles exhibiting significantly higher concentrations (p&#x2009;<&#x2009;0.001). No sex-related differences were observed. In a retrospective analysis of 51 deceased sheep with histopathological renal assessments, SDMA concentrations were significantly elevated in animals with severe renal lesions compared to those with no, mild or moderate lesions (p&#x2009;=&#x2009;0.005). Creatinine by contrast did not show significant differences. Notably, in animals with poor body condition, SDMA remained effective in identifying individuals with severe renal lesions, whereas creatinine levels remained within or below the reference interval. These findings suggest that SDMA is a more sensitive indicator of renal dysfunction in sheep than creatinine, particularly in emaciated individuals. The established reference intervals provide a foundation for clinical application. The economic feasibility of SDMA testing remains a limitation, but its potential to improve early diagnosis of renal disease in sheep justifies further investigation.",
-      "categories": [
-        "internalMedicine"
-      ]
-    },
-    {
-      "pmid": "42988999",
-      "title": "Genomic analysis of extended-spectrum &#x3b2;-lactamase-producing Escherichia coli and Klebsiella pneumoniae isolated from a dog with a severe episode of self-trauma and urinary tract infection.",
-      "journal": "Veterinary Research Communications",
-      "authors": "Repossi CP, Paiva SC, Sim&#xf5;es MN, Fernandes BM, Silva JVO, de Ara&#xfa;jo TA, Ferraz CM, Senhorello ILS, Rossi GAM, Furlan JPR",
-      "date": "2026 11 05",
-      "dateObject": "2026 11 05",
-      "abstract": "Extended-spectrum &#x3b2;-lactamase (ESBL)-producing Enterobacterales are emerging pathogens of major importance in veterinary medicine. This study describes the clinical, microbiological, and genomic characteristics of ESBL-producing Escherichia coli and Klebsiella pneumoniae isolated from a dog with paraparesis and concurrent pyelonephritis, chronic cystitis, and a self-traumatized limb lesion. A 12-year-old mixed-breed female dog underwent repeated antimicrobial therapy during hospitalization. Urine obtained by cystocentesis and wound samples were cultured, and ESBL-producing strains were characterized by antimicrobial susceptibility testing and whole-genome sequence-based analysis. CTX-M-55-producing E. coli sequence type (ST) 457, phylogroup F, O11:H25, and fimH145, was recovered from urine and wound samples, while the wound sample also yielded a CTX-M-15- and SHV-2-producing K. pneumoniae ST39, KL149:OL2&#x3b1;.2. The two closely related E. coli strains differed by 96 single nucleotide polymorphisms, despite sharing the same ST, resistome, plasmid replicons, and virulence profile. ESBL-positive strains carried multiple virulence genes, with the E. coli strains classified as extraintestinal pathogenic E. coli strains. To the best of our knowledge, this is the first report of ESBL-producing K. pneumoniae ST39 in an animal in Brazil. The co-occurrence of ESBL-producing E. coli ST457 and K. pneumoniae ST39 in the same dog highlights the potential for companion animals to harbor clinically relevant multidrug-resistant lineages and reinforces the need for continuous antimicrobial resistance monitoring and antimicrobial stewardship in this sector.",
-      "categories": [
-        "internalMedicine",
-        "dermatology"
-      ]
-    },
-    {
-      "pmid": "42983112",
-      "title": "Dietary taurine mitigates waterborne arsenic trioxide toxicity in Nile tilapia: effects on growth performance, intestinal health, stress biomarkers, and immune-related genes.",
-      "journal": "Veterinary Research Communications",
-      "authors": "Radwan M, Ragab AM, Bashar MAE, Al Malki JS, Al-Megrin WAI, Moussa MA",
-      "date": "2026 11 05",
-      "dateObject": "2026 11 05",
-      "abstract": "Chronic arsenic contamination can compromise fish performance and health, yet practical nutritional approaches to limit its effects remain poorly defined. This 60-day study tested whether dietary taurine (TA; 10&#xa0;g kg&#x207b;&#xb9; diet) mitigates waterborne arsenic trioxide (As&#x2082;O&#x2083;; AS; 10&#xa0;&#xb5;g L&#x207b;&#xb9;, nominal) toxicity in Nile tilapia (Oreochromis niloticus) using a 2&#x2009;&#xd7;&#x2009;2 factorial design (with or without AS and TA; four aquaria per treatment, 15 fish per aquarium). AS exposure significantly reduced growth, feed efficiency, digestive enzyme activities, intestinal health, blood indices, innate immunity, and antioxidant responses, while increasing markers of hepatorenal stress, lipid peroxidation, intestinal injury, tissue DNA fragmentation, and IL-1&#x3b2;, HSP70, and Casp3 gene expression (P&#x2009;<&#x2009;0.05). Observed survival was 70.00% in the AS group compared with 98.33% in the control group. In AS-exposed fish, TA improved growth and feed conversion, preserved villus architecture, restored most haematological, biochemical, immune, and antioxidant variables, enhanced SOD, CAT, GPx, and Nrf2 transcript abundance, and lowered MDA, DNA fragmentation, and inflammatory, stress, and apoptotic gene expression. Most responses in the AS&#x2009;+&#x2009;TA group approached control values. Significant AS &#xd7; TA interactions for most statistically analysed variables indicated that TA conferred marked benefits during the AS challenge. In conclusion, dietary TA improved the physiological resilience of Nile tilapia to chronic exposure to waterborne As&#x2082;O&#x2083; by supporting intestinal function and redox-immune balance.",
       "categories": [
         "internalMedicine"
       ]
@@ -3155,18 +3174,6 @@
       "abstract": "The effects of prolonged sedation on hematological, biochemical, and coagulation variables have not been previously investigated in veterinary medicine. Twelve healthy adult mixed-breed female dogs were included. Blood samples (6 mL) were collected at baseline (M0) for complete blood count (CBC), biochemical testing, prothrombin time (PT), activated partial thromboplastin time (PTT) and fibrinogen. After M0, dogs were allocated into two groups: midazolam-fentanyl-propofol group (MFG; n = 6), which received a continuous infusion of midazolam (0.5 mg/kg/h), fentanyl (10 &#xb5;g/kg/h), and propofol (18 mg/kg/h); and ketamine-morphine-propofol group (KMG; n = 6), which received a continuous infusion of ketamine (0.6 mg/kg/h), morphine (0.26 mg/kg/h), and propofol (18 mg/kg/h). The infusion was maintained for 24 hours under mechanical ventilation. Laboratory parameters were reassessed from 12 to 24 hours after the beginning of infusion (M12 and M24), and at 12, 24, and 48 hours after the infusion (T12, T24, and T48). Both protocols significantly reduced erythrocyte count, packed cell volume, and haemoglobin concentration. In KMG, TTP decreased significantly at M12, M24, and T24; TSP at M24; and lymphocytes at M12 and M24. No significant changes were observed in ALP, ALT, albumin, globulins, creatinine, urea, glucose and blood coagulation. Triglyceride and cholesterol concentrations increased significantly from M6 to T48, but without biochemical evidence of hepatic, renal, or coagulation impairment. Overall, both protocols induced transient hematological and biochemical changes without clinically meaningful alterations in hepatic or renal function, supporting their use in healthy dogs mechanically ventilated for 24 hours.",
       "categories": [
         "internalMedicine"
-      ]
-    },
-    {
-      "pmid": "42546967",
-      "title": "Simply adding positive end-expiratory pressure has limited effects on oxygenation in obese dogs.",
-      "journal": "Topics in Companion Animal Medicine",
-      "authors": "Martin-Flores M, Araos J, Rondon TA",
-      "date": "2026 08 29",
-      "dateObject": "2026 08 29",
-      "abstract": "Positive end-expiratory pressure (PEEP) can be used to prevent atelectasis during anesthesia. We evaluated the effect of PEEP on intra- and postoperative oxygenation on obese dogs admitted for stifle surgery. Dogs received no PEEP (ZEEP; n = 10) or 7 cmH 2 O PEEP (n = 9) at random during general anesthesia. The partial pressure of arterial oxygen (PaO 2 ) and its ratio to inspired fractional oxygen (PaO 2 :FiO 2 ) were measured at start and end of surgery (FiO 2 1.0), and 20, 120, and 240 minutes after extubation (FiO 2 0.2). Cases of hypoxemia (PaO 2 < 80 mmHg) were identified. There were no differences between treatment for either variable (P > 0.1 for treatment and P > 0.6 for treatment*time, for both variables). There were three cases of postoperative hypoxemia in the ZEEP treatment (P = 0.21). No significant improvement was achieved when PEEP 7 cmH 2 O was applied in isolation. Successful use of PEEP may require additional maneuvers.",
-      "categories": [
-        "surgery"
       ]
     }
   ]
