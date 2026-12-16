@@ -1,6 +1,86 @@
 {
-  "updated_at": "2026-12-15T15:26:24.319Z",
+  "updated_at": "2026-12-16T09:30:25.122Z",
   "papers": [
+    {
+      "pmid": "43165583",
+      "title": "Response to letter regarding simethicone in capsule endoscopy in dogs: clearer images are not a clinical outcome.",
+      "journal": "Journal of Veterinary Internal Medicine",
+      "authors": "Jeong W, Kim G, Kim S, Ryu MO, Seo KW",
+      "date": "2026 12 15",
+      "dateObject": "2026 12 15",
+      "abstract": "",
+      "categories": []
+    },
+    {
+      "pmid": "43165582",
+      "title": "Letter regarding simethicone in capsule endoscopy in dogs: clearer images are not a clinical outcome.",
+      "journal": "Journal of Veterinary Internal Medicine",
+      "authors": "Koulaouzidis A",
+      "date": "2026 12 15",
+      "dateObject": "2026 12 15",
+      "abstract": "",
+      "categories": []
+    },
+    {
+      "pmid": "43192200",
+      "title": "Landmark palpation-based lumbosacral epidural injection in the dog.",
+      "journal": "Journal of the American Veterinary Medical Association",
+      "authors": "Ellis KM, Frye C, Martin-Flores M, Miller AV, Campoy L",
+      "date": "2026 12 15",
+      "dateObject": "2026 12 15",
+      "abstract": "To provide a video tutorial on landmark palpation-based lumbosacral epidural injection in the dog. Dogs undergoing epidural injections for analgesia or supplementation of general anesthesia. The epidural space at the L7-S1 junction is clipped, prepped, and located by palpation of bony landmarks. A small subcutaneous bleb of 1% to 2% lidocaine is injected for local anesthesia at the site of injection. A Tuohy needle is inserted, bevel up, into the interspinous ligament and advanced into the epidural space. Confirmation of entrance to the epidural space is performed by the hanging drop or loss-of-resistance technique followed by negative aspiration of CSF or blood prior to attaching the syringe containing the desired injectate. The injectate is administered with the depth noted and recorded, and the needle is removed. Lumbosacral epidural injections can be performed to provide analgesia or anesthesia of the pelvic limbs and lumbar spine, and for caudal abdominal procedures. Landmark palpation-based lumbosacral epidural injections may be utilized to provide analgesia or supplementation of general anesthesia for surgery to increase patient comfort. The choice of injectate is dependent on the underlying diagnosis or procedure and the desired effect for an individual patient. It is critical to utilize techniques to ensure proper placement of the needle in the epidural space prior to injection.",
+      "categories": [
+        "surgery"
+      ]
+    },
+    {
+      "pmid": "43192185",
+      "title": "Increased centrifugation duration alters cellular composition in feline autologous conditioned plasma.",
+      "journal": "Journal of the American Veterinary Medical Association",
+      "authors": "Waskover EC, Barnhard JA, Brunke MW, Levine D, Goodale MB",
+      "date": "2026 12 15",
+      "dateObject": "2026 12 15",
+      "abstract": "To evaluate centrifugation parameters for enhanced platelet concentration in feline autologous conditioned plasma. 31 mLs of anticoagulated whole blood was collected and divided into a baseline whole blood sample and 2 autologous conditioned plasma (ACP) double syringes for ACP preparation. Each syringe was randomly assigned to 1 of 6 groups with varying centrifugation settings. Complete blood counts were performed on all samples to assess cellular composition. 42 cats were enrolled in this ex vivo study from November 2025 to March 2026. Six groups (A through F) were evaluated under different centrifugation speeds and durations, with 12, 10, 12, 12, 11, and 11 samples in groups A through F, respectively. Two-factor ANOVA demonstrated no effects between speed and duration, and no effects were seen regarding speed alone. Post hoc pairwise comparisons revealed an increase in ACP volume between 1 and 3 minutes (95% CI, -3.99 to -0.62), a decrease in ACP Hct between 1 and 3 minutes (95% CI, 1.75 to 3.93) and 1 and 5 minutes (95% CI, 1.56 to 3.82), and a decrease in ACP neutrophil concentration between 1 and 5 minutes (95% CI, 0.73 to 2.71). Increased centrifugation duration reduced neutrophil concentrations and Hct while maintaining modest platelet fold increase relative to baseline whole blood, suggesting centrifugation duration influences cellular composition. This study provides preliminary centrifugation parameters for feline ACP preparation using a commercially available double-syringe system. Reduced neutrophil concentration may be desirable for treatment of inflammatory musculoskeletal conditions. These findings may assist in standardization of feline ACP preparation protocols for future translational and clinical investigations.",
+      "categories": []
+    },
+    {
+      "pmid": "43192169",
+      "title": "Small-profile implantable loop recorder captured electrocardiogram abnormalities that remained undetected with 6-lead electrocardiography or telemetry in cats with collapse or syncope.",
+      "journal": "Journal of the American Veterinary Medical Association",
+      "authors": "Serna A, Tjostheim S",
+      "date": "2026 12 15",
+      "dateObject": "2026 12 15",
+      "abstract": "To describe the use of a small-profile implantable loop recorder (ILR) in cats. 5 client-owned cats identified through a search of medical records as undergoing ILR implantation between June 2016 and February 2025 for further investigation of intermittent collapse or syncope. All cats were castrated males. Median age and heart rate were 6 years (range, 1.5 to 12 years) and 190 beats per minute (bpm; range, 148 to 210 bpm), respectively. Additional findings included arrhythmia (n = 2), systolic murmur (3), dyspnea (2), and pulse deficits (1). Differential diagnoses included causes of nonsyncopal collapse, neurocardiogenic syncope, and cardiogenic syncope. Clinicopathologic results were nonconclusive. Radiography revealed cardiomegaly in all cats. Echocardiography revealed hypertrophic cardiomyopathy (n = 2), nonspecific cardiomyopathy (2), and equivocal left ventricular concentric hypertrophy (1). Six-lead ECG identified an underlying sinus rhythm in all cats along with ventricular preexcitation and frequent atrial premature complexes (n = 1), right bundle branch block and infrequent single ventricular premature complexes (1), rare single ventricular premature complexes (1), and sinus tachycardia with ST segment elevation (1). The ILR ECGs were consistent with a neurocardiogenic reflex (n = 3), paroxysmal high-grade second-degree atrioventricular block (1), and nonsustained ventricular tachycardia (1). The ILR ECGs helped guide initiation or alteration of antiarrhythmic treatment for 3 cats and led to pacemaker implantation for 2 cats. Despite limitations (eg, baseline artifact, low-amplitude QRS complexes), the ILR captured ECG changes that were previously undetected with 6-lead ECG or telemetry.",
+      "categories": [
+        "cardiology",
+        "neurology"
+      ]
+    },
+    {
+      "pmid": "43192164",
+      "title": "Veterinarians' perceptions of antimicrobial stewardship resources for canine acute diarrhea are influenced by educational format, practice norms, and training.",
+      "journal": "Journal of the American Veterinary Medical Association",
+      "authors": "Frey E, Kedrowicz A, Granick J, Hedgpeth MW, Townsend L",
+      "date": "2026 12 15",
+      "dateObject": "2026 12 15",
+      "abstract": "To explore veterinarians' perceptions of educational resources designed to increase their intention to avoid prescribing antibiotics for canine acute diarrhea (CAD). 8 semistructured focus groups were conducted with 37 US-based veterinarians who participated in a survey about antibiotic use for CAD. Participants viewed an educational handout and video based on antimicrobial stewardship (AMS) guidelines for CAD and discussed the format, content, and potential uses in practice. Transcripts were analyzed thematically to systematically code and classify themes with consideration of the theory of planned behavior. Analysis revealed 4 main themes: educational resource format preference, individual beliefs and willingness to avoid antibiotics, practice culture and veterinary decision-making, and the value of education and lifelong learning. The majority of veterinarians (26 of 32) perceived the handout as more scholarly and concise than the video. Factors affecting acceptance of the guidance included experience with the use of metronidazole, perceived client pressure to prescribe antibiotics, and whether the resources aligned with previously held beliefs. Veterinarians felt that colleagues' support made it easier to avoid metronidazole use and that sharing resources with colleagues could overcome practice power structures. Finally, educational handouts were consistent with previous training on AMS guidelines for CAD. Veterinarians preferred written handouts over a video for themselves; however, both could be used to educate and seek consensus among colleagues in clinical practice. Educational resources summarizing antimicrobial use guidelines can help build understanding and consensus among veterinary professionals and promote AMS within the complex social and behavioral context of antimicrobial prescribing.",
+      "categories": [
+        "internalMedicine"
+      ]
+    },
+    {
+      "pmid": "43192160",
+      "title": "Diagnostic accuracy, sensitivity, and specificity of preoperative fine-needle aspirate cytology for the characterization of mammary gland neoplasia in cats.",
+      "journal": "Journal of the American Veterinary Medical Association",
+      "authors": "Juda CE, Cray M, Mouser PJ, Frydman GH, Ewing P",
+      "date": "2026 12 15",
+      "dateObject": "2026 12 15",
+      "abstract": "The aim of this study was to determine the utility of fine-needle aspirate (FNA) cytology for the characterization of mammary gland masses and investigate factors impacting the correlation of cytology with histopathology. Retrospective review of medical records from a single institution was completed to identify feline patients undergoing mammary mass biopsy. Patients were included in the final analysis only if FNA cytology of the mass was evaluated by a pathologist prior to biopsy. Seventy-five female cats were included, with a total of 78 FNA cytology reports reviewed. 5 of 78 FNA samples (6.4%) were not of sufficient diagnostic quality to provide an interpretation. Of the remaining 73 samples, 86.3% were correctly categorized (ie, neoplastic vs nonneoplastic) by FNA. For samples where designation of malignancy was provided in the cytologic interpretation (43 of 73, 58.9%), accuracy, sensitivity, and specificity were 93.0% (95% CI, 85.4% to 100%), 97.4% (95% CI, 92.5% to 100%), and 50% (95% CI, 1% to 99%), respectively. The positive and negative predictive values of cytologic examination for malignancy were 95.0% (95% CI, 88.3% to 100%) and 66.7% (95% CI, 13.3% to 100%), respectively. This study demonstrated high diagnostic accuracy of FNA cytology for neoplasia among female feline patients with mammary masses as well as high positive predictive value for malignancy of these masses. FNA cytology of feline mammary tumors can be a valuable, minimally invasive diagnostic tool for confirming malignancy of mammary gland masses. However, it is advised that practitioners continue to warn clients of the small possibility of inconclusive or nondiagnostic results at the time of sampling.",
+      "categories": [
+        "oncology",
+        "surgery"
+      ]
+    },
     {
       "pmid": "43189520",
       "title": "Case Report: Complete reconstruction of extensive traumatic nuchal ligament rupture in a dog using autologous fascia lata graft with suture tape augmentation.",
@@ -229,26 +309,6 @@
       "categories": [
         "internalMedicine"
       ]
-    },
-    {
-      "pmid": "43165583",
-      "title": "Response to letter regarding simethicone in capsule endoscopy in dogs: clearer images are not a clinical outcome.",
-      "journal": "Journal of Veterinary Internal Medicine",
-      "authors": "Jeong W, Kim G, Kim S, Ryu MO, Seo KW",
-      "date": "2026 12 11",
-      "dateObject": "2026 12 11",
-      "abstract": "",
-      "categories": []
-    },
-    {
-      "pmid": "43165582",
-      "title": "Letter regarding simethicone in capsule endoscopy in dogs: clearer images are not a clinical outcome.",
-      "journal": "Journal of Veterinary Internal Medicine",
-      "authors": "Koulaouzidis A",
-      "date": "2026 12 11",
-      "dateObject": "2026 12 11",
-      "abstract": "",
-      "categories": []
     },
     {
       "pmid": "43171743",
@@ -2093,43 +2153,6 @@
       ]
     },
     {
-      "pmid": "42833272",
-      "title": "Clinical outcomes were evaluated in 82 dogs with B-cell lymphoma treated with adoptive T-cell therapy following cyclophosphamide, doxorubicin, vincristine, and prednisone chemotherapy.",
-      "journal": "Journal of the American Veterinary Medical Association",
-      "authors": "Westfall TE, Impellizeri JA",
-      "date": "2026 11 20",
-      "dateObject": "2026 11 20",
-      "abstract": "To describe clinical outcomes and adverse events in dogs with B-cell lymphoma treated with adoptive T-cell therapy (ACT) following cyclophosphamide, doxorubicin, vincristine, and prednisone (CHOP) chemotherapy. Medical records of 82 dogs with B-cell lymphoma that received ACT following CHOP chemotherapy between 2017 and 2025 were retrospectively reviewed. Overall survival was defined as the time from lymphoma diagnosis to death from any cause or last follow-up. Post-ACT survival was defined as the time from first ACT infusion to death from any cause or last follow-up. Time to next anti-lymphoma treatment was defined as the time from first ACT infusion to initiation of subsequent lymphoma-directed therapy. Survival outcomes were estimated using Kaplan-Meier analysis. 82 dogs met inclusion criteria. Median overall survival from diagnosis was 660 days (95% CI, 539 to 781 days). Median post-ACT survival was 368 days (95% CI, 261 to 474 days), and median time to next anti-lymphoma treatment was 317 days (95% CI, 284 to 350 days). Adoptive T-cell therapy was generally well tolerated following CHOP chemotherapy. Adverse events occurred in 5% (4 of 82) of dogs; most were grade 1 or 2, with 1 grade 3 event reported. Clinical outcomes varied among dogs with B-cell lymphoma treated with ACT following CHOP chemotherapy. Adoptive T-cell therapy was generally well tolerated, with adverse events reported in 4 of 82 dogs. This study describes clinical outcomes and adverse events in 82 dogs with B-cell lymphoma that received ACT following CHOP chemotherapy. These findings provide clinical data on the use of ACT in this patient population and may inform the design of prospective controlled studies evaluating ACT in canine B-cell lymphoma.",
-      "categories": [
-        "oncology"
-      ]
-    },
-    {
-      "pmid": "42785358",
-      "title": "Electrochemotherapy achieves high local control of lingual and tonsillar tumors in dogs and cats.",
-      "journal": "Journal of the American Veterinary Medical Association",
-      "authors": "Vizcay J, Portillo F, Sabella T, Diaz M, Impellizeri J, Maglietti F, Tellado M",
-      "date": "2026 11 20",
-      "dateObject": "2026 11 20",
-      "abstract": "To describe local response, progression-free survival (PFS), and overall survival (OS) in dogs and cats with lingual or tonsillar tumors treated with electrochemotherapy (ECT) alone or combined with surgery. Medical records were retrospectively reviewed for dogs and cats with a histologically or cytologically confirmed tumor of the tongue or tonsil treated with ECT alone or combined with surgery, with &#x2265; 1 posttreatment follow-up. Twenty-nine client-owned animals, 7 dogs and 7 cats with lingual tumors and 15 dogs with tonsillar tumors, were included. Response was assessed by modified Response Evaluation Criteria in Solid Tumors; PFS and OS were estimated by Kaplan-Meier analysis. In dogs with lingual tumors, the objective response rate (ORR) was 85.7% (complete response [CR], 71.4%); the median OS was 270 days, with 2 dogs alive at 980 and 1,090 days, and the median PFS was 263 days. In cats with lingual tumors, the ORR was 71.4% (CR, 57.1%), the median OS was 240 days, and all cats died, most of local progression; the median PFS was 215 days. In dogs with tonsillar tumors, the ORR was 80.0% (CR, 66.7%), the median OS was 240 days, and all dogs died, predominantly of pulmonary metastasis; the median PFS was 210 days. ECT can provide high local response rates in dogs and cats with lingual tumors. In dogs with tonsilar tumors, even when high local response rates are achieved, patients die predominantly from distant metastasis, warranting a multimodal treatment approach. ECT achieved high local response rates in all groups. It appears most useful for function-preserving treatment for lingual tumors. The combination with surgery allows treatment of larger tumors than ECT alone. The survival of dogs with tonsillar tumors was limited by metastatic dissemination, supporting a multimodal approach.",
-      "categories": [
-        "oncology",
-        "surgery"
-      ]
-    },
-    {
-      "pmid": "42777771",
-      "title": "Gene electrotransfer for DNA immunotherapy in veterinary oncology: Technical Tutorial Video.",
-      "journal": "Journal of the American Veterinary Medical Association",
-      "authors": "Impellizeri JA, Vigodny A, Sanchez E, Aurisicchio L, Conforti A",
-      "date": "2026 11 20",
-      "dateObject": "2026 11 20",
-      "abstract": "To demonstrate the technique of gene electrotransfer (GET) for administration of plasmid DNA immunotherapy in veterinary oncology. The method demonstrated in the video is relevant to both canine and feline cancer patients undergoing administration of DNA immunotherapies. This Technical Tutorial Video demonstrates patient preparation, IM plasmid administration, electrode positioning, electroporation pulse delivery, and postprocedural assessment for a GET procedure. Required equipment, procedure workflow, and practical technical considerations are reviewed. The video illustrates the general workflow for delivery of plasmid DNA immunotherapy using IM GET under general anesthesia, including patient preparation, plasmid administration, pulse delivery, and patient monitoring. GET is increasingly used in veterinary oncology to facilitate delivery of DNA immunotherapies targeting tumor-associated antigens and immunomodulatory molecules. This tutorial provides a practical overview of the technique.",
-      "categories": [
-        "oncology"
-      ]
-    },
-    {
       "pmid": "43058768",
       "title": "Occurrence of Toxocara spp. in companion animals and serological evidence of human exposure at the human-companion animal interface in Giza, Egypt.",
       "journal": "BMC Veterinary Research",
@@ -2331,31 +2354,6 @@
       "abstract": "BackgroundMultiple pathophysiological mechanisms have been reported in animals with chronic enteropathy, as reflected by altered serum and fecal metabolites indicative of mucosal damage (e.g., fecal cholesterol, nervonic acid, arachidonic acid), malabsorption (e.g., serum cobalamin, fecal glucose), and loss of microbial function (e.g., fecal bile acid conversion). Furthermore, in dogs, marked intestinal dysbiosis has been linked to more severe underlying intestinal dysfunction, but this relationship is less characterized in cats.ObjectivesCharacterizing fecal microbiome and metabolome in healthy cats (HC), and cats with chronic enteropathy (FCE), either with increased dysbiosis index (DI > 0) or normal DI (< 0).MethodsRetrospective cross-sectional study including 49 HC and 71 cats with FCE. Fecal microbiome was assessed by DNA shotgun sequencing and qPCR-based DI. Targeted fecal metabolites (long-chain fatty acids, sterols, bile acids, and carbohydrates) were measured by mass spectrometry-based platforms.ResultsMultivariate analysis accounted for age, showed significant differences in metabolomic (median R 2 [95% CI]: 0.19 [0.15-0.24]), microbial (0.17 [0.11-0.24]), and functional gene (0.16 [0.10-0.25]) profiles in cats with FCE (adjusted-P < 0.01), with more pronounced shifts in those with increased DI. Fecal cholesterol, nervonic acid, and arachidonic acid were higher in FCE (adjusted-P < 0.01) and correlated positively with DI (r = 0.33, 0.41, and 0.44, respectively; adjusted-P < 0.01). Increased fecal glucose and primary bile acid percentage were observed only in FCE-increased DI. A significantly lower cobalamin concentration was observed in cats with increased DI compared to those with a normal DI.Conclusions and relevanceFCE is associated with multiple functional marker alterations, including intestinal cell structural damage, malabsorption, and disrupted microbial function. These changes are not present in all cats, confirming that FCE is heterogeneous with varying degrees of underlying pathology. Cats with FCE with increased dysbiosis index exhibited more severe functional changes compared to those with normal dysbiosis index.",
       "categories": [
         "internalMedicine"
-      ]
-    },
-    {
-      "pmid": "42790500",
-      "title": "Antibiograms generated in the United States support use of potentiated sulfonamides and intravenous amoxicillin-clavulanic acid when antimicrobials are needed in Escherichia coli canine pyometra.",
-      "journal": "Journal of the American Veterinary Medical Association",
-      "authors": "Marino KN, Buote N, Glass J, Guarino C, Sobkowich K, Szlosek D, Cazer CL",
-      "date": "2026 11 16",
-      "dateObject": "2026 11 16",
-      "abstract": "Evaluate antimicrobial susceptibility patterns among bacterial pathogens isolated from canine pyometra cases and generate a cumulative antibiogram to inform evidence-based treatment recommendations. This observational retrospective study included canine uterine samples submitted for antimicrobial susceptibility testing to Idexx Laboratories and the Cornell University Animal Health Diagnostic Center between 2007 and 2023 in the US. Susceptibility results were interpreted according to current Clinical and Laboratory Standards Institute criteria. Cumulative antibiograms were generated with an interactive app for analysis of diagnostic antimicrobial susceptibility test data (AMR Visualizer; RShiny). Across the 2 laboratories, 6,462 bacterial isolates were included. Escherichia coli was the predominant pathogen (71.7%). Among E coli isolates, poor susceptibility was observed to penicillins, &#x3b2;-lactam/&#x3b2;-lactamase inhibitor combinations, tetracyclines, and chloramphenicol. Excellent susceptibility was maintained to aminoglycosides, third-generation cephalosporins, potentiated sulfonamides, and imipenem. Most E coli isolates were susceptible-dose-dependent to fluoroquinolones and susceptible with increased exposure to intravenous amoxicillin-clavulanic acid. Most canine pyometras are caused by E coli. The in vitro antimicrobial susceptibility patterns of these isolates contribute to understanding resistance trends and support antimicrobial stewardship efforts. Susceptibility should be interpreted in the context of regimens used for breakpoint development. When perioperative antimicrobial therapy of pyometras is appropriate, veterinarians can use antibiograms to assist in selecting an effective and appropriate antimicrobial before susceptibility test results are available. These antibiograms suggest that folate-pathway inhibitors could be effective empiric choices that align with antimicrobial stewardship principles. High-exposure intravenous amoxicillin-clavulanic acid could be an effective choice in regions where the product is available.",
-      "categories": [
-        "internalMedicine"
-      ]
-    },
-    {
-      "pmid": "42762832",
-      "title": "Escherichia coli isolated from canine pyometra show decreased susceptibility to amoxicillin-clavulanic acid in dogs.",
-      "journal": "Journal of the American Veterinary Medical Association",
-      "authors": "Fautz Z, Amato N, Windsor R",
-      "date": "2026 11 16",
-      "dateObject": "2026 11 16",
-      "abstract": "To describe bacterial culture results and antimicrobial susceptibility patterns for dogs undergoing surgical treatment for pyometra. This retrospective study included dogs that underwent ovariohysterectomy at referral hospitals and had a positive bacterial culture of uterine fluid or histopathologic changes consistent with pyometra between January 2020 and December 2024. Data collected from medical records included clinical signs on presentation, hematological and biochemical abnormalities, aerobic and anaerobic bacterial isolates, antimicrobial susceptibility results, and peri- and postoperative antimicrobial administration. Prevalence of antimicrobial susceptibility was compared across select geographic regions and between Clinical and Laboratory Standards Institute (CLSI) susceptibility interpretation guideline editions. 278 dogs were included. Neutrophilia was identified in 74.2% of dogs. Only 1 bacterium was isolated in 88.8% of dogs, while 10.4% of cases were polymicrobial. Escherichia coli was the most common isolate (73.1%). Amoxicillin-clavulanic acid and enrofloxacin were prescribed postoperatively to 77.6% and 51.1% of dogs, respectively. Using CLSI VET01S edition 4, E coli susceptibility to amoxicillin-clavulanic acid and enrofloxacin was present in 30.3% and 96.9% of isolates, respectively. Reclassification using CLSI VET01S edition 7 resulted in lower susceptibility classifications in 9 of 10 antimicrobials evaluated, including reductions of 46.9% for amoxicillin-clavulanic acid and 3.1% for enrofloxacin. Amoxicillin-clavulanic acid was frequently prescribed despite limited susceptibility among E coli isolates. Updated CLSI breakpoints reclassified susceptibility for most antimicrobials despite unchanged MICs. Regional antibiograms may show decreased susceptibility compared to historical recommendations. Judicious empiric antimicrobial selection should be guided by antimicrobial stewardship principles rather than routine reliance on any single antimicrobial.",
-      "categories": [
-        "internalMedicine",
-        "surgery"
       ]
     },
     {
