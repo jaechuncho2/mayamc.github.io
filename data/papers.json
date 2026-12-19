@@ -1,6 +1,29 @@
 {
-  "updated_at": "2026-12-19T00:31:05.318Z",
+  "updated_at": "2026-12-19T23:53:13.237Z",
   "papers": [
+    {
+      "pmid": "43209083",
+      "title": "Correction to: Effect of simethicone on visualization quality and capsule transit time during video capsule endoscopy in healthy dogs.",
+      "journal": "Journal of Veterinary Internal Medicine",
+      "authors": "",
+      "date": "2026 12 19",
+      "dateObject": "2026 12 19",
+      "abstract": "",
+      "categories": []
+    },
+    {
+      "pmid": "42768427",
+      "title": "Effects of intramuscular and intranasal administration of medetomidine on sedation and some cardiopulmonary variables in healthy cats.",
+      "journal": "Journal of Feline Medicine and Surgery",
+      "authors": "Sarr&#xe0; Ferrer M, Faucher S, Giry M, Didier C, Schauvliege S, Verwaerde P, Jourdan G",
+      "date": "2026 12 19",
+      "dateObject": "2026 12 19",
+      "abstract": "The aim of the present study was to compare the sedative and cardiopulmonary effects after either intranasal (IN) or intramuscular (IM) administration of medetomidine in healthy male cats undergoing neutering. In total, 26 client-owned healthy cats aged 7-60 months with a median weight of 4&#x2009;kg (range 3-6) presented for neutering were included in this blinded, randomised, prospective clinical study. The cats were randomly assigned to two groups to receive medetomidine (40&#x2009;&#xb5;g/kg) via IN (16 cats) or IM (10 cats) administration. Sedation was scored during premedication (just before, and 10, 15 and 20&#x2009;min after medetomidine administration) and during recovery (at the moment of orotracheal extubation, and 1 and 2&#x2009;h after extubation) with a simple descriptive sedation scale (SDSS) ranging from 0 (no sedation) to 3 (maximum sedation) and a composite sedation scale (CSS) ranging from 0 (no sedation) to 19 (maximum sedation). Heart rate (HR), respiratory rate (RR), non-invasive arterial blood pressure and haemoglobin oxygen saturation (SpO 2 ) were recorded at the same time points as sedation was assessed. Sedation scores significantly increased for both groups at all time points after medetomidine administration; however, maximum sedation score was higher and achieved earlier in cats in the IM group than in the IN group (CSSmax 16 (range 13-17) at T CSSmax 18&#x2009;min (range 10-20) vs 14 (range 9-17) at 20&#x2009;min (range 15-20), respectively). HR significantly decreased in both groups after medetomidine administration, but the reduction was less pronounced and shorter in the IN group. In terms of adverse effects, sneezing, swallowing and vomiting were significantly increased immediately after IN administration. IN medetomidine (40&#x2009;&#xb5;g/kg) can be an alternative, non-invasive route to IM administration for premedicating healthy cats before general anaesthesia for neutering. IN medetomidine premedication produced sufficient sedation with a slower onset and shorter duration but fewer cardiovascular effects compared with IM administration in cats.",
+      "categories": [
+        "cardiology",
+        "internalMedicine"
+      ]
+    },
     {
       "pmid": "43210927",
       "title": "Frequency of the STAT5BN642H mutation in feline indolent T cell neoplasms.",
@@ -25,16 +48,6 @@
       "categories": [
         "internalMedicine"
       ]
-    },
-    {
-      "pmid": "43209083",
-      "title": "Correction to: Effect of simethicone on visualization quality and capsule transit time during video capsule endoscopy in healthy dogs.",
-      "journal": "Journal of Veterinary Internal Medicine",
-      "authors": "",
-      "date": "2026 12 18",
-      "dateObject": "2026 12 18",
-      "abstract": "",
-      "categories": []
     },
     {
       "pmid": "43207726",
@@ -82,6 +95,26 @@
         "surgery",
         "neurology"
       ]
+    },
+    {
+      "pmid": "43140172",
+      "title": "Retraction Note: Characterizing circulating nucleosomes in the plasma of dogs with hemangiosarcoma.",
+      "journal": "BMC Veterinary Research",
+      "authors": "Wilson-Robles H, Miller T, Jarvis J, Terrell J, Kelly TK, Bygott T, Bougoussa M",
+      "date": "2026 12 18",
+      "dateObject": "2026 12 18",
+      "abstract": "",
+      "categories": []
+    },
+    {
+      "pmid": "43212583",
+      "title": "Diagnostic utility of a loop-mediated isothermal amplification test for rapid detection of Babesia gibsoni in canine blood samples.",
+      "journal": "BMC Veterinary Research",
+      "authors": "Liu C, Wang T, Lu X, Serrano AFR, Tan S, Adaszek &#x141;, Barrs VR, B&#x119;czkowski PM",
+      "date": "2026 12 18",
+      "dateObject": "2026 12 18",
+      "abstract": "Tick-borne diseases caused by pathogens such as Babesia gibsoni are important causes of morbidity and mortality in dogs. Current molecular diagnostic tests typically require sample submission to centralised laboratory facilities, which can be costly and long turnaround times may delay the diagnosis and subsequent treatment decisions. Here, we evaluated an in-house isothermal nucleic acid amplification test (in-house INAAT) based on one-pot loop probe-mediated isothermal amplification (oLAMP), coupled with a qualitative lateral flow assay (LFA) readout, capable of detecting Babesia gibsoni at the point-of-care in 30 min. Diagnostic performance was assessed in 153 archived blood samples from dogs with suspected tick-borne disease, and results were compared with a reference quantitative PCR (qPCR) assay. The results of the in-house INAAT were fully concordant with those of the qPCR assay, yielding 100% (33/33) sensitivity [95% CI 89.6 - 100%], 100% (120/120) specificity [95% CI 96.9 - 100%], and overall accuracy of 100% [95 CI 97.6%-100%]. Inter-reader agreement was almost perfect (&#x3ba;&#x2009;=&#x2009;0.98), with agreement in 152/153 (99.3%) tests. The test evaluated in this study demonstrated complete agreement with qPCR for targeted molecular detection of Babesia gibsoni in archived whole blood samples. Prospective studies using freshly collected samples are required to confirm its performance under routine point-of-care conditions.",
+      "categories": []
     },
     {
       "pmid": "43193745",
@@ -1009,18 +1042,6 @@
       ]
     },
     {
-      "pmid": "43155776",
-      "title": "Influence of therapeutic protocols and clinicopathological parameters on survival of dogs with leishmaniasis.",
-      "journal": "BMC Veterinary Research",
-      "authors": "de Freitas MN, de Freitas MS, Bortolini J, Mendon&#xe7;a AJ, E Silva RDB, Pedroso YA, de Almeida ADBPF, Sousa VRF",
-      "date": "2026 12 09",
-      "dateObject": "2026 12 09",
-      "abstract": "Visceral leishmaniasis (VL) is a neglected disease caused by the protozoan Leishmania infantum, characterized by high lethality and predominantly affecting populations in conditions of social vulnerability. In Brazil, domestic dogs are the main urban reservoirs, and the treatment of canine infection is debated due to the absence of parasitological cure and the high cost of treatment. This study aimed to evaluate the survival of dogs with canine leishmaniasis (LCan) treated with two therapeutic protocols and to assess the impact of clinical and laboratory variables on canine survival. This prospective observational cohort study was conducted with 71 dogs treated at the Veterinary Hospital of UFMT-Cuiab&#xe1;. The dogs were treated with a combination of miltefosine and allopurinol or with allopurinol monotherapy and were clinically followed up and monitored through laboratory examinations. Survival curves were analyzed using the Kaplan-Meier method and Cox regression. The results showed that the combination of miltefosine and allopurinol was associated with higher survival compared with monotherapy, with a 720-day survival probability of 71.5% versus 46.5%, respectively. In the Cox regression with time-dependent covariates, an increased risk of death was associated with a body condition score&#x2009;&#x2264;&#x2009;2, a clinical severity score&#x2009;&#x2265;&#x2009;17, anemia, azotemia, hypoalbuminemia, and reduced albumin-to-globulin ratio. Thrombocytopenia and hyperglobulinemia were not associated with the risk of death. It is concluded that the body condition score, clinical severity score, anemia, azotemia, hypoalbuminemia, and decreased albumin-to-globulin ratio determine survival and prognosis. Low treatment adherence remains a challenge in LCan.",
-      "categories": [
-        "internalMedicine"
-      ]
-    },
-    {
       "pmid": "43161536",
       "title": "Substituting egg yolk with snail mucus affects post-chilled rabbit sperm characteristics and oxidative stress markers.",
       "journal": "Veterinary Research Communications",
@@ -1276,16 +1297,6 @@
       "categories": [
         "internalMedicine"
       ]
-    },
-    {
-      "pmid": "43140172",
-      "title": "Retraction Note: Characterizing circulating nucleosomes in the plasma of dogs with hemangiosarcoma.",
-      "journal": "BMC Veterinary Research",
-      "authors": "Wilson-Robles H, Miller T, Jarvis J, Terrell J, Kelly TK, Bygott T, Bougoussa M",
-      "date": "2026 12 06",
-      "dateObject": "2026 12 06",
-      "abstract": "",
-      "categories": []
     },
     {
       "pmid": "43142482",
@@ -1819,18 +1830,6 @@
       "abstract": "ObjectivesThis study compared response, tolerability and outcome in cats with large cell lymphoma treated with an every-3-week CHOP (CHOP-3w) and CHOP-25 chemotherapy. Secondarily, prognostic factors for cats undergoing CHOP-3w were evaluated.MethodsRecords of cats treated with either CHOP-3w or CHOP-25 at the University of Tennessee between 2000-2022 were retrospectively reviewed.ResultsSixty-two client-owned cats fit the inclusion criteria. Fifty and 12 cats were treated with CHOP-3w and CHOP-25, respectively. Overall response rate for CHOP-3w was 74% compared to 58% for CHOP-25. There was no significant difference between median progression free survival (PFS; 45.5 days vs. 51 days) or median overall survival (OS; 63 days vs. 71 days) between cats treated with CHOP-3w and CHOP-25, respectively. In CHOP-3w treated cats, maximal response was significantly associated with overall survival (P<0.0001).Conclusions and relevanceThere were no statistically significant differences in PFS and OS between cats treated with CHOP-25 and a less frequent CHOP protocol (CHOP-3w). Achieving complete remission on CHOP-3w led to longer survival. The CHOP-3w protocol may encourage owners of cats with large cell lymphoma who want to avoid weekly or bi-weekly veterinary visits to pursue multiagent chemotherapy for their cat.",
       "categories": [
         "oncology"
-      ]
-    },
-    {
-      "pmid": "43113611",
-      "title": "EXPRESS: Cytauxzoonosis on the run in Central Europe: four likely autochthonous cases in Germany.",
-      "journal": "Journal of Feline Medicine and Surgery",
-      "authors": "Geisen V, Pantchev N, Urban C, Lambach Y, Nather S, Acke E, W&#xfc;lfing K, Hartmann K, Bergmann M",
-      "date": "2026 11 30",
-      "dateObject": "2026 11 30",
-      "abstract": "ObjectivesFeline Cytauxzoon (C.) spp. infections have only recently been recognized in Europe, and to date only a single case has been reported in Germany. This case series describes four likely autochthonous cases of Cytauxzoon spp. infection in domestic cats in Germany.MethodsCytauxzoon spp. infection was confirmed by species-specific PCR in three cats and by Piroplasmida PCR followed by sequencing of C. europaeus in one.ResultsClinical signs were predominantly non-specific and included lethargy, anorexia, and weight loss. All cats had moderate to severe anaemia, with one cat showing marked neutropenia. Serum biochemistry revealed only mild abnormalities, presumably related to other comorbidities. Co-infections included feline immunodeficiency virus (n=2) and feline leukaemia virus (n=1). Treatment was documented in three cats: one received atovaquone and azithromycin and two received doxycycline. Persistent parasitaemia was documented in three cats (not assessed in one cat). Three cats died, and one cat was lost to follow-up. Based on the present data, the clinical relevance of European Cytauxzoon spp. remains unclear, as many clinical signs appeared more likely attributable to concurrent diseases and the prolonged course contrasted with the typically acute course of C. felis infection. However, all three cats with known outcomes died within few months, suggesting that C. europaeus, although less pathogenic than C. felis, could still represent an important comorbidity.Conclusion and relevanceThis case series provides further evidence supporting autochthonous transmission of Cytauxzoon spp. in domestic cats in Germany and suggests that infection is underdiagnosed. Although the clinical significance of infection remains unclear, it could contribute to disease severity in cats with concurrent disorders. Blood smear evaluation and PCR testing should be considered in suspected cases, particularly free-roaming cats. Potential blood donors should also be screened, as clinically healthy carriers occur. The frequent detection of retroviral co-infections warrants further investigation.",
-      "categories": [
-        "internalMedicine"
       ]
     },
     {
