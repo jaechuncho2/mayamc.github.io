@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T23:53:13.237Z",
+  "updated_at": "2026-12-21T00:24:55.025Z",
   "papers": [
     {
       "pmid": "43209083",
@@ -21,6 +21,18 @@
       "abstract": "The aim of the present study was to compare the sedative and cardiopulmonary effects after either intranasal (IN) or intramuscular (IM) administration of medetomidine in healthy male cats undergoing neutering. In total, 26 client-owned healthy cats aged 7-60 months with a median weight of 4&#x2009;kg (range 3-6) presented for neutering were included in this blinded, randomised, prospective clinical study. The cats were randomly assigned to two groups to receive medetomidine (40&#x2009;&#xb5;g/kg) via IN (16 cats) or IM (10 cats) administration. Sedation was scored during premedication (just before, and 10, 15 and 20&#x2009;min after medetomidine administration) and during recovery (at the moment of orotracheal extubation, and 1 and 2&#x2009;h after extubation) with a simple descriptive sedation scale (SDSS) ranging from 0 (no sedation) to 3 (maximum sedation) and a composite sedation scale (CSS) ranging from 0 (no sedation) to 19 (maximum sedation). Heart rate (HR), respiratory rate (RR), non-invasive arterial blood pressure and haemoglobin oxygen saturation (SpO 2 ) were recorded at the same time points as sedation was assessed. Sedation scores significantly increased for both groups at all time points after medetomidine administration; however, maximum sedation score was higher and achieved earlier in cats in the IM group than in the IN group (CSSmax 16 (range 13-17) at T CSSmax 18&#x2009;min (range 10-20) vs 14 (range 9-17) at 20&#x2009;min (range 15-20), respectively). HR significantly decreased in both groups after medetomidine administration, but the reduction was less pronounced and shorter in the IN group. In terms of adverse effects, sneezing, swallowing and vomiting were significantly increased immediately after IN administration. IN medetomidine (40&#x2009;&#xb5;g/kg) can be an alternative, non-invasive route to IM administration for premedicating healthy cats before general anaesthesia for neutering. IN medetomidine premedication produced sufficient sedation with a slower onset and shorter duration but fewer cardiovascular effects compared with IM administration in cats.",
       "categories": [
         "cardiology",
+        "internalMedicine"
+      ]
+    },
+    {
+      "pmid": "43214050",
+      "title": "Corrigendum to \"Renal scintigraphy as an early and efficient method for detecting loss of renal function in a cat\".",
+      "journal": "JFMS Open Reports",
+      "authors": "",
+      "date": "2026 12 19",
+      "dateObject": "2026 12 19",
+      "abstract": "[This corrects the article DOI: 10.1177/20551169211062551.].",
+      "categories": [
         "internalMedicine"
       ]
     },
@@ -3007,18 +3019,6 @@
       "categories": [
         "internalMedicine",
         "neurology"
-      ]
-    },
-    {
-      "pmid": "42973744",
-      "title": "A case of pseudo-obstruction in a cat associated with amebiasis.",
-      "journal": "JFMS Open Reports",
-      "authors": "de Sousa Filho RP, Lopes Neto BE, Ferreira CB, Sampaio KO",
-      "date": "2026 11 03",
-      "dateObject": "2026 11 03",
-      "abstract": "This report describes a 9-year-old, spayed female domestic shorthair cat presenting with a 7-day history of anorexia and previous chronic constipation. Clinical examination revealed abdominal distension and discomfort. Radiographic and ultrasonographic imaging showed severe, generalized gaseous distension of the entire gastrointestinal tract without evidence of mechanical obstruction. An exploratory celiotomy confirmed severe, non-obstructive dilation of the stomach and intestines, with aperistalsis of the ileum and large intestine. Histopathological analysis of intestinal biopsies revealed neuritis and necrosis of the myenteric plexus, along with the presence of protozoan trophozoites consistent with Entamoeba histolytica . These findings led to a diagnosis of intestinal pseudo-obstruction secondary to amebiasis-associated ganglionitis. Treatment was initiated with pyridostigmine, an acetylcholinesterase inhibitor, and metronidazole. The cat responded favorably, with resolution of clinical signs and normalization of defecation. This case documents a rare instance of intestinal pseudo-obstruction in a cat, uniquely associating it with amebiasis and demonstrating a successful therapeutic outcome with pyridostigmine. To our knowledge, this is the first report of intestinal pseudo-obstruction associated with amebiasis in a feline patient. Furthermore, it adds to the limited literature on the successful use of pyridostigmine for treating severe gastrointestinal dysmotility in cats, offering a potential therapeutic option for this challenging condition.",
-      "categories": [
-        "internalMedicine"
       ]
     },
     {
