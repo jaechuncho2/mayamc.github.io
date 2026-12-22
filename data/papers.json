@@ -1,14 +1,24 @@
 {
-  "updated_at": "2026-12-21T00:24:55.025Z",
+  "updated_at": "2026-12-22T02:41:25.397Z",
   "papers": [
     {
-      "pmid": "43209083",
-      "title": "Correction to: Effect of simethicone on visualization quality and capsule transit time during video capsule endoscopy in healthy dogs.",
-      "journal": "Journal of Veterinary Internal Medicine",
-      "authors": "",
-      "date": "2026 12 19",
-      "dateObject": "2026 12 19",
+      "pmid": "43140172",
+      "title": "Retraction Note: Characterizing circulating nucleosomes in the plasma of dogs with hemangiosarcoma.",
+      "journal": "BMC Veterinary Research",
+      "authors": "Wilson-Robles H, Miller T, Jarvis J, Terrell J, Kelly TK, Bygott T, Bougoussa M",
+      "date": "2026 12 21",
+      "dateObject": "2026 12 21",
       "abstract": "",
+      "categories": []
+    },
+    {
+      "pmid": "43212583",
+      "title": "Diagnostic utility of a loop-mediated isothermal amplification test for rapid detection of Babesia gibsoni in canine blood samples.",
+      "journal": "BMC Veterinary Research",
+      "authors": "Liu C, Wang T, Lu X, Serrano AFR, Tan S, Adaszek &#x141;, Barrs VR, B&#x119;czkowski PM",
+      "date": "2026 12 21",
+      "dateObject": "2026 12 21",
+      "abstract": "Tick-borne diseases caused by pathogens such as Babesia gibsoni are important causes of morbidity and mortality in dogs. Current molecular diagnostic tests typically require sample submission to centralised laboratory facilities, which can be costly and long turnaround times may delay the diagnosis and subsequent treatment decisions. Here, we evaluated an in-house isothermal nucleic acid amplification test (in-house INAAT) based on one-pot loop probe-mediated isothermal amplification (oLAMP), coupled with a qualitative lateral flow assay (LFA) readout, capable of detecting Babesia gibsoni at the point-of-care in 30 min. Diagnostic performance was assessed in 153 archived blood samples from dogs with suspected tick-borne disease, and results were compared with a reference quantitative PCR (qPCR) assay. The results of the in-house INAAT were fully concordant with those of the qPCR assay, yielding 100% (33/33) sensitivity [95% CI 89.6 - 100%], 100% (120/120) specificity [95% CI 96.9 - 100%], and overall accuracy of 100% [95 CI 97.6%-100%]. Inter-reader agreement was almost perfect (&#x3ba;&#x2009;=&#x2009;0.98), with agreement in 152/153 (99.3%) tests. The test evaluated in this study demonstrated complete agreement with qPCR for targeted molecular detection of Babesia gibsoni in archived whole blood samples. Prospective studies using freshly collected samples are required to confirm its performance under routine point-of-care conditions.",
       "categories": []
     },
     {
@@ -16,8 +26,8 @@
       "title": "Effects of intramuscular and intranasal administration of medetomidine on sedation and some cardiopulmonary variables in healthy cats.",
       "journal": "Journal of Feline Medicine and Surgery",
       "authors": "Sarr&#xe0; Ferrer M, Faucher S, Giry M, Didier C, Schauvliege S, Verwaerde P, Jourdan G",
-      "date": "2026 12 19",
-      "dateObject": "2026 12 19",
+      "date": "2026 12 21",
+      "dateObject": "2026 12 21",
       "abstract": "The aim of the present study was to compare the sedative and cardiopulmonary effects after either intranasal (IN) or intramuscular (IM) administration of medetomidine in healthy male cats undergoing neutering. In total, 26 client-owned healthy cats aged 7-60 months with a median weight of 4&#x2009;kg (range 3-6) presented for neutering were included in this blinded, randomised, prospective clinical study. The cats were randomly assigned to two groups to receive medetomidine (40&#x2009;&#xb5;g/kg) via IN (16 cats) or IM (10 cats) administration. Sedation was scored during premedication (just before, and 10, 15 and 20&#x2009;min after medetomidine administration) and during recovery (at the moment of orotracheal extubation, and 1 and 2&#x2009;h after extubation) with a simple descriptive sedation scale (SDSS) ranging from 0 (no sedation) to 3 (maximum sedation) and a composite sedation scale (CSS) ranging from 0 (no sedation) to 19 (maximum sedation). Heart rate (HR), respiratory rate (RR), non-invasive arterial blood pressure and haemoglobin oxygen saturation (SpO 2 ) were recorded at the same time points as sedation was assessed. Sedation scores significantly increased for both groups at all time points after medetomidine administration; however, maximum sedation score was higher and achieved earlier in cats in the IM group than in the IN group (CSSmax 16 (range 13-17) at T CSSmax 18&#x2009;min (range 10-20) vs 14 (range 9-17) at 20&#x2009;min (range 15-20), respectively). HR significantly decreased in both groups after medetomidine administration, but the reduction was less pronounced and shorter in the IN group. In terms of adverse effects, sneezing, swallowing and vomiting were significantly increased immediately after IN administration. IN medetomidine (40&#x2009;&#xb5;g/kg) can be an alternative, non-invasive route to IM administration for premedicating healthy cats before general anaesthesia for neutering. IN medetomidine premedication produced sufficient sedation with a slower onset and shorter duration but fewer cardiovascular effects compared with IM administration in cats.",
       "categories": [
         "cardiology",
@@ -29,12 +39,22 @@
       "title": "Corrigendum to \"Renal scintigraphy as an early and efficient method for detecting loss of renal function in a cat\".",
       "journal": "JFMS Open Reports",
       "authors": "",
-      "date": "2026 12 19",
-      "dateObject": "2026 12 19",
+      "date": "2026 12 21",
+      "dateObject": "2026 12 21",
       "abstract": "[This corrects the article DOI: 10.1177/20551169211062551.].",
       "categories": [
         "internalMedicine"
       ]
+    },
+    {
+      "pmid": "43209083",
+      "title": "Correction to: Effect of simethicone on visualization quality and capsule transit time during video capsule endoscopy in healthy dogs.",
+      "journal": "Journal of Veterinary Internal Medicine",
+      "authors": "",
+      "date": "2026 12 19",
+      "dateObject": "2026 12 19",
+      "abstract": "",
+      "categories": []
     },
     {
       "pmid": "43210927",
@@ -107,26 +127,6 @@
         "surgery",
         "neurology"
       ]
-    },
-    {
-      "pmid": "43140172",
-      "title": "Retraction Note: Characterizing circulating nucleosomes in the plasma of dogs with hemangiosarcoma.",
-      "journal": "BMC Veterinary Research",
-      "authors": "Wilson-Robles H, Miller T, Jarvis J, Terrell J, Kelly TK, Bygott T, Bougoussa M",
-      "date": "2026 12 18",
-      "dateObject": "2026 12 18",
-      "abstract": "",
-      "categories": []
-    },
-    {
-      "pmid": "43212583",
-      "title": "Diagnostic utility of a loop-mediated isothermal amplification test for rapid detection of Babesia gibsoni in canine blood samples.",
-      "journal": "BMC Veterinary Research",
-      "authors": "Liu C, Wang T, Lu X, Serrano AFR, Tan S, Adaszek &#x141;, Barrs VR, B&#x119;czkowski PM",
-      "date": "2026 12 18",
-      "dateObject": "2026 12 18",
-      "abstract": "Tick-borne diseases caused by pathogens such as Babesia gibsoni are important causes of morbidity and mortality in dogs. Current molecular diagnostic tests typically require sample submission to centralised laboratory facilities, which can be costly and long turnaround times may delay the diagnosis and subsequent treatment decisions. Here, we evaluated an in-house isothermal nucleic acid amplification test (in-house INAAT) based on one-pot loop probe-mediated isothermal amplification (oLAMP), coupled with a qualitative lateral flow assay (LFA) readout, capable of detecting Babesia gibsoni at the point-of-care in 30 min. Diagnostic performance was assessed in 153 archived blood samples from dogs with suspected tick-borne disease, and results were compared with a reference quantitative PCR (qPCR) assay. The results of the in-house INAAT were fully concordant with those of the qPCR assay, yielding 100% (33/33) sensitivity [95% CI 89.6 - 100%], 100% (120/120) specificity [95% CI 96.9 - 100%], and overall accuracy of 100% [95 CI 97.6%-100%]. Inter-reader agreement was almost perfect (&#x3ba;&#x2009;=&#x2009;0.98), with agreement in 152/153 (99.3%) tests. The test evaluated in this study demonstrated complete agreement with qPCR for targeted molecular detection of Babesia gibsoni in archived whole blood samples. Prospective studies using freshly collected samples are required to confirm its performance under routine point-of-care conditions.",
-      "categories": []
     },
     {
       "pmid": "43193745",
