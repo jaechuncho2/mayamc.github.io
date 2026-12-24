@@ -1,6 +1,46 @@
 {
-  "updated_at": "2026-12-23T01:25:24.086Z",
+  "updated_at": "2026-12-24T01:29:45.642Z",
   "papers": [
+    {
+      "pmid": "43229178",
+      "title": "Effect of lidocaine pharmacopuncture and lidocaine constant rate infusion on perioperative analgesia and interleukin levels in dogs undergoing ovariohysterectomy.",
+      "journal": "BMC Veterinary Research",
+      "authors": "Nic&#xe1;cio IPGA, Luna SPL, Gonsalves M, Peruchi LG, Nic&#xe1;cio GM, Zanelli GR, Armani DJC, Cassu RN",
+      "date": "2026 12 23",
+      "dateObject": "2026 12 23",
+      "abstract": "Administration of lidocaine at acupuncture points has been shown to reduce analgesic requirements and cytokine levels in human surgical patients. This study aimed to compare the effect of lidocaine pharmacopuncture and lidocaine constant rate infusion (CRI) on perioperative analgesia and serum interleukin levels in bitches undergoing ovariohysterectomy. Following methadone (0.3 mg/kg IM) administration, anesthesia was induced with propofol intravenously dosed to effect and maintained with isoflurane. After intubation, 27 dogs were randomly assigned (n = 9 per group) to receive lidocaine (1 mg/kg) at the Stomach 36 and Spleen 6 acupoints (LAP group), lidocaine CRI (2 mg/kg; 50 &#xb5;g/kg/min; LIV group), or saline CRI (2 mL/kg; 2 mL/kg/min; SAL group). Intraoperatively, cardiopulmonary variables, anesthetic and analgesic requirements were monitored. Fentanyl (2.5 &#xb5;g/kg) was given to control cardiovascular responses to surgical stimulation. Sedation and pain were assessed preoperatively and at predetermined time points up to 24 h post-extubation using sedation scoring and the short form of the Glasgow Composite Measure Pain Scale (CMPS-SF). Methadone (0.3 mg/kg, IM) was administered as rescue analgesia when the CMPS-SF score was &#x2265; 6/24 or &#x2265; 5/20 when mobility could not be assessed. Serum interleukin (IL-6 and IL-10) concentrations were measured preoperatively and 24 h post-surgery. Data were analyzed using Fisher's exact test, Wilcoxon and Friedman tests (p < 0.05). Cardiopulmonary variables, isoflurane requirements, interleukin levels, pain, and sedation scores did not differ among groups, while perioperative analgesic requirements were lower in the LAP than in SAL group (p = 0.049). Analgesic intervention was required in 1/9 dogs in the LAP group (fentanyl and methadone, n = 1), 5/9 in the LIV group (fentanyl and methadone, n = 3; methadone, n = 2), and 6/9 in the SAL group (fentanyl, n = 3; fentanyl and methadone, n = 1; methadone, n = 2). Compared with baseline, IL-6 decreased postoperatively only in the LAP group (p = 0.031). Lidocaine pharmacopuncture resulted in lower analgesic requirements than other treatments, with a significant difference only compared with saline CRI, and was associated with lower IL-6 levels 24 h after surgery than preoperative values.",
+      "categories": [
+        "cardiology",
+        "surgery"
+      ]
+    },
+    {
+      "pmid": "43229171",
+      "title": "Association between decreased secretory leukocyte protease inhibitors expression and multifocal lesions.",
+      "journal": "BMC Veterinary Research",
+      "authors": "Iwasaki H, Tanaka T, Tomihari M, Hasegawa T",
+      "date": "2026 12 23",
+      "dateObject": "2026 12 23",
+      "abstract": "Downregulation of secretory leukocyte protease inhibitors (SLPI) in human hepatocellular carcinoma (HCC) is associated with poor prognosis. We previously reported the upregulation of SLPI in canine HCC, which showed strong enhancement on arterial-phase computed tomography (CT). However, the relationship between the enhancement pattern of canine HCC on arterial-phase CT and prognosis remains unclear. Canine hepatocellular adenoma (HCA) displays enhancement patterns similar to those of HCC on arterial-phase CT. We hypothesized that SLPI expression is associated with arterial-phase enhancement, presence of multiple hepatic lesions, and prognosis. Dogs with HCC (n&#x2009;=&#x2009;9) and HCA (n&#x2009;=&#x2009;4) were selected for the study. Resected HCC was classified as either enhancement or non-enhancement, and the number of hepatic lesions in HCC and HCA was classified as solitary or multiple on CT. The prognosis was evaluated over a 15-month postoperative follow-up period. Real-time quantitative polymerase chain reaction and enzyme-linked immunosorbent assay for SLPI were performed on resected tumors and adjacent normal liver tissues. Dogs were classified as having enhancement HCC (n&#x2009;=&#x2009;3), non-enhancement HCC (n&#x2009;=&#x2009;6), or enhancement HCA (n&#x2009;=&#x2009;4). SLPI mRNA differed significantly among enhancement HCC, non-enhancement HCC, and HCA (p&#x2009;=&#x2009;0.02, &#x3b5;&#xb2; = 0.58). Tumor/normal SLPI protein ratios showed no significant differences among the three groups (p&#x2009;=&#x2009;0.73, &#x3b5;&#xb2; = 0). In two non-enhancement HCC and two HCA cases, SLPI showed discrepancies between mRNA and protein expression levels. In HCC, multiple lesions significantly occurred in low SLPI ratio cases (p&#x2009;=&#x2009;0.048, &#x3a6;&#x2009;=&#x2009;0.8). SLPI expression showed no significant association with recurrence or metastasis in either tumor type. Decreased SLPI expression may be associated with multifocal hepatic lesions or masses.",
+      "categories": [
+        "internalMedicine",
+        "oncology",
+        "surgery"
+      ]
+    },
+    {
+      "pmid": "43229777",
+      "title": "Histological Regression of Neoplasia Associated With Lokivetmab and Concurrent Immunomodulatory Therapies in Two Dogs With Canine Cutaneous Epitheliotropic T-Cell Lymphoma.",
+      "journal": "Veterinary Dermatology",
+      "authors": "Asakura T, Mitsui I, Baba Y, Machida Y, Nibe K, Osumi T",
+      "date": "2026 12 23",
+      "dateObject": "2026 12 23",
+      "abstract": "In two dogs with cutaneous epitheliotropic T-cell lymphoma, off-label lokivetmab administered concurrently with other immunomodulatory therapy rapidly relieved severe pruritus and was associated with partial regression of skin lesions; follow-up biopsy samples showed no neoplastic cells, suggesting a potential adjunct benefit beyond pruritus control. Prospective studies with larger cohorts are needed.",
+      "categories": [
+        "oncology",
+        "dermatology"
+      ]
+    },
     {
       "pmid": "43225714",
       "title": "Association between etiology and outcome: a retrospective study of hyperthermia in dogs.",
@@ -71,16 +111,6 @@
       "categories": []
     },
     {
-      "pmid": "43224352",
-      "title": "Computed tomographic assessment of congenital bone fusions in the thoracic vertebral column in 51 French bulldogs.",
-      "journal": "BMC Veterinary Research",
-      "authors": "Komsta R, &#x141;ojszczyk A, Kubiak-Nowak D, Jagie&#x142;a-Wochnik A, D&#x119;biak P, Bartoszek P, Twardowski P",
-      "date": "2026 12 22",
-      "dateObject": "2026 12 22",
-      "abstract": "Congenital vertebral malformations are frequently identified on computed tomographic examinations in French bulldogs. However, little information is available regarding congenital bone fusion in the thoracic vertebral column in this breed. The primary aim of this study was to characterize the types and determine the prevalence of congenital bone fusion affecting the thoracic vertebral column in French bulldogs. The secondary aim was to identify the thoracic vertebral malformations most commonly observed with congenital bone fusion and to evaluate the presence of kyphosis and scoliosis. Computed tomographic scans of 51 dogs with congenital bone fusion in the thoracic vertebral column were evaluated. These scans revealed failure of vertebra formation in 18 dogs (35.3%) (partially segmented hemivertebra in 14 dogs, non-segmented hemivertebra in 4 dogs), congenital fused dorsal spinous processes in 38 dogs (74.5%), and costo-vertebral synostosis in 9 dogs (17.6%). Partially segmented hemivertebrae were most commonly observed at the T11-T12 vertebral segment (42.9% of affected dogs), followed by the T10-T11 vertebral segment (28.6%). Non-segmented hemivertebrae consistently resulted in fusion of 3 vertebrae between T10 and L1. Congenital fused dorsal spinous processes were most commonly identified at the T8-T9 vertebral segment (47.3% of affected dogs), followed by the T7-T8 vertebral segment (34.2%). Notably, 12 of the dogs exhibited multiple congenital bone fusion types in their thoracic vertebral column, with fused dorsal spinous processes present in 11 cases. The most common vertebral malformations occurring within the congenital bone fusion were ventral and median aplasia of the vertebral body (39.2%), ventral and median hypoplasia of the vertebral body (37.2%), and short vertebra (35.3%). Kyphosis was diagnosed in 12 dogs, whereas scoliosis in 1 dog. Congenital bone fusion in the thoracic vertebral column occurred in various forms and predominantly affected the middle and caudal thoracic vertebrae. Kyphosis and scoliosis were frequently identified in dogs with congenital bone fusion of the thoracic vertebrae. A further study is necessary to assess the clinical significance of different types of bone fusions in the thoracic vertebral column in French bulldogs.",
-      "categories": []
-    },
-    {
       "pmid": "43226194",
       "title": "EXPRESS: Clinical outcomes of refractory feline chronic gingivostomatitis (caudal stomatitis) treated with oromucosal recombinant feline interferon omega: a retrospective study.",
       "journal": "Journal of Feline Medicine and Surgery",
@@ -124,16 +154,6 @@
       "date": "2026 12 21",
       "dateObject": "2026 12 21",
       "abstract": "",
-      "categories": []
-    },
-    {
-      "pmid": "43212583",
-      "title": "Diagnostic utility of a loop-mediated isothermal amplification test for rapid detection of Babesia gibsoni in canine blood samples.",
-      "journal": "BMC Veterinary Research",
-      "authors": "Liu C, Wang T, Lu X, Serrano AFR, Tan S, Adaszek &#x141;, Barrs VR, B&#x119;czkowski PM",
-      "date": "2026 12 21",
-      "dateObject": "2026 12 21",
-      "abstract": "Tick-borne diseases caused by pathogens such as Babesia gibsoni are important causes of morbidity and mortality in dogs. Current molecular diagnostic tests typically require sample submission to centralised laboratory facilities, which can be costly and long turnaround times may delay the diagnosis and subsequent treatment decisions. Here, we evaluated an in-house isothermal nucleic acid amplification test (in-house INAAT) based on one-pot loop probe-mediated isothermal amplification (oLAMP), coupled with a qualitative lateral flow assay (LFA) readout, capable of detecting Babesia gibsoni at the point-of-care in 30 min. Diagnostic performance was assessed in 153 archived blood samples from dogs with suspected tick-borne disease, and results were compared with a reference quantitative PCR (qPCR) assay. The results of the in-house INAAT were fully concordant with those of the qPCR assay, yielding 100% (33/33) sensitivity [95% CI 89.6 - 100%], 100% (120/120) specificity [95% CI 96.9 - 100%], and overall accuracy of 100% [95 CI 97.6%-100%]. Inter-reader agreement was almost perfect (&#x3ba;&#x2009;=&#x2009;0.98), with agreement in 152/153 (99.3%) tests. The test evaluated in this study demonstrated complete agreement with qPCR for targeted molecular detection of Babesia gibsoni in archived whole blood samples. Prospective studies using freshly collected samples are required to confirm its performance under routine point-of-care conditions.",
       "categories": []
     },
     {
@@ -2682,18 +2702,6 @@
       "dateObject": "2026 11 10",
       "abstract": "Symmetrical lupoid onychodystrophy (SLO) is a complex disease that exclusively affects the claws of dogs and represents a therapeutic challenge. Biopsy sampling of the third phalanx for histopathological evaluation has historically been the recommended diagnostic test, yet clinical diagnosis is currently encouraged. Numerous treatment protocols of varying success have been proposed for dogs with this condition. The goals of this study are to report clinical findings, treatment protocols and outcomes of dogs with SLO, to propose a rationale for the clinical diagnosis and to discuss therapies for SLO. Thirty-one dogs examined at a veterinary hospital from May 2004 to April 2024. Retrospective analysis of medical records from dogs diagnosed with SLO. The average age of dogs at disease onset and diagnosis was 7&#x2009;years old. Nineteen breeds were represented. Thirty dogs were clinically diagnosed with SLO, mostly presenting with onychodystrophy and onychomadesis, and in one a biopsy sample was collected. Different therapeutic combinations including tetracyclines alone or with niacinamide, pentoxifylline, essential fatty acids (EFAs), vitamin E, biotin and ciclosporin were used for the initial and/or maintenance treatment of SLO. The distinctive presentation of SLO supports its clinical diagnosis. Medical treatment seems to support a favourable long-term outcome, despite the wide variation in protocols and doses. EFAs were commonly used as initial and maintenance therapy, and tetracyclines could often be excluded from the treatment protocol, thus complying with good antimicrobial stewardship practice.",
       "categories": []
-    },
-    {
-      "pmid": "42554028",
-      "title": "A Retrospective Comparison of Survival, Tumour Reduction and Relapse Outcomes Following Oclacitinib and CCNU Treatment in Dogs With Canine Epitheliotropic T-Cell Lymphoma.",
-      "journal": "Veterinary Dermatology",
-      "authors": "Shen GB, Dehcheshmeh MM, Ebrahimie E, Knight E, Trott DJ, Shipstone M",
-      "date": "2026 11 10",
-      "dateObject": "2026 11 10",
-      "abstract": "Canine epitheliotropic T-cell lymphoma (CETL) is an aggressive and generally incurable disease in dogs. CCNU (lomustine) is commonly used for management, even though it carries a significant risk of adverse effects. Several reports describe oclacitinib producing clinical improvement in affected dogs, yet comparative data between the two treatments are lacking. To compare the clinical outcomes in dogs with CETL treated with oclacitinib or CCNU, focussing on tumour reduction (response), survival time and time-to-relapse. This retrospective review (2008-2024) included 23 client-owned dogs with confirmed CETL treated with either CCNU (n&#x2009;=&#x2009;11) or oclacitinib (n&#x2009;=&#x2009;12). Outcomes included response (reduction in measurable tumour burden), survival (time from histopathological diagnosis to death) and time-to-relapse (for dogs with complete or good responses). Clinical presentation and adverse effects also were recorded. Additionally, sex, age and weight were compared between treatment groups to investigate potential confounding factors. No statistically significant differences were identified between oclacitinib and CCNU for response, survival or time-to-relapse (p&#x2009;>&#x2009;0.05 for all). Kaplan-Meier survival analysis showed no significant difference in overall survival (log-rank test, p&#x2009;=&#x2009;0.20). Oclacitinib was associated with fewer adverse effects and reduced monitoring intensity. These findings suggest oclacitinib may offer outcomes comparable to CCNU for CETL, with fewer adverse effects and less intensive monitoring. The small, retrospective sample limits firm conclusions, yet these results indicate that oclacitinib could be a reasonable, possibly safer palliative option warranting further prospective study.",
-      "categories": [
-        "oncology"
-      ]
     },
     {
       "pmid": "43004045",
