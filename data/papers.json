@@ -1,6 +1,43 @@
 {
-  "updated_at": "2026-12-24T01:29:45.642Z",
+  "updated_at": "2026-12-25T01:21:22.342Z",
   "papers": [
+    {
+      "pmid": "43237433",
+      "title": "Giant aneurysm of the left atrium and appendage in a cat with a hypertrophic cardiomyopathy phenotype.",
+      "journal": "Journal of Veterinary Internal Medicine",
+      "authors": "Goodrich S, Sarcinella F, Dean J, Tursi M",
+      "date": "2026 12 24",
+      "dateObject": "2026 12 24",
+      "abstract": "Distinguishing between a left atrial aneurysm and a left atrial appendage aneurysm might be challenging when both structures are extensively dilated. This condition has not been described in cats. This case report describes the clinical, echocardiographic, and necropsy findings in a young cat presenting with pleural effusion and subsequent sudden death, diagnosed with hypertrophic cardiomyopathy, mitral valve apparatus abnormalities, and a giant aneurysm of the left atrium and appendage.",
+      "categories": [
+        "cardiology",
+        "internalMedicine"
+      ]
+    },
+    {
+      "pmid": "43237432",
+      "title": "Expanding the genetic and clinical spectrum of mucopolysaccharidosis type I in dogs by identification of three novel pathogenic IDUA variants.",
+      "journal": "Journal of Veterinary Internal Medicine",
+      "authors": "Yu Y, Werner P, Berger-Robinson K, Bogle RG, Benetato M, Reinstein S, McCarty M, Niggel JK, Murgiano L, Assenmacher CA, Zhang H, Young SP, Mai W, Aguirre GD, Casal ML",
+      "date": "2026 12 24",
+      "dateObject": "2026 12 24",
+      "abstract": "Mucopolysaccharidoses are a group of inherited lysosomal storage diseases. Mucopolysaccharidosis type I (MPS I) has been reported in dogs, but the clinical and genetic spectrum of MPS I in dogs remains unclear, with only a few pathogenic variants reported. Identify disease-associated variants in dogs with MPS I and characterize the associated clinical, biochemical, and genetic findings to expand current understanding of the genetic and phenotypic variability in dogs with MPS I. Five client-owned dogs diagnosed with MPS I across three ancestry backgrounds. Clinical and biochemical findings were described, with radiographic and histopathologic data included when available. A candidate gene approach using PCR followed by sequencing was used to identify disease-associated variants. Corneal clouding and joint laxity were noted in all five dogs. Additional findings, including facial abnormalities, stunted growth, heart murmurs, cytoplasmic abnormalities of leukocytes, and morphologic vertebral abnormalities were recorded in some cases. Three novel homozygous variants in the IDUA gene were identified and considered pathogenic: a single nucleotide deletion (c.164del; p.(Leu55ArgfsTer52)) in two American Pit Bull Terrier dogs, a nonsense single nucleotide variant (c.892G&#xa0;>&#xa0;T; p.(Glu298Ter)) in two mixed breed dogs resembling American Pit Bull Terriers, and an 8-bp deletion (c.21_28del; p.(Pro9GlyfsTer50)) in a mixed breed dog with strong Siberian Husky ancestry. We identified three novel pathogenic IDUA variants and described the associated clinical phenotypes in dogs with MPS I, thereby expanding the recognized genetic and clinical spectrum of this disorder.",
+      "categories": [
+        "cardiology"
+      ]
+    },
+    {
+      "pmid": "43236268",
+      "title": "From human reproductive liquid biopsy to veterinary precision diagnostics: emerging molecular biomarkers, translational barriers, and clinical opportunities in dogs and cats.",
+      "journal": "Frontiers in Veterinary Science",
+      "authors": "Ro&#x219;ca P, Hri&#x21b;cu TD, Nechifor F, Burtan LC, Hri&#x21b;cu LD, Iv&#x103;nescu L, Boghian V, Be&#x219;chea Chiriac SI, Sp&#x103;taru MC",
+      "date": "2026 12 24",
+      "dateObject": "2026 12 24",
+      "abstract": "Reproductive liquid biopsy is an emerging approach for investigating molecular signals associated with fertility, gamete competence, and reproductive tissue communication. This narrative review examines human reproductive applications of cell-free DNA, cell-free RNA, microRNAs, extracellular vesicles, proteins, and integrated molecular profiling, and critically evaluates their potential translation to dogs and cats. The review distinguishes clinically established veterinary endocrine tests from experimental molecular discoveries and compares evidence from canine, feline, human, and other mammalian models. Particular attention is given to reproductive fluid sampling, infertility assessment, pregnancy monitoring, extracellular vesicle characterization, and the methodological limitations affecting cross-species interpretation. Although promising experimental findings support biological relevance, species-specific diagnostic accuracy and prospective clinical utility remain insufficiently established for most molecular liquid biopsy applications in companion animals. Standardized preanalytical procedures, clearly defined clinical endpoints, independent validation cohorts, and interpretable multi-omics models will be required before non-invasive reproductive molecular testing can enter routine veterinary practice.",
+      "categories": [
+        "internalMedicine"
+      ]
+    },
     {
       "pmid": "43229178",
       "title": "Effect of lidocaine pharmacopuncture and lidocaine constant rate infusion on perioperative analgesia and interleukin levels in dogs undergoing ovariohysterectomy.",
@@ -964,18 +1001,6 @@
       "categories": []
     },
     {
-      "pmid": "43162709",
-      "title": "Spontaneous resolution of traumatic chylothorax managed conservatively in a dog: a case report.",
-      "journal": "Frontiers in Veterinary Science",
-      "authors": "Saengsawang P, Bordelon JT, Smith MR, Lee JA",
-      "date": "2026 12 10",
-      "dateObject": "2026 12 10",
-      "abstract": "A 7-year-old intact male German Shepherd mix was presented for treatment of injuries suspected to be caused by vehicular trauma. The identified injuries included non-ambulatory paraparesis, hypovolemic shock, urethral rupture, and pelvic fractures. Four days after the trauma and the day following exploratory laparotomy and cystostomy tube placement, pleural effusion was noted. Diagnostic imaging confirmed pleural effusion, and fluid analysis was consistent with chylous effusion. The suspected traumatic chylothorax was managed through pleural evacuation with the placement of an indwelling thoracostomy tube and dietary modifications. At the 2-month follow-up, the patient had no recurrence of pleural effusion. This case highlights a potential conservative treatment approach for traumatic chylothorax secondary to blunt force trauma. It describes the first report of resolution of blunt traumatic chylothorax in a dog following conservative management.",
-      "categories": [
-        "internalMedicine"
-      ]
-    },
-    {
       "pmid": "43167265",
       "title": "EXPRESS: Right ventricular longitudinal systolic function in cats with restrictive versus obstructive respiratory disease.",
       "journal": "Journal of Feline Medicine and Surgery",
@@ -1668,31 +1693,6 @@
       "dateObject": "2026 12 01",
       "abstract": "In humans, hyperthyroidism leads to a catabolic state and increased albumin turnover resulting in up to 73% of human hyperthyroid patients being hypoalbuminemic. Hypoalbuminemia will be prevalent in hyperthyroid cats and associated with more severe hyperthyroidism. A total of 682 client-owned hyperthyroid cats. The electronic medical records of cats presented to the internal medicine service at a single hospital for 131I therapy between January 2019 and December 2024 were assessed. Cats were enrolled if they had a comprehensive pre-131I therapy screening. Cats were excluded if they had known or suspected comorbidities that cause protein loss. Serum albumin, creatinine, blood urea nitrogen, and TT4 concentrations were recorded at the pre-treatment screening, and 1-3 and 3-6&#xa0;months post-treatment. Cats were categorized as hypoalbuminemic (&#x2264;2.8&#xa0;g/dL) or normoalbuminemic, and hyperthyroidism severity was defined as mild (TT4, 2.5-6.5&#xa0;&#x3bc;g/dL), moderate (6.5-12&#xa0;&#x3bc;g/dL), or severe (>12&#xa0;&#x3bc;g/dL) at each time point. The correlation between nonparametrically distributed numerical variables was calculated using Spearman's rank correlation coefficient. Only 52 cats (7.6%) were hypoalbuminemic before 131I therapy. Median (range) pre-treatment serum TT4, albumin, BUN, and creatinine concentrations were 7.7 (2.3-40) &#x3bc;g/dL, 3.4 (2.1-4.4) g/dL, 24 (11-70) mg/dL, and 1.1 (0.2-3.0) mg/dL, respectively. Serum albumin and creatinine concentrations were negatively correlated with TT4 concentrations (rho&#xa0;=&#xa0;-0.238, P&#xa0;<&#xa0;.001; rho&#xa0;=&#xa0;-0.443, P&#xa0;<&#xa0;.001, respectively). Eight (42.1%; 95% CI, 20.3%-66.5%) hypoalbuminemic cats were still hyperthyroid after treatment. Hypoalbuminemia was rare. However, hypoalbuminemia might be a prognostic indicator for 131I therapy success, but more information is needed.",
       "categories": []
-    },
-    {
-      "pmid": "43118146",
-      "title": "A survey of the management of chronic kidney disease in cats by European veterinarians.",
-      "journal": "Journal of Veterinary Internal Medicine",
-      "authors": "Magalh&#xe3;es TR, Louren&#xe7;o AL, Corbee RJ, Blanchard T, Pitropaki MN, Marcinowska A, Isidori M, Eppe J, Bj&#xf8;rnvad CR, Tegner C, Vajdovich P, Cabe&#xe7;as R, Queiroga FL",
-      "date": "2026 12 01",
-      "dateObject": "2026 12 01",
-      "abstract": "Chronic kidney disease (CKD) is a prevalent condition in cats, requiring long-term care. To describe how CKD in cats was being clinically managed in Europe. None. A cross-sectional questionnaire-based study involved veterinarians from 15 European countries who had diagnosed and treated &#x2265;1 cat with CKD in the preceding year. Previously published Portuguese data were included, and countries were grouped into 4 regions-Northern, Southern, Western, and Eastern Europe. Overall, 3275 entries were considered. Seventy-nine percent of veterinarians (n&#xa0;=&#xa0;2594/3275) did not assess blood pressure in all cases at diagnosis due to cost, measurement or interpretation difficulties, and lack of equipment. Renal diets were recommended by 99.1% (n&#xa0;=&#xa0;3244/3275) and typically introduced over &#x2264;2&#xa0;weeks. Among these, 57.3% (n&#xa0;=&#xa0;1859/3244) considered that these therapeutic foods represented >75% of most cats' daily feeding, with the lowest perceived acceptance in EE. Calcium channel blockers (49.0%, n&#xa0;=&#xa0;1605/3275) and angiotensin receptor blockers (59.8%, n&#xa0;=&#xa0;1957/3275) were the most prescribed drugs to treat hypertension and proteinuria, respectively. Subcutaneous fluid therapy and nutraceuticals/supplements were prescribed by 84.3% (n&#xa0;=&#xa0;2762/3275) and 72.7% (n&#xa0;=&#xa0;2382/3275) of the veterinarians surveyed, respectively, with the former being particularly popular in SE (92.0%, n&#xa0;=&#xa0;1045/1136) and the latter in EE (92.2%, n&#xa0;=&#xa0;343/372). Discrepancy between recommended and achieved monitoring frequency was detected in all regions, mainly due to financial constraints and cat stress. Country-specific strategies are needed to improve the management of CKD in Europe. Chronic kidney disease is a common condition in older cats, requiring lifelong care after diagnosis. To understand how it is managed in practice, an online questionnaire was designed for veterinarians from 16 European countries to complete. A total of 3275 responses were obtained, and the main findings were: &#x25cf; More than 3 out of 4 veterinarians surveyed did not always measure blood pressure when diagnosing kidney disease in cats. &#x25cf; Almost all respondents recommended a kidney diet, typically switching to the new food within 2&#xa0;weeks. &#x25cf; Giving fluids under the cat&#x2019;s skin, or recommending that owners give them at home, was common, particularly in Southern Europe. &#x25cf; Prescribing nutraceuticals and supplements to cats was also considered a frequent practice, especially in Eastern Europe. &#x25cf; Veterinarians from every European region reported that cats were brought back for check-ups less often than recommended, mainly because of the cost to the owner and the stress for the cat. &#x25cf; Key diagnostic and treatment practices for these cats varied by geographic region, supporting the need for different improvement strategies across countries.",
-      "categories": [
-        "internalMedicine",
-        "dermatology"
-      ]
-    },
-    {
-      "pmid": "43118145",
-      "title": "Dapagliflozin monotherapy for diabetes mellitus in a dog with mitotane-treated hypercortisolism.",
-      "journal": "Journal of Veterinary Internal Medicine",
-      "authors": "De Marco V, Gilor C",
-      "date": "2026 12 01",
-      "dateObject": "2026 12 01",
-      "abstract": "Hypercortisolism (HC) and diabetes mellitus (DM) often coexist in dogs and present a therapeutic challenge. Traditionally, DM secondary to HC has required lifelong insulin therapy. We describe a 7-year-old female spayed Yorkshire Terrier that developed DM after HC diagnosis. Initial treatment with trilostane and insulin failed to achieve control. Adjunctive therapy with the sodium-glucose cotransporter-2 inhibitor (SGLT2i) dapagliflozin markedly improved glycemia but HC signs persisted. Trilostane was then replaced by mitotane, achieving effective control of HC, after which recurrent hypoglycemia necessitated progressive reduction and eventual discontinuation of insulin therapy. The transition from insulin to SGLT2i required close monitoring and dose adjustments but resulted in a simpler, injection-free protocol that improved quality of life for both dog and owner. This case documents a zero requirement for exogenous insulin therapy in a dog with HC and DM after combined treatment with mitotane and a SGLT2i.",
-      "categories": [
-        "internalMedicine"
-      ]
     },
     {
       "pmid": "42785357",
