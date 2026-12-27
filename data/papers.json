@@ -1,6 +1,30 @@
 {
-  "updated_at": "2026-12-26T01:12:39.336Z",
+  "updated_at": "2026-12-27T00:51:27.364Z",
   "papers": [
+    {
+      "pmid": "42968215",
+      "title": "Feline granulocytic anaplasmosis in Europe: Anamnesis, clinicopathological abnormalities, bacterial DNA load, treatment, and outcome.",
+      "journal": "Journal of Feline Medicine and Surgery",
+      "authors": "Meyer L, Moritz A, Baneth G, Strube C, Jindal K, M&#xfc;ller E, Sch&#xe4;fer I",
+      "date": "2026 12 26",
+      "dateObject": "2026 12 26",
+      "abstract": "The aim of the present study was to investigate regionality, seasonality, clinicopathological parameters, treatment, and outcomes in cats with feline granulocytic anaplasmosis (FGA). FGA is caused by Anaplasma phagocytophilum . Fever and thrombocytopenia are the most common clinicopathological abnormalities. The database of a commercial laboratory was retrospectively screened for A phagocytophilum PCR results on EDTA blood submitted by European veterinarians between January 2022 and December 2025. Hematological data and bacterial DNA loads quantified by digital droplet PCR were analyzed. Questionnaires were sent to the veterinarians asking for underlying diseases, anamnesis, clinicopathological abnormalities, treatment, and outcome in cats with FGA. In total, 43/702 (6.1%) cats tested positive by A phagocytophilum PCR in Europe. Questionnaires were available for 29/43 (67.4%) cats, all of whom had outdoor access. Lethargy (n&#x2009;=&#x2009;23/29, 79.3%), anorexia (n&#x2009;=&#x2009;22/29, 75.9%), and fever (>39.5&#xb0;C, n&#x2009;=&#x2009;18/29, 62.0%) were the most reported findings. Thrombocytopenia was detected in 14/18 (77.8%) cats without concurrent diseases, anemia and leukopenia in 2/20 (10.0%) cats each, eosinopenia in 10/17 (58.8%), and lymphopenia in 8/17 (47.1%). The bacterial DNA load was available for 27/43 cats (25&#x2009;&#xd7;&#x2009;10 2 -87&#x2009;&#xd7;&#x2009;10 6 , median 124&#x2009;&#xd7;&#x2009;10 5 /ml EDTA blood), revealing no significant correlation with hematological parameters. Of 21 cats, 20 (95.2%) were treated with doxycycline and one (4.8%) with enrofloxacin. Uncomplicated course of disease was reported in 19/21 (90.5%) cats. In one cat treated with doxycycline for 10 days, another positive PCR was recorded 1 month later. Clinical signs recurred immediately in another cat treated with doxycycline for 5 days only. FGA should be considered in cats with outdoor access, lethargy, inappetence, and most often mild thrombocytopenia and/or anemia, regardless of fever. Infected cats usually responded well to doxycycline with individual relapses if treated for 10 days or fewer. Treatment for 14 days to clear the infection and PCR monitoring after finishing treatment are recommended.",
+      "categories": [
+        "internalMedicine"
+      ]
+    },
+    {
+      "pmid": "43242327",
+      "title": "Canine Immune Response Evaluation Criteria in Solid Tumours (ciRECIST): A Consensus Modification of the Veterinary Cooperative Oncology Group (cRECIST v1.0) for Use in Canine Trials Testing Immunotherapeutics.",
+      "journal": "Veterinary and Comparative Oncology",
+      "authors": "Al-Nadaf S, Brady RV, Johnson EG, Thamm DH, Vail DM, London CA, Rebhun RB",
+      "date": "2026 12 26",
+      "dateObject": "2026 12 26",
+      "abstract": "Canine Response Evaluation Criteria in Solid Tumours (cRECIST v1.0) provides a standardized framework for assessing antitumor treatment response in dogs. Adapted from human RECIST v1.1, cRECIST v1.0 does not require confirmation of progressive disease (PD) when evaluating response to conventional antitumor therapies. Immune-based therapies, however, can produce atypical response patterns, including pseudoprogression, in which apparent progression is followed by delayed and sometimes durable regression. Without confirmatory assessment, cRECIST v1.0 may misclassify pseudoprogression as PD, potentially prompting discontinuation of an effective therapy. In human oncology, the RECIST working group addressed this limitation through immune RECIST (iRECIST), which requires confirmation of initial progression before PD is determined. As canine immunotherapy trials expand, an analogous framework is needed. We propose canine immune RECIST (ciRECIST), an adaptation of iRECIST built on cRECIST v1.0, to standardize response assessments in canine immunotherapy trials. Key modifications include immune unconfirmed progressive disease (iUPD) and immune confirmed progressive disease (iCPD), required confirmatory assessment after iUPD, separate recording of new lesions from target and non-target lesions, a novel designation for immune delayed (complete or partial) response after confirmed progression (iCPD&#x2009;+&#x2009;iCR/iPR) and allowance of clearly defined lesions &#x2265;&#x2009;10&#x2009;mm on either thoracic radiographs or ultrasound as measurable disease. Like iRECIST, ciRECIST is intended to standardize trial data collection and reporting rather than to guide clinical practice, and recommends recording cRECIST v1.0 and ciRECIST responses in parallel at each assessment time point. Prospective validation will be required before ciRECIST can be considered an established standard for canine response assessment.",
+      "categories": [
+        "oncology"
+      ]
+    },
     {
       "pmid": "43237433",
       "title": "Giant aneurysm of the left atrium and appendage in a cat with a hypertrophic cardiomyopathy phenotype.",
@@ -372,18 +396,6 @@
       "abstract": "Left atrial (LA) reservoir strain (S_R), assessed by two-dimensional speckle-tracking echocardiography (2D-STE), reflects LA function and may reveal subtle alterations in LA mechanics in cats with American College of Veterinary Internal Medicine (ACVIM) stage B1 hypertrophic cardiomyopathy (HCM) compared with healthy cats. This study aimed to determine whether LA S_R differs between cats with HCM (stage B1) and healthy cats using 2D-STE. In total, 61 client-owned cats were retrospectively identified and included from medical databases. These cats were classified as healthy controls (stage A, n&#x2009;=&#x2009;30) or as having preclinical HCM (stage B1, n&#x2009;=&#x2009;31) according to ACVIM consensus guidelines. All cats underwent a comprehensive conventional echocardiographic examination, including two-dimensional, M-mode, color Doppler, pulsed-wave Doppler, and tissue Doppler imaging, as part of clinical care or screening protocols. Conventional two-dimensional assessment of LA size and function included the left atrium to aortic root ratio, LA diameter, LA area, LA fractional shortening, and LA ejection fraction. LA S_R was subsequently measured offline using automated function imaging software. Reproducibility was assessed via intra- and inter-observer intraclass correlation coefficients (ICCs). Receiver operating characteristic curve analysis was performed to compare the discriminatory performance of LA S_R and the evaluated LA variables between the predefined study groups. Cats with ACVIM stage B1 HCM had significantly lower LA S_R than healthy controls (19.0% (interquartile range (IQR) 14.5-22.0) vs 38.0% (IQR 30.25-42.50), respectively; P &#x2009;<0.001). LA S_R reproducibility was high, with an intra-observer ICC of 0.974 and an inter-observer ICC of 0.894. Assessment of LA S_R was feasible in cats with stage B1 HCM. LA S_R values differed between affected cats and healthy controls, with lower values observed in the affected group and good reproducibility. These findings suggest that LA S_R may provide complementary information on LA function in cats with this stage of disease.",
       "categories": [
         "cardiology"
-      ]
-    },
-    {
-      "pmid": "42751890",
-      "title": "Detection of Mycoplasma species and respiratory pathogens in cats with rhinitis and healthy cats.",
-      "journal": "Journal of Feline Medicine and Surgery",
-      "authors": "Deveci J, Schulz B, Kerner K, M&#xfc;ller E, Zablotski Y",
-      "date": "2026 12 18",
-      "dateObject": "2026 12 18",
-      "abstract": "The aim of the present study was to investigate the prevalence of Mycoplasma species in cats with rhinitis compared with healthy cats and to evaluate factors associated with detection. A total of 46 cats with rhinitis and 37 asymptomatic controls were prospectively enrolled. Nasal swabs were collected and PCR assays for Mycoplasma species, Mycoplasma felis , feline herpesvirus, feline calicivirus, Bordetella bronchiseptica , and Chlamydia species were performed. All Mycoplasma species-positive samples underwent species differentiation. PCR analysis revealed a significantly higher prevalence of Mycoplasma species in cats with rhinitis compared with healthy controls (19.6% vs 2.7%; P &#x2009;=&#x2009;0.040). M felis was detected in 41.3% of rhinitis cases but in none of the controls ( P &#x2009;=&#x2009;0.007). Feline herpesvirus was also significantly more prevalent in cats with rhinitis (19.6% vs 0%; P &#x2009;=&#x2009;0.034). Feline calicivirus and Chlamydia species did not differ significantly between groups. B bronchiseptica was not detected in either group. The findings support an association between Mycoplasma detection, particularly M felis , and feline rhinitis, suggesting clinical relevance of these organisms in feline upper respiratory tract disease. The observed co-detection of Mycoplasma and feline herpesvirus suggests potential viral-bacterial interactions in the pathogenesis of feline upper respiratory tract disease.",
-      "categories": [
-        "internalMedicine"
       ]
     },
     {
@@ -2902,18 +2914,6 @@
       "date": "2026 11 08",
       "dateObject": "2026 11 08",
       "abstract": "Companion canines need advances in therapeutic options for solid tumour malignancies. Natural killer (NK) cell infusions offer a promising treatment modality in canines with solid tumours. Autologous natural killer products are limited by dysfunctional immunity and a manufacturing process that delays care whereas allogeneic NK cells offer the possibility of 'off-the-shelf' therapy to be administered from healthy donors. Peripheral blood mononuclear cells (PBMCs) were isolated from healthy canine donors via density gradient separation. NK cells were expanded with recombinant human IL-2 and canine IL-21 with the addition of K562 feeder cells transfected with CD137 ligand and membrane bound human IL-15. Additional experiments included IL-12 during expansion. In&#xa0;vitro potency was assessed via co-culture with the D17-mKate2 canine osteosarcoma cell line. Three canines were enrolled in a phase 1 trial infusing ex&#xa0;vivo expanded allogeneic NK cells after lymphodepletion. Flow cytometric analysis confirmed successful expansion of canine NK cells with up to 50% of cells demonstrating NKp46+ after 14&#x2009;days. Residual T cell numbers varied based on donor. The addition of IL-12 led to increased NK cell expansion. Incucyte demonstrated potency with increasing osteosarcoma cell death at higher effector to target ratios. Three canines with metastatic/refractory solid tumours were successfully lymphodepleted and infused with allogeneic NK cell products. The canines tolerated the infusions well. Canine allogeneic NK cells were successfully expanded and activated ex&#xa0;vivo, demonstrated potency in&#xa0;vitro and safety in&#xa0;vivo. Further studies will optimise the NK cell product and escalate dosing to reach the maximal tolerable dose.",
-      "categories": [
-        "oncology"
-      ]
-    },
-    {
-      "pmid": "42429579",
-      "title": "Sentinel Lymph Node Mapping Identifies Variable Cervical Drainage and Metastatic Nodes Outside Traditional Sampling Sites in Canine Oromaxillofacial Tumours.",
-      "journal": "Veterinary and Comparative Oncology",
-      "authors": "Chrostek E, Lawrence J, Arzi B, Stewart N, Goldschmidt S",
-      "date": "2026 11 08",
-      "dateObject": "2026 11 08",
-      "abstract": "Sentinel lymph node mapping (SLNM) has emerged as a key technique to guide decisions regarding nodal extirpation in dogs with oromaxillofacial tumours. The primary aims of this retrospective study were to describe the clinical utility of indirect computed tomographic lymphangiography (ICTL) for SLNM in a large cohort of dogs, characterise variability in SLN drainage patterns by tumour location, and describe the distribution of metastatic lymph nodes (LNs) identified by SLNM guided cytology or pathology. SLN locations, cytology, and available histopathology were reported as descriptive data. ICTL data were evaluated for 77 oromaxillofacial tumours in 74 dogs. A median of 2 SLNs were identified per ICTL dataset with 92% having at least one SLN identified. The ipsilateral mandibular lymphocentrum was the most common drainage basin; however, contralateral or bilateral drainage was frequent, occurring in over 55% of rostral tumours. Lateralized tumours were associated with a higher frequency of ipsilateral mandibular SLN identification compared with non-lateralized tumours (p&#x2009;=&#x2009;0.0009). Of 68 dogs with malignant tumours, 10 (15%) had LN metastasis. Metastasis occurred in the SLN (n&#x2009;=&#x2009;8), outside the SLN (n&#x2009;=&#x2009;1), and in one dog without any identifiable SLNs. In 4 dogs (40%), metastasis extended beyond the ipsilateral lateral MLN; 3 dogs had metastasis exclusively in the medial retropharyngeal LNs. Among dogs with paired cytology and pathology, the false-negative rate of SLN cytology was 6.9%, potentially offering a low-morbidity screening method prior to LN extirpation. Future studies should seek to evaluate how SLNM with guided LN sampling influences patient outcomes, given its clinical feasibility.",
       "categories": [
         "oncology"
       ]
