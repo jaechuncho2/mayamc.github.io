@@ -1,6 +1,271 @@
 {
-  "updated_at": "2026-12-28T01:07:34.884Z",
+  "updated_at": "2026-12-29T03:42:57.811Z",
   "papers": [
+    {
+      "pmid": "43245396",
+      "title": "Independent predictors of short-term mortality in cats with hepatic lipidosis: a multicenter retrospective study of 162 cats.",
+      "journal": "Journal of Veterinary Internal Medicine",
+      "authors": "Petibon M, Brignon T, Maurey C, Canonne AM, Giampaolo T, Montier J, Krafft E, Mantelli M, Desquilbet L, Benchekroun G",
+      "date": "2026 12 28",
+      "dateObject": "2026 12 28",
+      "abstract": "Data to accurately predict short-term risk of death in cats with hepatic lipidosis (HL) are currently limited. Identify, at the time of diagnosis, independent predictors of death within 1&#xa0;month in cats diagnosed with HL. One hundred sixty-two cats diagnosed with HL. Retrospective multicenter observational cohort study from 3 teaching hospitals conducted between 2010 and 2023. Thirty-five potential predictors were selected based on the literature and known complications of HL. Univariable and multivariable logistic regressions using multiple imputation were performed to identify independent predictors of death within 1&#xa0;month. Mortality rate within 1&#xa0;month was 38% (62 cats). On univariable analysis, decreased mentation (crude odds ratio [95% confidence interval, CI]&#xa0;=&#xa0;3.87 [1.47-10.23]), decreased total protein concentration (3.23 [1.31-7.92]), and secondary HL (2.05 [1.07-3.93]) were significantly associated with death within 1&#xa0;month. On multivariable analysis, independent predictors were alanine aminotransferase (ALT) activity <3 times the upper reference interval (adjusted odds ratio [95% CI]&#xa0;=&#xa0;2.56 [1.18-5.56]), decreased mentation (6.15 [2.02-18.71]), decreased total protein concentration (3.56 [1.31-9.65]) and secondary HL (3.13 [1.46-6.72]). Decreased mentation, secondary HL, ALT activity <3 times the upper reference interval, and hypoproteinemia appear predictive of short-term mortality in cats with HL. Alanine aminotransferase activity <3 times the upper reference interval has not previously been associated with mortality in cats with HL; its clinical relevance and generalizability remain to be established.",
+      "categories": [
+        "internalMedicine"
+      ]
+    },
+    {
+      "pmid": "43245393",
+      "title": "Extracellular vesicle-associated tissue factor activity and clinical relevance of coagulation biomarkers in dogs with acute pancreatitis.",
+      "journal": "Journal of Veterinary Internal Medicine",
+      "authors": "Noda M, Takabayashi Y, Kawasaki R, Sakata A, Kawahara H, Okise J, Yoshimoto K, Sugimoto M, Mackman N, Nishio K, Shima M, Tatsumi K",
+      "date": "2026 12 28",
+      "dateObject": "2026 12 28",
+      "abstract": "Acute pancreatitis (AP) in dogs can lead to systemic complications including coagulopathy, but the mechanisms linking inflammation and coagulation abnormalities remain incompletely elucidated. Adapt and analytically validate an assay for extracellular vesicle-associated tissue factor (EV-TF) activity in canine plasma and explore its clinical relevance in AP. Thirty dogs with AP and 22 healthy control dogs. Activity of EV-TF was measured using an endpoint factor Xa generation assay adapted from a method developed for humans. Thrombin-antithrombin complex (TAT), fibrin/fibrinogen degradation products (FDP), D-dimer, hematology, and serum biochemistry were evaluated. Disease severity was assessed using the canine acute pancreatitis severity (CAPS) score. The CAPS scores were higher in 30-day non-survivors than in survivors. Preliminary analytical validation supported the feasibility of EV-TF activity measurement, but between-day reproducibility was suboptimal in some samples. Activity of EV-TF was higher in dogs with AP (median [range], 1.68 [0.0-44.57] pg/mL) than in healthy controls (0.41 [0.0-0.79] pg/mL; P&#xa0;<&#xa0;.001). Concentrations of TAT, FDP, and D-dimer were also higher in dogs with AP (P&#xa0;<&#xa0;.001 for each). Within the AP group, all 4 coagulation markers were higher in 30-day non-survivors than in survivors. Activity of EV-TF correlated positively with the duration of clinical signs in survivors and negatively with time to death in non-survivors. Activity of EV-TF was measurable in canine plasma and was associated with coagulation activation and clinical outcomes in dogs with AP.",
+      "categories": [
+        "internalMedicine"
+      ]
+    },
+    {
+      "pmid": "43245392",
+      "title": "Efficacy and tolerability of gelatin tannate (Tasectan) in dogs naturally infected with canine parvovirus.",
+      "journal": "Journal of Veterinary Internal Medicine",
+      "authors": "Kuzi S, Adlersberg D, Steiner J, Peer S, Guadiano I I P, Sutton G, Nivy R",
+      "date": "2026 12 28",
+      "dateObject": "2026 12 28",
+      "abstract": "Canine parvovirus (CPV) infection causes severe enteritis, mucosal barrier breach, and sepsis. Gelatin tannate (GT), an intestinal mucoprotectant, might restore barrier function in CPV-infected dogs. To assess GT's effects on gut permeability to endotoxin, serum inflammatory markers, and outcome in CPV-infected dogs. Forty-nine dogs with naturally occurring CPV infection. Prospective, randomized, placebo-controlled, double-blind study. Dogs received standardized treatment plus placebo or GT every 8&#xa0;h for 4-5&#xa0;days. Serum C-reactive protein (CRP), endotoxin, tumor necrosis factor (TNF)-&#x3b1;, interleukin (IL)-2, IL-6, and IL-8 were measured at admission, day 3, and days 4 and 5. Dogs were allocated to GT (n&#xa0;=&#xa0;26; 65% males, 35% females) and placebo (n&#xa0;=&#xa0;23; 61% females, 39% males) groups. Median (range) age was 3 (1.5-10) and 3 (1.5-18) months, respectively. Age, weight, and sex distribution did not differ between groups. Endotoxin, TNF-&#x3b1;, IL-2, IL-6, or IL-8 did not differ significantly between groups or time-points. Serum CRP concentrations (mg/L) decreased from admission (Tasectan: median 103.2, IQR 64.4-156.2; placebo: median 146.6, 95.2-174.7) to days 4 and 5 (Tasectan: median 20.8, 12.4-39.5; placebo: median 21.1, 17.9-26.8; P&#xa0;<&#xa0;.001) across groups. Survival rate was 24/26 (92%) with GT and 21/23 (91%) with placebo (P&#xa0;=&#xa0;1.0). Adding GT to the standard therapy for dogs with naturally occurring CPV infections failed to reduce inflammation or endotoxemia and offered no significant survival benefit compared to placebo under the specific regimen employed. Potential efficacy under different dosing protocols remains to be determined. Canine parvovirus (CPV) causes severe intestinal inflammation in dogs, allowing harmful bacteria and toxins from the gut to enter the bloodstream and trigger systemic infection (sepsis). Gelatin tannate (GT) is a gut-protecting compound that forms a defending layer over the intestinal lining, potentially helping block toxins and bacteria from entering. This study tested whether adding GT every 8&#xa0;h for 4-5&#xa0;days to standard hospital care improved recovery in 49 dogs naturally infected with CPV. Dogs were randomly and blindly assigned to receive either GT or placebo. Blood tests measured inflammation markers and bacterial endotoxin at admission, day 3, and day 4 or 5. Survival was high in both groups (91%-92% of dogs recovered), with no extra benefit from GT. Levels of bacterial toxins and most inflammatory markers did not differ between groups or over time, while one general inflammation marker (C-reactive protein) fell steadily in both groups as dogs improved. Under this dosing schedule, GT did not provide added clinical or anti-inflammatory benefits beyond standard care, though other dosing schedules may still be worth exploring.",
+      "categories": [
+        "internalMedicine",
+        "oncology"
+      ]
+    },
+    {
+      "pmid": "43245391",
+      "title": "A crossover trial of rivaroxaban in cats: effects on point-of-care coagulation parameters compared with anti-Xa activity and plasma drug concentration.",
+      "journal": "Journal of Veterinary Internal Medicine",
+      "authors": "Cha CJ, Tan AWK, Hollis DJ, Wittenburg LA, Seo JB, Owen RL, Close NC, Kent MS, Jandrey KE",
+      "date": "2026 12 28",
+      "dateObject": "2026 12 28",
+      "abstract": "Many hemostatic assays for monitoring response to rivaroxaban and the risks associated with this treatment have limited accessibility. The point-of-care viscoelastic coagulation monitor (VCM-Vet) and coagulation profiles could help tailor treatment. Explore the diagnostic utility of the VCM-Vet and coagulation profiles as hemostatic monitoring tools in cats receiving rivaroxaban PO and evaluate the effects of rivaroxaban on coagulation. Twelve healthy adult cats. Cats were randomized to receive PO rivaroxaban 2.5&#xa0;mg or placebo for 3&#xa0;days. Blood samples were collected at baseline (T0) and 3&#xa0;h post-administration of rivaroxaban each day (T3, T27, and T51) for VCM-Vet and analysis of anti-Xa activity, plasma rivaroxaban concentrations, prothrombin time (PT), partial thromboplastin time (PTT), international normalized ratio (INR), and fibrinogen. A mixed model for repeated measures was used to assess differences within each cat at each time point between groups. A 3-day washout period was implemented for the treatment crossover. Both anti-Xa activity and plasma rivaroxaban concentrations significantly increased over time. Only clotting time (CT) at T27 and T51 was significantly increased in the VCM-Vet, whereas clot formation time, maximum clot firmness, and &#x3b1;-angle were not. Prothrombin time, PTT and INR at T51 were also significantly increased. The VCM-Vet demonstrated CT prolongation at later time points and may be clinically useful. Prothrombin time also appears to be prolonged in a time-dependent manner for monitoring rivaroxaban treatment in healthy cats.",
+      "categories": [
+        "internalMedicine"
+      ]
+    },
+    {
+      "pmid": "43249729",
+      "title": "Case Report: CT-based 3D-printed model-assisted planning for repair of a chronic comminuted feline femoral diaphyseal fracture.",
+      "journal": "Frontiers in Veterinary Science",
+      "authors": "Ichinohe T, Kaneko H, Takagi S, Fujita Y",
+      "date": "2026 12 28",
+      "dateObject": "2026 12 28",
+      "abstract": "CT-based three-dimensional (3D)-printed models have been applied to veterinary fracture management; however, rigid bone models do not reproduce peri-fracture soft-tissue constraints. A 7-month-old domestic short-haired cat rescued after an unknown period following trauma was referred 38&#x202f;days after rescue with a chronic comminuted fracture of the left femoral diaphysis. The cat was debilitated; the entire left forelimb distal to the shoulder joint was absent, including the humerus. Radiographs showed overlapping fracture fragments, but the precise fracture morphology was unclear; therefore, computed tomography (CT) was performed. A three-dimensional (3D)-printed model of the fractured femur was created from CT data to enable detailed preoperative rehearsal for open reduction and internal fixation (ORIF). Intraoperatively, abundant peri-fracture fibrous tissue was encountered, and the achieved reduction and implant configuration differed from the model-based plan. Postoperatively, the cat could stand and walk with gradual improvement in weight-bearing lameness. Radiographic fracture union was documented on postoperative day 57. Following MRSA isolation from a postoperative abscess aspirate, recurrent local abscessation prompted implant removal and fistula debridement on postoperative day 100, after radiographic union had been documented on postoperative day 57. This case illustrates both the utility and limitations of a rigid 3D-printed bone model for planning chronic fracture repair. The 3D-printed model facilitated preoperative rehearsal and implant pre-contouring, but the achieved reduction and implant configuration differed from the rehearsal plan. Intraoperatively observed soft-tissue constraints likely contributed to these discrepancies, although potential inaccuracies in modeling, fabrication, and surgical positioning could not be excluded. Stable fixation and radiographic union were achieved despite residual alignment deviations.",
+      "categories": [
+        "surgery"
+      ]
+    },
+    {
+      "pmid": "43248332",
+      "title": "Head-and-neck squamous cell carcinoma in cats, dogs, and horses: a comparative review.",
+      "journal": "Frontiers in Veterinary Science",
+      "authors": "Strohmayer C, Brandt S, Jindra C",
+      "date": "2026 12 28",
+      "dateObject": "2026 12 28",
+      "abstract": "Head-and-neck squamous cell carcinoma (HNSCC) is a dreaded malignancy not only in humans, but also in cats, dogs, and horses. The disease is characterized by its multifaceted behavior and its partly divergent characteristics within and between human and animal species. HNSCCs result from a complex interplay between genetic, immunological, and molecular determinants and various exogenous risk factors. This is reflected by the constantly increasing number of published scientific and clinical data, which, however, mostly refer to human HNSCC. This comparative review aims to shed more light on HNSCC in cats, dogs, and horses. It provides updated information on the role of papillomavirus infection in disease, an overview of key molecules driving tumor progression and metastasis, and the impact of the affected tumor site on treatment choice and, therefore, survival in HNSCC-affected cats, dogs, and horses.",
+      "categories": [
+        "internalMedicine",
+        "oncology"
+      ]
+    },
+    {
+      "pmid": "43248298",
+      "title": "Three-dimensional short term cell cultures of canine hemangiosarcoma retain phenotypic and genotypic features of spontaneous tumors but exhibit distinct oxidative metabolic profile.",
+      "journal": "Frontiers in Veterinary Science",
+      "authors": "Tugnoli C, Borrelli F, Algieri C, Coluccelli S, Avallone G, Muscatello LV, Pasquini A, Terragni R, Marconato L, Ciammaichella L, Candini O, Frabetti S, Roccabianca P, Millanta F, Trombetti F, Nesci S, de Biase D, Lauriola M, Sarli G",
+      "date": "2026 12 28",
+      "dateObject": "2026 12 28",
+      "abstract": "There is increasing interest in using three-dimensional (3D) cultures as ex vivo model to investigate spontaneous tumors (STs), offering an alternative to laboratory animals. We studied phenotypic, metabolic and genetic traits of canine hemangiosarcomas (HSAs) and related short term primary 3D cultures (stp3DCs). NADH-, Succinate-, and TMPD/Ascorbate-oxidoreductase activities were assessed in mitochondria isolated from STs and stp3DCs by measuring oxygen consumption. FFPE tissues were processed for histopathology. To generate stp3DCs, fresh tumors were dissociated, seeded into a bioreactor (VITVO&#xae;, Rigenerand srl, Modena, Italy), and cultured for 7&#x202f;days at 37&#x202f;&#xb0;C in 5% CO 2 . Fresh stp3DCs were analyzed for oxidative activity; FFPE stp3DCs were evaluated morphologically and scored for cellularity (cells/0.237&#x202f;mm 2 : 1: < 20, 2: 20-39, 3: 40-59, 4: 60-79, 5: &#x2265; 80). Next-generation sequencing (NGS) was performed using a laboratory-developed panel (CanFam3.1) on FFPE samples from both STs and stp3DCs, calling only variants detected in >10% of reads (>200x) and both strands. Viable stp3DCs were successfully established in all 10 cases, although sufficient cellularity was achieved in only 8 cases, with cellularity scores of 2 ( n &#x202f;=&#x202f;3), 3 ( n &#x202f;=&#x202f;4), and 5 ( n &#x202f;=&#x202f;1). Extensive necrosis and hemorrhage in the STs were associated with low final cellularity in the remaining 2 cases (score 1). STs and stp3DCs shared morphology and concordance of immunophenotype in 8/10 cases (8/8 cases by CD31 expression and 7/8 cases by FVIII-RA expression). NGS analysis showed replication of STs genetic features in 6/10 stp3DCs. In the remaining 4 cases, concordance could not be demonstrated: 2 showed discordant genetic profiles between stp3DCs and the corresponding STs, whereas the other two could not be evaluated because of poor DNA quality. Compared to STs, mitochondria isolated from stp3DCs revealed remodelling of complexes with a significant increase in Complex II and Complex IV activity in stp3DCs supporting enhanced oxygen consumption. These findings support the ability to generate short term primary 3D cultures from HSAs, with a high likelihood of recapitulating the main characteristics of the original tumor. However, HSA-stp3DCs diverged from the STs because of enhanced oxidative metabolism, likely due to more favorable and controlled environmental conditions.",
+      "categories": [
+        "oncology"
+      ]
+    },
+    {
+      "pmid": "43248135",
+      "title": "Sensitivity of bacterial isolates from canine otitis externa to the essential oils of cinnamon ( Cinnamomum zeylanicum ), petitgrain ( Citrus aurantium ), rose geranium ( Pelargonium graveolens ), and thyme ( Thymus vulgaris ).",
+      "journal": "Frontiers in Veterinary Science",
+      "authors": "Seres-Steinbach A, Jerzsele &#xc1;, Veres AM, B&#xe1;nyai K, Schneider G",
+      "date": "2026 12 28",
+      "dateObject": "2026 12 28",
+      "abstract": "Otitis externa (inflammation of the external auditory canal) is a common infectious inflammatory disease in dogs, with numerous pathogens potentially playing a role. Among these isolates, antibiotic resistance is increasing. In this study the antibacterial effects of cinnamon ( Cinnamomum zeylanicum ), petitgrain ( Citrus aurantium ), rose geranium ( Pelargonium graveolens ) and thyme ( Thymus vulgaris ) were revealed on canine otitis externa isolates of E. coli (6.17&#x202f;&#xb1;&#x202f;0.93&#x202f;mm), P. aeruginosa (6.22&#x202f;&#xb1;&#x202f;0.83&#x202f;mm), P. mirabilis (6.53&#x202f;&#xb1;&#x202f;3.37&#x202f;mm), S. canis (7.66&#x202f;&#xb1;&#x202f;3.54&#x202f;mm) and S. pseudintermedius (8.16&#x202f;&#xb1;&#x202f;4.154&#x202f;mm). The results of the drop-plate method showed that the majority of the 2.5% (v/v) essential oils, and all of the 5% (v/v) essential oils (EOs), exhibited antibacterial activity in the drop-plate method, and that 0.25% and 0.5% (v/v) effectively degraded mature biofilms. Cinnamon was the most effective by lowering the extracellular matrix after a day by 74.4%-95.75%, 77.27-79.28% 69.98-100%, 55.92-59.1% and 50.77-63.89% in E. coli , P. aeruginosa, P. mirabilis , S. canis and S. pseudintermedius, respectively, formed by these bacteria at 30 and 37&#x202f;&#xb0;C on 96-well polystyrene plates. In vitro efficacy testing of four 2.5% and 5% EOs mixed in a methyl cellulose gel matrix showed that 2.5% EO ointments decreased the number of living bacterial cells by 99.996-99.9999% for cinnamon, petitgrain, rose geranium and thyme, respectively, within 15&#x202f;min of exposure. Our results support that these EOs are potential alternative agents in the treatment of canine otitis externa.",
+      "categories": [
+        "internalMedicine",
+        "dermatology"
+      ]
+    },
+    {
+      "pmid": "43248110",
+      "title": "More than domesticated: rethinking horses and their relationship to humans beyond captivity.",
+      "journal": "Frontiers in Veterinary Science",
+      "authors": "Larssen R, Riihonen V, Deininger K, Truong S, Freebarnett L, Locke B, Dickel L",
+      "date": "2026 12 28",
+      "dateObject": "2026 12 28",
+      "abstract": "The distinction between \"wild\" and \"domesticated\" animals is widely used in animal welfare science and practise, yet the term domestication lacks a consistent definition across and within disciplines. Despite this, the state of \"being domesticated\" is often treated as a stable and innate characteristic of a species that comes with certain pre-conceived ideas about their dependence on human care and suitability to captivity. In this paper, we draw on a combination of ethological, archaeological, and historical evidence to demonstrate that horses ( Equus caballus ) do not fit neatly into the wild-domesticated dichotomy and draw comparisons to three other species which also challenge rigid categorisations: dogs ( Canis familiaris ), honey bees ( Apis mellifera ), and pigs ( Sus scrofa ). Modern horses have largely retained behaviours adapted to a pre-domestication lifestyle, experience a range of welfare problems in captivity, and can transition successfully between captive and free-ranging states, with many populations thriving without human interference. Therefore, we argue that viewing captive horse-human relationships solely through the lens of domestication risks over-emphasising their dependence on humans as a key component of these relationships, and of horses as a species. This, in turn, risks unconsciously reinforcing a status quo bias in equine welfare research towards optimising existing management systems from a harm mitigation standpoint. Instead of focusing on minimising negative welfare outcomes, we suggest that equine welfare research should increasingly focus on evaluating opportunities for positive welfare outcomes. Following from this, we should focus not only on providing access to basic needs such as the 3Fs (friends, forage, and freedom), but also on creating opportunities for the horses in our care to develop life skills under conditions that afford them greater agency. We outline the impact this would have on both research and practise and briefly discuss the need for a new framework to understand animal-human relationships beyond the wild-domesticated narrative.",
+      "categories": []
+    },
+    {
+      "pmid": "43247923",
+      "title": "Effects of ovariectomy on growth performance, nutrient utilization, serum biochemistry, and cecal microbiota in growing female raccoon dogs.",
+      "journal": "Frontiers in Veterinary Science",
+      "authors": "Li X, Jiao G, Xie L, Zhang H, Han Z, Liu X, Li P, Xu C",
+      "date": "2026 12 28",
+      "dateObject": "2026 12 28",
+      "abstract": "The effects of ovariectomy in growing female raccoon dogs are poorly understood. We evaluated growth performance, nutrient utilization, serum biochemistry, and cecal microbiota following bilateral ovariectomy in growing female raccoon dogs. Thirty-six animals were allocated to ovariectomized (OVX) and sham-operated (SHAM) groups (18 per group) for a 60-day feeding trial. Digestibility, nitrogen-balance, and serum biochemical analyses each included eight animals per group; microbiome analyses included five per group. Growth outcomes were analyzed using longitudinal mixed-effects models and baseline-adjusted ANCOVA. Benjamini-Hochberg false discovery rate correction was applied within defined testing families. OVX animals had higher overall average daily gain ( p &#x202f;=&#x202f;0.0093) and lower feed-to-gain ratio ( p &#x202f;=&#x202f;0.0093). Baseline-adjusted day-60 body weight was 0.234 kg higher ( p &#x202f;=&#x202f;0.0023). Average daily feed intake, apparent digestibility, and nitrogen-metabolism endpoints did not meet the adjusted significance threshold. Serum total protein was 10.60 g/L higher in OVX animals ( p &#x202f;=&#x202f;0.0187). Cecal community composition differed under Bray-Curtis and weighted UniFrac analyses (both p &#x202f;=&#x202f;0.0159), but alpha-diversity and phylum- and genus-level comparisons did not meet the adjusted threshold. PICRUSt2-predicted functional composition differed between groups, although findings were sensitive to analytical settings and did not establish altered microbial activity. Ovariectomy was associated with higher weight gain, lower feed-to-gain ratio, and altered cecal community composition over 60 days. These exploratory findings, particularly those from the small microbiome subset, require confirmation in larger studies with direct functional measurements.",
+      "categories": []
+    },
+    {
+      "pmid": "43247771",
+      "title": "Association between dynamic driving pressure and outcome in dogs mechanically ventilated for pulmonary disease.",
+      "journal": "Frontiers in Veterinary Science",
+      "authors": "Stastny T, Caldwell DJ, Babu JH, Her J, Silverstein DC",
+      "date": "2026 12 28",
+      "dateObject": "2026 12 28",
+      "abstract": "To assess the association between dynamic and static driving pressure (&#x394;P) and survival in dogs mechanically ventilated for primary pulmonary parenchymal disease. Retrospective, multicenter observational cohort study. Two veterinary medical teaching institutions and one private veterinary referral center. One hundred and three client-owned dogs mechanically ventilated for primary pulmonary parenchymal disease between March 2019 and December 2025. None. Dynamic &#x394;P was calculated as peak inspiratory pressure minus positive end-expiratory pressure (PIP&#x202f;-&#x202f;PEEP); static &#x394;P was calculated as plateau pressure minus PEEP (Pplat - PEEP) in measurements obtained without spontaneous respiratory effort. Each dog's median Day 1 dynamic &#x394;P was the primary exposure in univariable and multivariable logistic regression analyses of survival to discharge. Median dynamic &#x394;P across all ventilated days and at later timepoints were assessed secondarily. Apparent model discrimination was assessed by the area under the receiver operating characteristic curve (AUC). On Day 1, survivors had lower dynamic &#x394;P than non-survivors (median, 8.0 vs. 11.0 cmH 2 O; p <&#x202f;0.001). Higher Day 1 dynamic &#x394;P was associated with non-survival after adjustment for age, body weight, PF ratio, and study center (adjusted OR, 1.55 per 1 cmH 2 O increase; 95% CI, 1.26-1.96, P <&#x202f;0.001). The Day 1 univariable and multivariable models demonstrated AUCs of 0.78 (95% CI, 0.68-0.87) and 0.84 (95% CI, 0.76-0.92), respectively. Static &#x394;P was available in only eight dogs with qualifying measurements and was summarized descriptively. Higher Day 1 dynamic &#x394;P was associated with non-survival in dogs mechanically ventilated for primary pulmonary parenchymal disease and showed moderate discrimination. Dynamic &#x394;P may provide a practical, individualized target for lung-protective ventilation. These observational findings are hypothesis-generating. Prospective studies are needed to determine species-specific targets and whether &#x394;P-guided ventilation improves outcomes.",
+      "categories": [
+        "internalMedicine"
+      ]
+    },
+    {
+      "pmid": "43247766",
+      "title": "Development and initial psychometric evaluation of the feline dementia scale: a cross-sectional questionnaire-based study.",
+      "journal": "Frontiers in Veterinary Science",
+      "authors": "Bocharova K, Twele F, Kschonek JD, Kleinsorgen C, Meyerhoff N, Talbot SR, Volk HA",
+      "date": "2026 12 28",
+      "dateObject": "2026 12 28",
+      "abstract": "Feline cognitive dysfunction is associated with progressive behavioral changes in aging cats, highlighting the need for further development and psychometric evaluation of feline-specific assessment tools. The aim was to develop a Feline Dementia Scale (FeDeS) and evaluate its initial psychometric properties. A feline adaptation of the Sleep and Night-time Restlessness Evaluation questionnaire, termed FeSNoRE, was also assessed. In this cross-sectional, questionnaire-based study, owners of cats in Germany completed the 21-item FeDeS questionnaire. Completion of FeSNoRE and the Feline Behavioral Assessment and Research Questionnaire (Fe-BARQ) was optional. Internal consistency, test-retest reliability, measurement error, associations with age, convergent validity, and latent structure were evaluated. Hierarchical cluster analysis was used exploratively to identify questionnaire-derived behavioral profiles. FeDeS data were available for 399 cats, of which 345 also had FeSNoRE data. FeDeS showed favorable internal consistency (Cronbach's &#x3b1; = 0.892; McDonald's &#x3c9; = 0.900) and test-retest reliability over approximately 14 days ( n = 100; ICC(3,1) = 0.913). Total FeDeS scores were positively associated with age (Spearman's &#x3c1; = 0.439; p < 0.001). Exploratory factor analysis supported two correlated factors. Factor 1, comprising primarily vocalization, sleep-wake cycle and night-time behavior, house-soiling, disorientation, activity, and learning and memory, was more strongly associated with age than Factor 2, which mainly reflected altered interactions and behavioral reactivity. Four questionnaire-derived profiles were identified. Two intermediate profiles had similar total FeDeS scores but differed in factor composition, indicating that comparable overall scores may reflect different predominant behavioral patterns. FeSNoRE showed acceptable internal consistency (&#x3b1; = 0.772; &#x3c9; = 0.786), good test-retest reliability ( n = 83; ICC(3,1) = 0.820), and a moderate positive association with FeDeS (&#x3c1; = 0.573; p < 0.001). Associations with selected Fe-BARQ domains (activity/playfulness, sociability with humans, directed vocalization, fear of novelty, and crepuscular activity) were modest and directionally consistent with the intended constructs. FeDeS showed promising initial psychometric properties and provided information on the overall frequency and the predominant pattern of owner-reported behavioral changes. FeSNoRE showed preliminary potential as a total-score measure of feline sleep- and night-time behavioral abnormalities. Neither instrument should currently be regarded as diagnostic, and independent clinical and longitudinal validation is required.",
+      "categories": [
+        "neurology"
+      ]
+    },
+    {
+      "pmid": "43247704",
+      "title": "Molecular detection and phylogenetic characterization of Enterocytozoon bieneusi in domestic cats ( Felis catus ) in Romania.",
+      "journal": "Frontiers in Veterinary Science",
+      "authors": "Imre M, Sz&#x171;ts T, Ilie MS, D&#x103;r&#x103;bu&#x219; G, Badea C, Florea T, Pocinoc A, Imre K",
+      "date": "2026 12 28",
+      "dateObject": "2026 12 28",
+      "abstract": "Enterocytozoon bieneusi is a zoonotic microsporidian parasite infecting a wide range of vertebrate hosts, including domestic cats ( Felis catus ). Although cats may harbor both host-adapted and zoonotic genotypes, molecular epidemiological data from Europe remain limited, and no previous data have been reported from Romania. This study investigated the occurrence, genotype diversity, and phylogenetic relationships of E. bieneusi in domestic cats from western Romania. Between September 2025 and August 2026, fecal samples were collected from 122 domestic cats, comprising 67 owned and 55 stray animals, in three counties in western Romania. E. bieneusi was detected using nested PCR targeting the internal transcribed spacer (ITS) region, followed by sequence-based genotype identification and Bayesian phylogenetic analysis. Associations between infection status and potential risk factors were assessed using statistical analyses, including multivariable logistic regression. E. bieneusi DNA was detected in 31/122 cats (25.4%; 95% confidence interval [CI]: 18.5-33.8). The detection rate was significantly higher in stray cats than in owned cats (41.8% vs. 11.9%; p &#x202f;<&#x202f;0.001). No significant associations were observed with age, sex, county of origin, deworming history, or diarrheic status. Multivariable logistic regression using a parsimonious model adjusted for age and sex identified stray lifestyle as significantly associated with E. bieneusi positivity (aOR&#x202f;=&#x202f;6.13, 95% CI: 2.36-15.90, p &#x202f;<&#x202f;0.001). Three previously described genotypes were identified: PtEb IX (n&#x202f;=&#x202f;16), D (n&#x202f;=&#x202f;8), and Peru11 (n&#x202f;=&#x202f;7), with PtEb IX being the predominant genotype. Bayesian phylogenetic analysis placed genotypes D and Peru11 within zoonotic Group 1 and PtEb IX within host-adapted Group 11. This study provides the first molecular evidence of E. bieneusi infection in domestic cats in Romania, revealing the presence of zoonotic genotypes D and Peru11, alongside the host-adapted genotype PtEb IX. The identification of genotypes previously reported in humans highlights the potential epidemiological relevance of domestic cats, although their role in zoonotic transmission requires further investigation. The higher detection rate in stray cats highlights the potential influence of lifestyle on infection risk and supports further molecular surveillance within a One Health framework.",
+      "categories": [
+        "internalMedicine"
+      ]
+    },
+    {
+      "pmid": "43247455",
+      "title": "Effects of a multi-ingredient wellness supplement on wellness, activity, and gastrointestinal outcomes in healthy dogs: a randomized, double-blind, placebo-controlled trial.",
+      "journal": "Frontiers in Veterinary Science",
+      "authors": "Peyton JL, Riddle C, Clusters IG, Martin L, O'Marra S, Johnson E",
+      "date": "2026 12 28",
+      "dateObject": "2026 12 28",
+      "abstract": "Supplements are increasingly used to support wellness in companion animals, yet rigorous clinical evidence for multi-ingredient formulations remains limited. This exploratory, prospective, double-blind, randomized, placebo-controlled study evaluated the effects of a multi-ingredient supplement on wellness score, physical activity, anxiety, pruritus, fecal consistency, and fecal microbiome composition in healthy client-owned dogs. Thirty dogs ( n &#x202f;=&#x202f;15 per group) completed a 9-week study comprising a 1-week baseline period followed by 8&#x202f;weeks of supplement or placebo. A collar-mounted accelerometer (Whistle FIT) measured daily activity and generated a wellness score. Owners completed weekly assessments of anxiety (Lincoln Canine Anxiety Scale), pruritus (Pruritus Visual Analog Scale), and fecal consistency (WALTHAM Faeces Scoring System). Fecal samples collected at baseline and endpoint were analyzed using the Canine Dysbiosis Scale panel. Compared with placebo, supplemented dogs showed greater increases in wellness score (mean change: +4.3 vs. -2.4 points; p &#x202f;=&#x202f;0.024), activity time (+14.0 vs. -11.9&#x202f;min/day; p &#x202f;=&#x202f;0.004), and activity distance (+4.7 vs. -4.8 mi/week; p &#x202f;=&#x202f;0.005), with significant week &#xd7; group interactions for all three outcomes ( p &#x202f;=&#x202f;0.013, p &#x202f;<&#x202f;0.001, and p &#x202f;<&#x202f;0.001, respectively). These differences remained significant after adjustment for baseline values and multiple comparisons; however, the wellness score interaction was not significant in a sensitivity model allowing each dog its own rate of change ( p &#x202f;=&#x202f;0.120). Anxiety scores improved at a faster rate in the supplement group (week &#xd7; group p &#x202f;=&#x202f;0.044), but overall change did not differ between groups ( p &#x202f;=&#x202f;0.263), and the interaction was not significant after baseline adjustment ( p &#x202f;=&#x202f;0.051). Fecal scores were higher in the supplement group during the intervention (2.77 vs. 2.47; p &#x202f;=&#x202f;0.018), but this reflected higher baseline scores, was not significant after baseline adjustment, and remained within the normal range. Dysbiosis panel markers did not differ between groups after correction for multiple comparisons. These findings suggest that this multi-ingredient supplement may support wellness and physical activity in dogs, but larger confirmatory trials are warranted to clarify effects on anxiety, fecal consistency, and the fecal microbiome.",
+      "categories": [
+        "internalMedicine",
+        "dermatology"
+      ]
+    },
+    {
+      "pmid": "43247412",
+      "title": "Guduchi ( Tinospora cordifolia ) modulates post-thaw semen quality profiles and associated oxidative stress markers in Murrah buffalo.",
+      "journal": "Frontiers in Veterinary Science",
+      "authors": "Tomar P, Rajoriya JS, Dhurvey M, Singh AK, Tomar SS, Pande M, Gupta R, Ningwal D, Ahirwar MK, Singh M, Perumal P",
+      "date": "2026 12 28",
+      "dateObject": "2026 12 28",
+      "abstract": "This study was conducted to assess the effects of Tinospora cordifolia (Guduchi) stem extract in a semen extender on the physiological and morphological characteristics, intracellular enzyme leakage, and antioxidant profiles of Murrah buffalo bulls. Based on the biophysical factors, a total of 48 ejaculates were collected and chosen for the study. In this study, 25&#x202f;&#xd7;&#x202f;10 6 spermatozoa were incubated in 0, 100, 300, and 500&#x202f;&#x3bc;g of Guduchi stem extract (GSE), grouped as GSE0, GSE100, GSE300, and GSE500, respectively. The pre-freeze (PF) and post-thawed semen samples were analyzed for the physiological, morphological (total motility, viability, sperm abnormality [SA], plasma membrane integrity [PMI]; and acrosomal integrity [AcI]), leakage of intracellular enzymes (aspartate aminotransferase [AST] and lactate dehydrogenase [LDH]), and antioxidant profiles (superoxide dismutase [SOD] and catalase [CAT]). Sperm motility at the pre-freeze stage was significantly higher ( p &#x202f;<&#x202f;0.05) in GSE300 than in the other experimental groups. Sperm viability, acrosome integrity, and plasma membrane integrity at the pre-freeze stage were significantly ( p &#x202f;<&#x202f;0.05) higher in GSE100 and GSE300. The sperm abnormalities at the pre-freeze stage were significantly lower ( p &#x202f;<&#x202f;0.05) in GSE300 than in the other groups. At the post-thaw (PT) stage, sperm motility, viability, acrosomal integrity, and plasma membrane integrity were significantly higher ( p &#x202f;<&#x202f;0.05) in GSE100 and GSE300. The sperm abnormalities at the post-thaw stage were significantly ( p &#x202f;<&#x202f;0.05) lower in GSE100 and GSE300. The seminal plasma catalase and SOD at the pre-freeze and post-thaw stages were significantly higher ( p &#x202f;<&#x202f;0.05) in GSE100 and GSE300. The spermatozoa treated with 300&#x202f;&#x3bc;g (GSE300) showed significantly lower ( p &#x202f;<&#x202f;0.05) leakage of intracellular enzymes (AST and LDH). In conclusion, T. cordifolia stem extract at 300&#x202f;&#x3bc;g/25&#x202f;&#xd7;&#x202f;10 6 spermatozoa in the semen extender improved post-thaw semen quality profiles and minimized oxidative stress in Murrah buffalo.",
+      "categories": []
+    },
+    {
+      "pmid": "43247357",
+      "title": "Fecal microbiota transplantation by retention enema in a puppy with recurrent giardiasis and gastrointestinal dysbiosis: a case report.",
+      "journal": "Frontiers in Veterinary Science",
+      "authors": "Ruiz Romero JJ, Spillane AM, Weeth L",
+      "date": "2026 12 28",
+      "dateObject": "2026 12 28",
+      "abstract": "Recurrent giardiasis remains a therapeutic challenge in some dogs despite appropriate antiparasitic treatment and environmental management. Fecal microbiota transplantation (FMT) has emerged as a microbiota-directed therapy for several canine gastrointestinal disorders; however, its use in dogs with recurrent giardiasis has not been reported. A 5-month-old female intact Golden Retriever presented with chronic diarrhea associated with recurrent Giardia duodenalis infection despite repeated antiparasitic therapy, environmental hygiene measures, dietary modification, probiotics, and oral lyophilized fecal microbiota capsules. Fecal microbiome analysis identified significant gastrointestinal dysbiosis (Dysbiosis Index 4.4) with decreased abundance of Peptacetobacter ( formerly Clostridium) hiranonis . Following a fresh donor fecal microbiota transplantation retention enema (FMT-RE), fecal consistency normalized within 10&#x202f;days and remained normal throughout approximately 5&#x202f;months of follow-up without additional antiparasitic therapy. Repeat fecal microbiome analysis demonstrated normalization of the Dysbiosis Index (0.8) and P. hiranonis abundance. Although Giardia antigen positivity persisted on follow-up, Giardia cysts were no longer detected on fecal examination. This case describes sustained clinical resolution of chronic diarrhea associated with recurrent giardiasis following multimodal management that included adjunctive FMT-RE. The temporal association between FMT-RE, normalization of the Dysbiosis Index, and sustained clinical improvement supports further investigation of FMT-RE as an adjunctive treatment for dogs with recurrent giardiasis complicated by gastrointestinal dysbiosis. Conventional FMT may serve as a foundation for identifying beneficial microbial populations and functions to guide the development of targeted or synthetic microbiome-based therapeutics.",
+      "categories": [
+        "internalMedicine"
+      ]
+    },
+    {
+      "pmid": "43247348",
+      "title": "Antimicrobial resistance among Escherichia coli isolated from companion animal specimens submitted to a veterinary diagnostic laboratory in Tennessee, USA, 2015 to 2025.",
+      "journal": "Frontiers in Veterinary Science",
+      "authors": "Lord J, Rajeev S, Jones RD, Reed P",
+      "date": "2026 12 28",
+      "dateObject": "2026 12 28",
+      "abstract": "Understanding antimicrobial susceptibility patterns among Escherichia coli isolated from companion animals is an essential component of a One Health approach to surveillance of antimicrobial resistance. This analysis investigated (1) antimicrobial susceptibility patterns, (2) temporal trends, and (3) predictors of extended-spectrum cephalosporin resistance and multidrug resistance (MDR) among E. coli isolated from canine and feline clinical specimens submitted to the Clinical Bacteriology and Mycology Laboratory at the University of Tennessee College of Veterinary Medicine (UTCVM) between 2015 and 2025. Results of susceptibility testing performed for E. coli isolates from canine and feline specimens were provided by the UTCVM Clinical Bacteriology and Mycology Laboratory. Isolates that were not susceptible to at least one agent in 3 or more antimicrobial classes were categorized as MDR. Temporal trends in resistance were assessed using the Cochran-Armitage trend test. Generalized linear regression models were fit to identify variables associated with extended-spectrum cephalosporin resistance and MDR. Based on minimum inhibitory concentrations, the highest levels of resistance among urinary isolates were to beta-lactam antibiotics, particularly ampicillin (35.6%), followed by non-extended-spectrum (19.8%) and extended-spectrum cephalosporins (19.0%). However, a significant decline in ampicillin resistance was observed among urinary isolates between 2021 and 2025. Resistance to extended-spectrum cephalosporins (24.8%) was also relatively common among non-urinary isolates. Twenty-three percent of urinary isolates and 20.8% of non-urinary isolates were multidrug-resistant. Significant differences in the odds of MDR and extended-spectrum cephalosporin resistance were observed by animal species and specimen site ( p &#x202f;<&#x202f;0.05). Non-urinary isolates from hospital patient specimens had 83.8% higher odds of MDR than those from submissions by referring veterinarians ( p &#x202f;<&#x202f;0.01). No significant, sustained temporal trends in the odds of MDR or extended-spectrum cephalosporin resistance were identified after controlling for testing method, species, and specimen site in multivariable models. Resistance to third-generation cephalosporins was relatively common. The percentage of multidrug-resistant isolates was also high, which could have implications for both animal and human health, as household pets may serve as potential sources of resistant E. coli strains.",
+      "categories": [
+        "internalMedicine"
+      ]
+    },
+    {
+      "pmid": "43247244",
+      "title": "Respiration-informed rPPG candidate selection for contactless heart-rate estimation in dogs: a feasibility study.",
+      "journal": "Frontiers in Veterinary Science",
+      "authors": "Kim DY, Kim WH, Jung YH",
+      "date": "2026 12 28",
+      "dateObject": "2026 12 28",
+      "abstract": "Contactless vital-sign monitoring may reduce handling-related stress in companion-animal medicine. However, camera-based remote photoplethysmography (rPPG) in dogs is complicated by fur, panting, and motion, which can attenuate pulse-related color changes and introduce non-cardiac periodic components. We propose a respiration-informed method for reference-free candidate selection among multiple rPPG signals, using respiration-linked modulation of instantaneous heart rate, motivated by respiratory sinus arrhythmia, as a physiological cue. Seven approximately 1-min videos of six client-owned dogs recorded during clinical visits (one during recovery from anesthesia) were retrospectively analyzed. An on-screen patient monitor provided an electrocardiogram-derived clip-level reference heart rate for performance evaluation. DeepLabCut SuperAnimal keypoints defined six anatomical regions of interest, from which green-channel, G-R, and CHROM candidate signals were extracted. Spectral-peak heart rate was calculated for each candidate, while time-resolved instantaneous heart rate was used to quantify respiratory-band coupling with a keypoint-derived respiratory-motion proxy. A reference-informed upper-bound analysis yielded a mean absolute error (MAE) of 16.6 bpm. Highest-SNR selection yielded an MAE of 95.9 bpm, whereas respiration-informed selection reduced it to 56.2 bpm. Excluding candidates below 70 bpm before respiration-informed selection further reduced the MAE to 32.0 bpm. Highest-SNR selection and expected uniform selection after applying the same lower-bound criterion yielded MAEs of 70.5 and 60.6 bpm, respectively. The proposed method reduced the MAE by approximately 67% relative to highest-SNR selection. However, the absolute error remained at least 20 bpm in every clip, and the estimates were biased low (mean bias -24.8 bpm). Time-shifting the respiratory proxy increased the MAE to 35.6-85.7 bpm, whereas non-skin background patches reached coupling scores comparable to those of the selected candidates. These preliminary findings suggest that, among candidates from anatomical regions, respiratory-band coupling may provide candidate-selection information complementary to spectral SNR and a physiologically motivated lower-bound criterion.",
+      "categories": [
+        "cardiology",
+        "internalMedicine",
+        "dermatology"
+      ]
+    },
+    {
+      "pmid": "43247087",
+      "title": "Correction: Dietary acrylamide and AGE products in processed pet food: a review of the evidence and implications for safety thresholds in dogs and cats.",
+      "journal": "Frontiers in Veterinary Science",
+      "authors": "Hopf A, Muir M, England A, Dehghani F",
+      "date": "2026 12 28",
+      "dateObject": "2026 12 28",
+      "abstract": "[This corrects the article DOI: 10.3389/fvets.2026.1970122.].",
+      "categories": []
+    },
+    {
+      "pmid": "43246944",
+      "title": "Quality of life assessment in dogs undergoing mitral transcatheter edge-to-edge repair with the V-clamp device.",
+      "journal": "Frontiers in Veterinary Science",
+      "authors": "Melhorn H, Abbott-Johnson K, Karlin E, Rush J, Potter BM, Freeman L, Chi IB, Barton B",
+      "date": "2026 12 28",
+      "dateObject": "2026 12 28",
+      "abstract": "Treatment options for dogs with myxomatous mitral valve disease (MMVD) have primarily been focused on medical management, but new surgical opportunities are available. Since dogs' quality of life (QoL) is important to owners, the study objective was to determine cardiac health-related QoL in dogs up to 4&#x202f;months after mitral transcatheter edge-to-edge repair (TEER) with the V-Clamp device. Forty-seven dogs with advanced MMVD were prospectively enrolled over 2&#x202f;years at two university teaching hospitals. The primary outcome was QoL, evaluated by a validated questionnaire, prior to, two-four weeks and two-four months following TEER. Secondary outcomes were respiratory rate, echocardiographic variables, cardiac medications, N-terminal pro-brain natriuretic peptide, high-sensitivity cardiac troponin I and serum biochemistry values. Quality of life significantly improved between baseline to two-four weeks and baseline to two-four months post-operatively (both p &#x202f;<&#x202f;0.001). Left ventricular internal dimension in diastole normalized to body weight and left atrium-to-aortic root ratio both decreased after surgery (both p &#x202f;<&#x202f;0.001). Resting respiratory rate decreased ( p &#x202f;<&#x202f;0.001) and serum potassium increased ( p &#x202f;<&#x202f;0.001). Five dogs died during the study period, with four being attributed to device-related complications; one dog was lost to follow up. Cardiac health-related QoL, along with clinical and echocardiographic findings, were improved after TEER. These findings suggest a positive impact of mitral TEER on short-term QoL, which could be useful information to owners when deciding whether to pursue the procedure in dogs. Although the study was not designed to evaluate survival, the procedure does involve the risk for early mortality (11%).",
+      "categories": [
+        "cardiology",
+        "internalMedicine",
+        "surgery",
+        "neurology"
+      ]
+    },
+    {
+      "pmid": "43246214",
+      "title": "Use of banked biospecimens to advance innovation in immune function in companion animal research.",
+      "journal": "Frontiers in Veterinary Science",
+      "authors": "Hollar RL, Tavener SK, Panickar KS",
+      "date": "2026 12 28",
+      "dateObject": "2026 12 28",
+      "abstract": "Biobanking of samples supports fundamental science research including longitudinal studies through collection and careful storage of biological samples. Hill's Pet Nutrition Center (Hill's PNC) manages an archive of samples including whole blood, plasma, serum, and tissue, stored in freezers, from cats and dogs housed at the PNC. Currently the Hill's bioarchive includes approximately 400,000 biological samples collected from more than 2,600 animals over 20&#x202f;years. Blood samples for assessing RNA from leukocytes are collected in PAXgene RNA tubes that preserve RNA integrity for years when frozen. The samples are collected either during the annual wellness check-up of the animals or during necropsy, after the animals have lived their full lives. In contrast to collecting only blood, urine and/or feces from living animals, at necropsy several samples including internal organs are also collected since it is not possible to otherwise collect these samples in non-invasive procedures in living dogs and cats. Tissue samples are snap-frozen in liquid nitrogen at necropsy for later RNA or protein analysis and a separate section fixed in formalin for further histopathological or immunohistochemical studies. A key advantage of the biospecimen samples of organs is to provide insight into novel biomarkers and potential biological mechanisms that are associated with naturally occurring health conditions in pets including chronic kidney disease, gastrointestinal disorders, hyperthyroidism and even aging. Inflammation plays a key role in the pathogenesis and progression of these conditions. A better insight into the molecular mechanisms underlying these will help translate these fundamental findings to newer nutritional therapeutic formulations to alleviate inflammation and immune dysregulation. The current mini-review will focus on advances in immune regulation and inflammation in some of the above-mentioned conditions in both dogs and cats using biobanked samples from an internal, single-facility resident animal colony maintained exclusively at Hill's PNC.",
+      "categories": [
+        "internalMedicine"
+      ]
+    },
+    {
+      "pmid": "43243784",
+      "title": "ICADA Redefinition of Common Terms Used in Canine Allergic Dermatitis.",
+      "journal": "Veterinary Dermatology",
+      "authors": "Santoro D, Saridomichelakis M, Nuttall T, Banovic F, Tamamoto-Mochizuki C, Hensel P, Bensignor E, Eisenschenik M, Pucheu-Haston C",
+      "date": "2026 12 27",
+      "dateObject": "2026 12 27",
+      "abstract": "Terminology in canine allergic dermatitis has been changing over time. The last revision proposed by the ICADA was done in 2006. In this editorial, the ICADA presents an update on terminology and proposes new definitions of concepts (terms) used in canine allergies based on current literature. Several terms have been revised while others have been newly proposed or edited. Specific revised definitions include pruritus and its clinical signs; acute versus chronic pruritus; atopic dermatitis (AD); acute versus chronic AD; sensitisation; flare and relapse in AD; adverse food reactions; intradermal allergen sensitisation testing; allergen immunotherapy; proactive versus reactive therapy; and refractory AD. The overall goal of this editorial is to clarify some confusion associated with the use of these terms when referring to canine allergies.",
+      "categories": [
+        "dermatology"
+      ]
+    },
     {
       "pmid": "42968215",
       "title": "Feline granulocytic anaplasmosis in Europe: Anamnesis, clinicopathological abnormalities, bacterial DNA load, treatment, and outcome.",
@@ -122,28 +387,6 @@
       "date": "2026 12 22",
       "dateObject": "2026 12 22",
       "abstract": "An 8-month-old neutered male Bichon Frise was evaluated for persistent hyporexia, reported weight loss, and biochemical evidence of hepatobiliary disease. Multiphase computed tomography did not identify a macroscopic portosystemic shunt. A liver biopsy showed mild chronic mixed hepatitis, pigment granulomas, and marked hepatocellular copper accumulation. Copper accumulation was graded as 5 by rhodanine staining, with a reported predominantly centrilobular distribution. The hepatic copper concentration was 3,130&#x202f;ppm/dry weight. Multifocal portal vascular abnormalities were also present; concurrent primary portal vein hypoplasia could not be excluded. Genetic testing for COMMD1 , ATP7A , and ATP7B was reported as normal. D-penicillamine was initiated and increased to approximately 20&#x202f;mg/kg orally twice daily, alongside a hepatic diet and supportive treatment. Approximately 15&#x202f;months after diagnosis, hemoperitoneum developed with a right cranial abdominal mass-like lesion adjacent to the liver. A hematoma with hepatic rupture was suspected clinically, but low-cellularity cytology did not establish the cause. The dog recovered with conservative management. At the latest clinical examination, nearly 4&#x202f;years after presentation, the dog was clinically stable, with alanine aminotransferase (ALT) within its reported reference interval and persistent alkaline phosphatase (ALP) elevation. Repeat biopsy and copper quantification were declined by the owner, precluding confirmation of copper depletion or histologic resolution. This case illustrates the diagnostic value of histopathology and quantitative copper measurement in a juvenile dog with concurrent portal vascular abnormalities.",
-      "categories": [
-        "internalMedicine"
-      ]
-    },
-    {
-      "pmid": "43225164",
-      "title": "Editorial: Innovative sustainable proteins: transforming pet nutrition for better health and welfare.",
-      "journal": "Frontiers in Veterinary Science",
-      "authors": "Cabrita ARJ, Fonseca AJM, Oba PM, Rankovic A",
-      "date": "2026 12 22",
-      "dateObject": "2026 12 22",
-      "abstract": "",
-      "categories": []
-    },
-    {
-      "pmid": "43225153",
-      "title": "Diosgenin attenuates pancreatic &#x3b2;-cell injury in streptozotocin-induced diabetes: involvement of Nrf2/Keap1/HO-1 signaling.",
-      "journal": "Frontiers in Veterinary Science",
-      "authors": "Albrakati A",
-      "date": "2026 12 22",
-      "dateObject": "2026 12 22",
-      "abstract": "Persistent oxidative stress contributes to pancreatic &#x3b2;-cell dysfunction in diabetes, and the involvement of Nrf2/Keap1/HO-1 signaling in diosgenin-mediated pancreatic protection remains incompletely defined. This study evaluated whether diosgenin attenuates streptozotocin-induced pancreatic injury in association with modulation of this pathway. Forty male Sprague-Dawley rats ( Rattus norvegicus ) were assigned to five groups ( n &#x202f;=&#x202f;8): control, diosgenin alone (80&#x202f;mg/kg), streptozotocin, streptozotocin plus diosgenin 40&#x202f;mg/kg, and streptozotocin plus diosgenin 80&#x202f;mg/kg. After 28&#x202f;days, glycemic indices, pancreatic oxidative-stress markers, inflammatory mediators, apoptosis-associated markers, &#x3b2;-cell-related genes, and Nrf2/Keap1/HO-1 pathway-associated measures were assessed. Histology, insulin immunohistochemistry, transmission electron microscopy, Pearson correlation analysis, and molecular docking were also performed. Streptozotocin significantly increased fasting glucose, MDA, TNF-&#x3b1;, IL-1&#x3b2;, nitrite, total caspase-3, Casp3 , Bax , and Keap1 , while significantly reducing serum insulin, GSH, SOD, CAT, Ins1 , Pdx1 , Slc2a2 , Nfe2l2 , Hmox1 , HO-1 protein, and C-peptide. At 40&#x202f;mg/kg, diosgenin significantly improved fasting glucose, insulin, redox markers, TNF-&#x3b1;, nitrite, apoptosis-associated markers, &#x3b2;-cell-related genes, Nrf2/Keap1/HO-1 measures, and C-peptide. The 80&#x202f;mg/kg dose produced broader overall recovery. Histology and insulin immunohistochemistry showed better islet preservation and insulin staining, while ultrastructural examination demonstrated improved preservation of pancreatic acinar cells. Docking predicted favorable interactions with Keap1 and caspase-3. Pooled correlations further linked Nfe2l2 expression with HO-1 and C-peptide and related oxidative stress to apoptosis-associated changes, without establishing causality across treatment groups. Diosgenin mitigates streptozotocin-induced pancreatic injury and preserves &#x3b2;-cell-associated function, with a stronger overall response at 80&#x202f;mg/kg. These findings support an association with restoration of Nrf2/Keap1/HO-1-related signaling, although pathway-specific confirmation remains required.",
       "categories": [
         "internalMedicine"
       ]
@@ -278,40 +521,6 @@
       ]
     },
     {
-      "pmid": "43207726",
-      "title": "Case Report: Schiff-Sherrington-like posture in a dog with central cord syndrome and multifocal intervertebral disc disease.",
-      "journal": "Frontiers in Veterinary Science",
-      "authors": "Park SW, Park SJ, Kim K, Cho YT, Baek SH, Ro WB, Lee CM",
-      "date": "2026 12 18",
-      "dateObject": "2026 12 18",
-      "abstract": "The Schiff-Sherrington posture is classically associated with an acute, severe thoracolumbar (T3-L3) spinal cord lesion and is characterized by thoracic-limb extensor hypertonia despite preserved thoracic-limb postural reactions. In contrast, central cord syndrome (CCS) is characterized by paresis that is more severe in the thoracic limbs than in the pelvic limbs, or that involves only the thoracic limbs. This report describes a dog with multifocal intervertebral disc disease (IVDD) presenting with greater motor impairment of the thoracic limbs than of the pelvic limbs, consistent with CCS, together with marked thoracic-limb extensor hypertonia resembling a Schiff-Sherrington posture. A 10-year-old spayed female Miniature Pinscher presented with acute non-ambulatory tetraparesis following a fall. Neurological examination revealed marked thoracic-limb extensor hypertonia, and manual flexion of the thoracic limbs resulted in an immediate, forceful return to rigid extension. Despite the overall non-ambulatory tetraparetic status, no effective voluntary motor activity was observed in the thoracic limbs, whereas greater motor function was retained in the pelvic limbs. Paw placement was absent in both thoracic limbs and reduced to absent in the pelvic limbs, and a hopping response remained elicitable in the right pelvic limb. Segmental spinal reflexes were preserved. These findings indicated more severe paresis in the thoracic limbs than in the pelvic limbs, consistent with CCS. Magnetic resonance imaging identified multifocal cervical and thoracolumbar intervertebral disc extrusions and protrusions, with only mild cervical spinal cord compression despite the severity of the neurological deficits. The dog was managed conservatively and regained independent ambulation by day 9. This case highlights a potential diagnostic challenge in multifocal spinal disease, in which marked thoracic-limb extensor hypertonia resembling a Schiff-Sherrington posture may coexist with thoracic-limb-predominant paresis indicating cervical spinal cord involvement. Careful assessment of motor function, segmental spinal reflexes, and postural reactions, rather than limb posture alone, is important for accurate neuroanatomical localization in dogs with atypical or multifocal spinal cord disease.",
-      "categories": [
-        "neurology"
-      ]
-    },
-    {
-      "pmid": "43207719",
-      "title": "Comprehensive resistance profiling in Staphylococcus pseudintermedius from canine pyoderma: integrating whole genome and phenotypic data.",
-      "journal": "Frontiers in Veterinary Science",
-      "authors": "Mart&#xed;n-Ca&#xf1;abate J, Mart&#xed;-Carreras J, Migura-Garcia L, Ferrer L, Francino O",
-      "date": "2026 12 18",
-      "dateObject": "2026 12 18",
-      "abstract": "Staphylococcus pseudintermedius is the leading cause of canine pyoderma, and methicillin-resistant (MRSP) and multidrug-resistant (MDR) strains pose a growing therapeutic and zoonotic concern. Genomic approaches increasingly complement phenotypic susceptibility testing, but genotype-phenotype concordance varies across antimicrobial classes and populations. This study evaluated the performance of genotypic antimicrobial resistance prediction against phenotypic susceptibility in 60 S. pseudintermedius isolates recovered from 58 dogs with pyoderma in Spain. Isolates were characterized by Oxford Nanopore whole-genome sequencing, and resistance genes and point mutations were identified using Solu (AMRFinderPlus). Minimum inhibitory concentrations were determined for 17 antimicrobials and interpreted using EUCAST epidemiological cut-off values (ECOFFs). The collection showed high genomic diversity, with no predominant sequence type, and 11.7% of isolates were MRSP. Sensitivity and specificity of genotypic prediction were generally high, exceeding 80% for most antimicrobials, but lower sensitivity was observed for trimethoprim, sulfamethoxazole, mupirocin, and fusidic acid, and lower specificity for penicillin. Targeted analysis of resistance-associated point mutations in DHFR, FolP, IleS, and FusA improved sensitivity for these antimicrobials, markedly so for sulfamethoxazole, mupirocin, and fusidic acid. After incorporating these additional determinants, most genotype-phenotype discordances were resolved, although a subset of phenotypically resistant isolates remained without an identifiable genetic basis, suggesting the involvement of yet uncharacterized resistance mechanisms. These findings support the use of genome-based resistance prediction as a promising screening tool for canine pyoderma management, while underscoring the continued need for combined genotypic-phenotypic testing and improved resistance gene databases for S. pseudintermedius .",
-      "categories": [
-        "dermatology"
-      ]
-    },
-    {
-      "pmid": "43207685",
-      "title": "Six-hour urine output and temporal profiles following enavogliflozin and furosemide administration in healthy beagle dogs.",
-      "journal": "Frontiers in Veterinary Science",
-      "authors": "Kim M, Kim J, Seo M, Cho J, Park C",
-      "date": "2026 12 18",
-      "dateObject": "2026 12 18",
-      "abstract": "Sodium-glucose cotransporter 2 (SGLT2) inhibitors induce osmotic diuresis and may complement conventional diuretic therapy; however, their acute diuretic effects in dogs remain poorly characterized. This study evaluated the short-term diuretic and biochemical effects of enavogliflozin compared with furosemide in healthy dogs. Seven healthy Beagle dogs were enrolled in a prospective, fixed-order, four-period crossover study with 2-week washout intervals. Each dog received no treatment (control), furosemide at 2 mg/kg, enavogliflozin at 0.2 mg/kg, and enavogliflozin at 0.5 mg/kg. Urine output was measured serially for 6 h. Blood glucose was measured before and at 3 and 6 h after enavogliflozin administration, whereas serum sodium, potassium, and creatinine were measured at the same time points after each active treatment. Repeated measurements were analyzed using linear mixed-effects models. Mean &#xb1; standard deviation (SD) of the 6-h cumulative urine output was 9.26&#x202f;&#xb1;&#x202f;2.23&#x202f;mL/kg in the control period, 45.28&#x202f;&#xb1;&#x202f;17.51&#x202f;mL/kg after furosemide, 41.33&#x202f;&#xb1;&#x202f;13.82&#x202f;mL/kg after enavogliflozin at 0.2&#x202f;mg/kg, and 39.99&#x202f;&#xb1;&#x202f;4.13&#x202f;mL/kg after enavogliflozin at 0.5&#x202f;mg/kg. All active treatments significantly increased cumulative urine output compared with the control (all Holm-adjusted p &#x202f;<&#x202f;0.001), whereas no significant differences were detected among the three active treatments. However, treatment-related temporal profiles differed significantly (as indicated by the treatment-by-time interaction, p &#x202f;<&#x202f;0.001): furosemide produced higher urine output rates during selected early intervals between 0.5 and 2 h, whereas both enavogliflozin groups peaked later, at 2.5-3 h. Neither enavogliflozin dose caused a significant change in blood glucose. Potassium responses differed among treatments ( p &#x202f;<&#x202f;0.001), with decreases from baseline after furosemide and a significant increase at 3 h after enavogliflozin at 0.5 mg/kg. No significant treatment effect was detected for sodium, whereas creatinine findings were inconsistent across primary and sensitivity analyses. These findings indicate that single-dose enavogliflozin at 0.2 or 0.5&#x202f;mg/kg induces substantial 6-h diuresis in healthy dogs and has a later temporal profile than furosemide.",
-      "categories": []
-    },
-    {
       "pmid": "43200018",
       "title": "Effect of injectate volume on distribution following ultrasound-guided lateral quadratus lumborum injection in canine cadavers.",
       "journal": "BMC Veterinary Research",
@@ -396,44 +605,6 @@
       "abstract": "Left atrial (LA) reservoir strain (S_R), assessed by two-dimensional speckle-tracking echocardiography (2D-STE), reflects LA function and may reveal subtle alterations in LA mechanics in cats with American College of Veterinary Internal Medicine (ACVIM) stage B1 hypertrophic cardiomyopathy (HCM) compared with healthy cats. This study aimed to determine whether LA S_R differs between cats with HCM (stage B1) and healthy cats using 2D-STE. In total, 61 client-owned cats were retrospectively identified and included from medical databases. These cats were classified as healthy controls (stage A, n&#x2009;=&#x2009;30) or as having preclinical HCM (stage B1, n&#x2009;=&#x2009;31) according to ACVIM consensus guidelines. All cats underwent a comprehensive conventional echocardiographic examination, including two-dimensional, M-mode, color Doppler, pulsed-wave Doppler, and tissue Doppler imaging, as part of clinical care or screening protocols. Conventional two-dimensional assessment of LA size and function included the left atrium to aortic root ratio, LA diameter, LA area, LA fractional shortening, and LA ejection fraction. LA S_R was subsequently measured offline using automated function imaging software. Reproducibility was assessed via intra- and inter-observer intraclass correlation coefficients (ICCs). Receiver operating characteristic curve analysis was performed to compare the discriminatory performance of LA S_R and the evaluated LA variables between the predefined study groups. Cats with ACVIM stage B1 HCM had significantly lower LA S_R than healthy controls (19.0% (interquartile range (IQR) 14.5-22.0) vs 38.0% (IQR 30.25-42.50), respectively; P &#x2009;<0.001). LA S_R reproducibility was high, with an intra-observer ICC of 0.974 and an inter-observer ICC of 0.894. Assessment of LA S_R was feasible in cats with stage B1 HCM. LA S_R values differed between affected cats and healthy controls, with lower values observed in the affected group and good reproducibility. These findings suggest that LA S_R may provide complementary information on LA function in cats with this stage of disease.",
       "categories": [
         "cardiology"
-      ]
-    },
-    {
-      "pmid": "43201146",
-      "title": "Investigation of CD25, CD30, and KIT expressions in feline cutaneous mast cell tumor.",
-      "journal": "Frontiers in Veterinary Science",
-      "authors": "Sirivisoot S, Kasantikul T, Rungsipipat A",
-      "date": "2026 12 17",
-      "dateObject": "2026 12 17",
-      "abstract": "Feline cutaneous mast cell tumors (FeMCTs) are classified into three histomorphological subtypes: well-differentiated, atypical, and pleomorphic. Common diagnostic methods, such as toluidine blue (TB) staining and CD117 (KIT) immunostaining, may fail to identify all FeMCTs, particularly the pleomorphic and atypical types. Additional markers are still needed for FeMCT diagnosis. CD25 and CD30, which are lymphocyte markers, are aberrantly expressed in human neoplastic mast cells and have been used as ancillary diagnostic markers. However, their expression in FeMCTs has not yet been reported. This study investigated the expression of CD25, CD30, and KIT using immunohistochemistry, in combination with TB staining, in 59 well-differentiated, 10 atypical, and 5 pleomorphic FeMCTs. Across histological subtypes, 45 of the 74 specimens (60.81%) showed moderate-to-strong membranous or cytoplasmic labeling for CD25, while 56 out of 74 (75.68%) demonstrated mild-to-moderate granular cytoplasmic labeling for CD30. Among the four staining methods, TB had the highest detection rate (67/74, 91%), which was significantly higher than CD25 ( p &#x202f;<&#x202f;0.001) and CD30 ( p &#x202f;=&#x202f;0.002), but not significantly different from KIT ( p &#x202f;=&#x202f;0.055). Although CD25 and CD30 alone were positive in some FeMCT cases, their combined use alongside TB staining and KIT immunostaining may increase the overall detection rate for an FeMCT diagnosis.",
-      "categories": [
-        "oncology",
-        "dermatology"
-      ]
-    },
-    {
-      "pmid": "43201140",
-      "title": "Effect of renin-angiotensin-aldosterone system inhibition on serum erythropoietin in dogs with proteinuric chronic kidney disease.",
-      "journal": "Frontiers in Veterinary Science",
-      "authors": "Huang JHC, Louren&#xe7;o BN, Wood M, Evans H, Martinez B, Coleman AE",
-      "date": "2026 12 17",
-      "dateObject": "2026 12 17",
-      "abstract": "The renin-angiotensin-aldosterone system (RAAS) affects erythropoiesis through pathways dependent or independent of serum erythropoietin concentration. Inhibitors of this system are often prescribed to dogs with proteinuric chronic kidney disease (CKD). This retrospective study aimed at describing the effects of treatment with enalapril (0.5 mg/kg PO q12h) or telmisartan (1.0 mg/kg PO q24h) on serum erythropoietin concentrations in these dogs. Serum erythropoietin concentration was measured in banked serum samples from a previous clinical trial, during which dogs with proteinuric CKD were randomized to receive enalapril or telmisartan and monitored for changes in hematocrit. Serum erythropoietin concentrations were measured by a commercial laboratory on samples obtained before and after 7 and 30 days of treatment. Hematocrit and serum erythropoietin concentrations (with or without adjustment for hematocrit) at follow-up were compared to pre-treatment baseline using a paired Wilcoxon test and linear mixed models, respectively. From the previous clinical trial, 33 dogs with proteinuric CKD had serum samples available and were included in this study. In dogs treated with telmisartan, serum erythropoietin concentrations were lower on treatment day 7 compared to baseline (percentage change with hematocrit adjustment, -32.9% [95% CI, -49.1% to -11.7%], p = 0.003; percentage change without hematocrit adjustment, -32.7% [95% CI, -48.7% to -11.7%], p = 0.003). Hematocrit was mildly decreased on day 30 compared to baseline (median change, -3.0%; p = 0.012). Overall, our data suggest that proteinuric dogs treated with telmisartan experience a transient decrease in serum erythropoietin and a subsequent, mild decrease in hematocrit. Causality, clinical significance, and longer-term temporal pattern of the observed changes cannot be determined in this retrospective study.",
-      "categories": [
-        "internalMedicine"
-      ]
-    },
-    {
-      "pmid": "43201067",
-      "title": "Cytology-led, topical-first antimicrobial prescribing for surface and superficial pyoderma in canine atopic dermatitis: a retrospective study of 192 dogs.",
-      "journal": "Frontiers in Veterinary Science",
-      "authors": "Mastan LE, Pintilie AC, Sevastre B, Mircean V",
-      "date": "2026 12 17",
-      "dateObject": "2026 12 17",
-      "abstract": "Canine atopic dermatitis (cAD) is frequently complicated by recurrent secondary bacterial and Malassezia infections, making this population an important driver of antimicrobial use in companion-animal practice. This single-centre, retrospective study describes cytology-guided antimicrobial prescribing at the first consultation for surface and superficial pyoderma in dogs with cAD presented to a referral dermatology service between January 2022 and July 2025. Of 696 dogs screened, 369 were diagnosed with cAD, and 192 with cytologically confirmed surface and/or superficial pyoderma, without deep pyoderma, formed the study cohort. Superficial pyoderma was present in 163 dogs (84.9%), most often as superficial bacterial folliculitis (60.4%) or pedal superficial pyoderma (39.6%), and surface pyoderma in 67 (34.9%). A concurrent Malassezia infection was present in 95 dogs (49.5%) and otitis externa in 86 (44.8%). At the first consultation, cutaneous topical therapy was prescribed to 184 dogs (95.8%), and 147 (76.6%) were not prescribed any systemic antimicrobial. Chlorhexidine-based antiseptics were the most frequently prescribed cutaneous agents (94.3% of the cohort). Systemic antibiotics were prescribed to 43 dogs (22.4%), most often amoxicillin-clavulanate (55.8%) or cefalexin (23.3%); fluoroquinolones, the only highest-priority critically important antimicrobials prescribed systemically, were prescribed to 8 dogs (4.2% of the cohort), seven of which had concurrent bacterial or mixed otitis externa. In multivariable Firth penalised-likelihood logistic regression, systemic antibiotic prescription was independently associated only with superficial rather than surface-only pyoderma (OR 5.84; 95% CI 1.37-54.53); associations with concurrent otitis externa (OR 1.85; 95% CI 0.91-3.85) and age (OR 1.09 per year; 95% CI 0.99-1.21) did not reach significance. In this population of atopic dogs with surface and superficial pyoderma, three-quarters of patients were not prescribed any systemic antimicrobial at the first consultation, consistent with a cytology-led, topical-first approach.",
-      "categories": [
-        "internalMedicine",
-        "dermatology"
       ]
     },
     {
@@ -567,45 +738,6 @@
       ]
     },
     {
-      "pmid": "43195030",
-      "title": "Case Report: SARS-CoV-2 omicron infection and severe cardiac comorbidity in a Trypanosoma cruzi -infected domestic cat and subsequent viral detection in a veterinary technician.",
-      "journal": "Frontiers in Veterinary Science",
-      "authors": "Ferreira FC, Zelachowski K, Tang WW, Pervin T, Shah D, Neuman BW, Tarleton R, Rech RR, Groch KR, Hamer GL, Saunders AB, Hamer SA",
-      "date": "2026 12 16",
-      "dateObject": "2026 12 16",
-      "abstract": "Companion animals are susceptible to SARS-CoV-2, but natural infections with late-Omicron lineages remain uncommon despite ongoing surveillance, and little is known about their health impact. We report a case of a domestic cat with pre-existing cardiac disease and persistently elevated cardiac troponin I that developed a relapse of respiratory distress during an episode of SARS-CoV-2 infection, resulting in owner-elected euthanasia. Virological analysis demonstrated the cat shed infectious virus. Postmortem analysis revealed fibrotic endomyocardial lesions in the ventricle and atria and secondary pulmonary edema along with interstitial pneumonia compatible with SARS-CoV-2-associated pneumonia. However, concurrent conditions precluded attribution of the cat's clinical deterioration to SARS-CoV-2. Because a veterinary technician who handled the cat during the infectious period later tested positive for SARS-CoV-2, we evaluated the possibility of cat-to-human transmission. Genomic analysis recovered the two viruses as each other's closest relatives within the Texas KP.3.1.1 Omicron clade. Their consensus genomes differed at only three positions and shared four substitutions relative to ancestral KP.3.1.1, compatible with, but not conclusive for direct transmission. Additionally, the cat had evidence of low-level Trypanosoma cruzi infection, agent of Chagas disease, supported by serology, antemortem blood deep-sampling PCR and postmortem cardiac tissue deep-sampling PCR. We report infectious KP.3.1.1 shedding by a cat alongside a temporally and genomically compatible infection in an exposed veterinary technician. Although directionality of transmission could not be resolved, we demonstrate the value of rapid, paired human-animal sampling, virus isolation and genomic analysis for identifying potential bidirectional transmission events at the human-companion animal interface.",
-      "categories": [
-        "cardiology",
-        "internalMedicine"
-      ]
-    },
-    {
-      "pmid": "43194903",
-      "title": "Case Report: Calcite rhinolithiasis in a Chihuahua with chronic nasal discharge.",
-      "journal": "Frontiers in Veterinary Science",
-      "authors": "Yang HS, An YH, Song MG, Kim DH, Lee JE, Kim YJ, Dan TJ, Park HM",
-      "date": "2026 12 16",
-      "dateObject": "2026 12 16",
-      "abstract": "A 13-year-old spayed female Chihuahua was presented with right-sided nasal discharge, nasal pain, blepharospasm and recurrent epistaxis. The dog had a history of chronic rhinitis and reverse sneezing. Computed tomography (CT) revealed two mineral-attenuating structures within the right nasal cavity and one mineral-attenuating structure within the left nasal cavity. Rhinoscopic examination identified firm mineralized lesions in the right nasal cavity with surrounding mucosal edema. The right-sided lesions were successfully removed using a combination of antegrade extraction through the nasal cavity and retrograde manipulation toward the oral cavity, whereas the mineralized structure suspected in the left nasal cavity was not identified during rhinoscopy. Compositional analysis of one of the removed mineralized specimens revealed 100% calcite, consistent with calcium carbonate, supporting a diagnosis of right-sided rhinolithiasis. After endoscopic removal, the right-sided nasal pain response, mucopurulent nasal discharge, blepharospasm and epistaxis resolved, although mild clinical signs associated with pre-existing chronic rhinitis persisted. At the 2-month follow-up, CT showed no recurrence of the removed right-sided mineralized lesions. At 7 months, no recurrence of the previous right-sided nasal signs was reported, although mild signs of pre-existing chronic rhinitis persisted. Histopathological examination of the nasal mucosa at the previous rhinolith site revealed chronic-active inflammatory rhinitis without evidence of neoplasia or fungal infection. This case highlights the importance of considering rhinolithiasis in dogs with chronic unilateral nasal signs and intranasal mineralized lesions, and demonstrates the usefulness of further examination including CT, rhinoscopy, compositional analysis, follow-up CT, and histopathological evaluation.",
-      "categories": [
-        "internalMedicine",
-        "oncology"
-      ]
-    },
-    {
-      "pmid": "43194857",
-      "title": "Case Report: Pelvic wall closure: a new flap technique in three cases.",
-      "journal": "Frontiers in Veterinary Science",
-      "authors": "Kiniger C, Moioli M, Heidrich Y, Meneses F, Soto S, Blatter S, Vincenti S",
-      "date": "2026 12 16",
-      "dateObject": "2026 12 16",
-      "abstract": "One dog and one cat underwent external partial hemipelvectomy to remove, respectively, a pelvic and a hindlimb tumor, achieving clean margins. A hit-by-car cat with a comminuted femur fracture and a prepubic hernia underwent limb amputation. All three cases presented a large pelvic defect afterward, which was closed with an intact or pathology-free rectus femoris muscle flap. All cases were discharged after a few days in good general condition and progressively improved gait and walking coordination. Reconstructing the gap created after an external hemipelvectomy or a traumatic prepubic herniation can be challenging. Different techniques have been described using the available/preserved hindlimb muscles. Here, we present a new closure method using the entire rectus femoris muscle from its origin to its end with the patellar tendon on the tibial crest, which proved to be a valuable anchorage point for strong reconstruction of the pelvic or prepubic defect.",
-      "categories": [
-        "oncology",
-        "surgery"
-      ]
-    },
-    {
       "pmid": "43194566",
       "title": "Clinical, Histopathological and Phenotypic Characterisation of Cutaneous Non-Epitheliotropic T-Cell Lymphoma Associated With Widespread Metastasis in a Cat.",
       "journal": "Veterinary Dermatology",
@@ -698,39 +830,6 @@
         "oncology",
         "surgery"
       ]
-    },
-    {
-      "pmid": "43189520",
-      "title": "Case Report: Complete reconstruction of extensive traumatic nuchal ligament rupture in a dog using autologous fascia lata graft with suture tape augmentation.",
-      "journal": "Frontiers in Veterinary Science",
-      "authors": "Oh J, Yoon J, Bae S, Jeon Y, Kim DH, Jeong SM, Lee H, Jeong J",
-      "date": "2026 12 15",
-      "dateObject": "2026 12 15",
-      "abstract": "This case report describes single-stage reconstruction of an extensive traumatic nuchal ligament rupture in an 8-year-old castrated male mixed-breed dog. The dog was referred approximately 2 weeks after a dog-bite injury for persistent cervical ventroflexion unresponsive to wound care and external coaptation. Advanced imaging revealed complete nuchal ligament rupture with tears of the left cervical epaxial muscles. At surgery, approximately 4 weeks after the injury, the retracted stumps left a defect of approximately 4 cm that could not be closed without excessive tension. A folded autologous fascia lata graft was secured to the stumps with bidirectional Krackow sutures in a Giftbox configuration and augmented with a 2 mm suture tape anchored to the C2 spinous process and the T1-T2 supraspinous ligament, with fixation performed in mild cervical extension. A cervicothoracic orthosis was used and gradually discontinued by 5 months postoperatively. Cervical posture improved from the immediate postoperative period, magnetic resonance imaging at 4 months showed an intact reconstruction, and normal head carriage was maintained at 8 months. In this dog, fascia lata graft reconstruction with suture tape augmentation was associated with a favorable outcome and may be an option for nuchal ligament defects that cannot be repaired primarily.",
-      "categories": [
-        "surgery",
-        "dermatology"
-      ]
-    },
-    {
-      "pmid": "43189330",
-      "title": "Quantitative assessment of anterior segment structures in dogs with primary angle-closure glaucoma using ultrasound biomicroscopy.",
-      "journal": "Frontiers in Veterinary Science",
-      "authors": "Kim D, Kim S, Park KM",
-      "date": "2026 12 15",
-      "dateObject": "2026 12 15",
-      "abstract": "Primary angle-closure glaucoma (PACG) is the predominant form of primary glaucoma in dogs, yet the structural basis for disease predisposition remains incompletely characterized. This study used ultrasound biomicroscopy (UBM) to compare anterior segment structures across PACG disease stages in dogs and to identify parameters associated with PACG risk. Sixty-two eyes from 41 dogs were prospectively allocated to normal ( n &#x202f;=&#x202f;34), PACG-predisposed ( n &#x202f;=&#x202f;19), and postcongestive PACG ( n &#x202f;=&#x202f;9) groups. Eight UBM parameters of the iridocorneal angle, ciliary cleft, and ciliary body were measured, and inter-eye correlation was accounted for using generalized estimating equations. Compared with normal eyes, both PACG groups showed a larger iridocorneal angle ( p &#x202f;&#x2264;&#x202f;0.0065) and a smaller angle-opening distance ( p &#x202f;&#x2264;&#x202f;0.0310), and the iridocorneal angle also differed between the two PACG groups ( p &#x202f;=&#x202f;0.0375). Ciliary cleft width, length, and area were significantly reduced in PACG-predisposed eyes (all p &#x202f;&#x2264;&#x202f;0.0002) and were absent in postcongestive PACG eyes, differing across all pairwise comparisons (all p &#x202f;<&#x202f;0.0001). Ciliary body thickness was reduced in both PACG groups relative to normal eyes ( p &#x202f;&#x2264;&#x202f;0.0004) and was lower in postcongestive PACG than in PACG-predisposed eyes ( p &#x202f;=&#x202f;0.0270), whereas ciliary body length and area did not differ among groups. These findings indicate subclinical ciliary cleft narrowing and ciliary body thinning in PACG-predisposed fellow eyes that appeared clinically normal on gonioscopy. Ciliary cleft metrics and ciliary body thickness may serve as imaging indicators of PACG risk, and UBM may provide structural information complementary to gonioscopy.",
-      "categories": []
-    },
-    {
-      "pmid": "43189152",
-      "title": "Development of an anatomical body coding scheme toward automated full-body pose estimation of domestic cats.",
-      "journal": "Frontiers in Veterinary Science",
-      "authors": "Farhat N, Bremhorst A, Zamansky A, van der Linden D, Finka L, Waterman J, Barcelos AM, Martvel G",
-      "date": "2026 12 15",
-      "dateObject": "2026 12 15",
-      "abstract": "Assessing welfare in domestic cats presents significant challenges due to their tendency to exhibit subtle behavioral cues that are difficult for human observers to reliably identify and interpret. This is particularly difficult in shelter settings, where stress and disease risks are high, many cats must be monitored under time constraints, and individual cats may be adversely affected by the observer effect due to fear of unfamiliar humans. Automated camera-based solutions offer a promising direction in animal welfare assessment, helping to obviate some of the core issues of manual approaches. However, realizing this potential requires foundational infrastructure for objective, quantitative measurement of body configuration. While prior work has established anatomy-based facial landmark detection for cats, no equivalent framework exists for whole-body postural analysis, despite the relevance of body posture to welfare-relevant states, including pain, stress, and fear. In the current study, we present the Cat Body Coding Scheme (CatBCS), which was initially defined with 42 anatomically informed keypoints spanning the face, cervical and thoracic spine, forelimbs, hindlimbs, and tail; and subsequently refined to 35 landmarks based on visibility and annotatability in a real-world shelter-based image dataset. The scheme was developed by a behavioral researcher and cat behavior and welfare specialists, with each landmark selected for its anatomical relevance to welfare-related postural features. We annotated 1,500 images of cats in shelter environments with the CatBCS scheme and trained 27 pose estimation models (YOLO, two-stage and DeepLabCut). A fine-tuned SuperAnimal-Quadruped network placed 84.5% of visible landmarks within 10% of the cat's size (72.0% when hidden landmarks were included), ahead of the best YOLO and two-stage models (81.0% each). CatBCS represents the first automated, anatomy-based full-body landmark framework, laying the foundation for future objective, standardized feline welfare assessment and monitoring systems in shelter and clinical settings.",
-      "categories": []
     },
     {
       "pmid": "43193502",
@@ -854,18 +953,6 @@
       "categories": []
     },
     {
-      "pmid": "43178504",
-      "title": "Circulating microRNAs as noninvasive biomarkers for canine hepatotoxicity and hepatobiliary disease: current evidence from experimental injury models, spontaneous hepatopathies and congenital vascular disorders, and translational challenges.",
-      "journal": "Frontiers in Veterinary Science",
-      "authors": "Yufa M, Liping C, Xin L, Li S, Xiaobing Z",
-      "date": "2026 12 12",
-      "dateObject": "2026 12 12",
-      "abstract": "Hepatotoxicity remains one of the most frequent adverse findings in beagle dog repeat-dose toxicology studies and poses a major diagnostic challenge in companion-animal clinical practice. Conventional serum biochemistry and liver histopathology have notable limitations for early detection of liver damage: serum enzyme elevation typically occurs after substantial parenchymal injury, whereas liver biopsy is invasive and unsuitable for repeated longitudinal monitoring. Circulating microRNAs (miRNAs) have drawn growing attention as candidate noninvasive biomarkers to fill this diagnostic gap. This narrative review synthesizes current evidence for circulating miRNAs in canine hepatotoxicity and hepatobiliary disease, focusing primarily on experimental hepatocellular injury models. Existing data indicate that serum miR-122 increases prior to alanine aminotransferase (ALT)/aspartate aminotransferase (AST) elevation during acute hepatocellular necrosis, with reported fold changes ranging from 6.3-to 712.1-fold depending on the toxicant and dose. Distinct miRNA profiles are associated with different types of hepatic injury and hepatobiliary disease: miR-122, miR-21 and miR-222 demonstrate specific elevations in dogs with gallbladder mucocele in the setting of cholestatic biliary disease; circulating miR-34a is upregulated in dogs with cholelithiasis accompanied by hepatic steatosis or fibrosis, and in selected subtypes of congenital portosystemic shunts; circulating miR-29a is linked to hepatic fibrosis, with upregulation in dogs that contrasts with the downregulation reported in humans. The diagnostic performance of miR-122 in dogs with liver disease achieves a receiver operating characteristic area under the curve (AUC-ROC) of 0.93, with 77% sensitivity and 97% specificity at the established upper reference limit. Nevertheless, several practical barriers hinder clinical and toxicological translation, including interlaboratory variation in detection workflows, hemolysis-induced analytical bias, lack of breed-specific reference intervals, and limited multicenter validation from adequately sized cohorts. Harmonized assay protocols, prospective multicohort validation, and development of point-of-care testing platforms will be required before miRNA panels can be widely adopted in routine veterinary diagnostic and safety assessment workflows.",
-      "categories": [
-        "internalMedicine"
-      ]
-    },
-    {
       "pmid": "43171743",
       "title": "Carbapenem-resistant Enterobacterales infections in 6 dogs at a tertiary veterinary teaching hospital.",
       "journal": "American Journal of Veterinary Research",
@@ -902,16 +989,6 @@
       "categories": [
         "neurology"
       ]
-    },
-    {
-      "pmid": "43169894",
-      "title": "Protecting cat welfare and owner wellbeing: a qualitative study informing a neuroinclusive support framework for behaviour-related relinquishment risk.",
-      "journal": "Frontiers in Veterinary Science",
-      "authors": "Kargas N, Hatam EV, Mills DS, Barcelos AM",
-      "date": "2026 12 11",
-      "dateObject": "2026 12 11",
-      "abstract": "Cat behavioural issues can place considerable strain on human-cat relationships, with potential consequences for owner wellbeing, household safety, cat welfare, and retention. Although previous research has identified behavioural problems, owner circumstances, housing, finances, and household composition as factors associated with companion animal relinquishment, little is known about cat owners' perceptions of the relationship between behavioural strain, relinquishment risk, and the forms of support they perceive as helpful, or how these might vary with neurodiversity. This qualitative study aimed to examine cat owners' accounts of behaviour-related relinquishment pressure and perceived support needs and to integrate these accounts into a neuroinclusive cat welfare-support framework. The study analysed open-ended survey responses from a larger online survey of 1,942 cat owners, of whom 183 and 1,602, respectively, responded to the relinquishment-related and support/intervention-related open-ended questions. Participants were assigned to six analytical groups based on self-reported diagnostic or identity status, including autistic, attention deficit hyperactivity disorder (ADHD), co-occurring autism and ADHD, other neurodivergent, mental-health-condition, and non-neurodivergent groups. Using reflexive thematic analysis informed by a critical realist orientation, we examined participants' accounts of why behavioural problems might lead to relinquishment consideration and what forms of support could improve owner wellbeing and reduce relinquishment risk. Group patterns were interpreted cautiously as exploratory and descriptive, with emphasis on shared cross-group pressures and accessibility considerations rather than diagnostic differences. Themes suggested that relinquishment pressure emerged through intersecting concerns about owner and household wellbeing, cat welfare, safety and risk of harm, financial and practical limitations, and environmental mismatch or unresolved behavioural problems. Support needs appeared to cluster around accessible professional behavioural support, peer and community support, education and early intervention, digital and technological resources, home-based guidance, and financial or structural support. Cross-cutting patterns highlighted ethical responsibility towards cats, reciprocal links between owner mental health and cat behaviour, and moral expectations of responsible cat ownership. The findings support a neuroinclusive cat welfare-support framework in which veterinarians, behaviourists, shelters, rescues, and other cat welfare organisations provide accessible, affordable, non-judgemental, and behaviourally informed support while recognising that ethical rehoming may sometimes be necessary when welfare or safety cannot be protected.",
-      "categories": []
     },
     {
       "pmid": "43119238",
@@ -1001,16 +1078,6 @@
         "internalMedicine",
         "surgery"
       ]
-    },
-    {
-      "pmid": "43162711",
-      "title": "From One Health policy to operational action: strengthening rabies elimination governance in Ghana.",
-      "journal": "Frontiers in Veterinary Science",
-      "authors": "Danquah JB, Yamoah JAA, Ohene-Asa H, Kwara LK, Ababio PT",
-      "date": "2026 12 10",
-      "dateObject": "2026 12 10",
-      "abstract": "Dog-mediated human rabies deaths are preventable, but achieving the global target of zero deaths by 2030 depends on translating One Health commitments into sustained operational action. This Perspective examines the gap between Ghana's One Health policy architecture and the delivery of routine rabies prevention. It draws on an online recorded World Rabies Day meeting convened by the Council for Scientific and Industrial Research - Animal Research Institute (CSIR - ARI) on 23rd October 2023 and published studies. Participants described fragmented surveillance, inadequate resources and diagnostic capacity, imbalance in public awareness, and weak intersectoral data sharing. Recent studies and available national reports provide useful context but do not establish nationally representative estimates of rabies burden, dog-vaccination coverage, surveillance completeness and access to post-exposure prophylaxis (PEP). Our perspective argues that these accounts point to a substantial implementation gap, and that the central challenge is not simply the absence of policy or technical interventions, but the difficulty of converting the shared priorities into well-coordinated, measurable and accountable actions. We propose four linked governance mechanisms to close this namely, shared indicators, clear institutional responsibilities, resource pooling and joint performance review. Our proposed framework is a practical proposition grounded partly in a single stakeholder meeting; its feasibility and performance will require testing through wider stakeholder consultations and baseline assessments.",
-      "categories": []
     },
     {
       "pmid": "43167265",
@@ -1656,55 +1723,6 @@
       "categories": [
         "cardiology"
       ]
-    },
-    {
-      "pmid": "43118298",
-      "title": "Safety and efficacy of coadministration of omecamtiv mecarbil and pimobendan to healthy dogs.",
-      "journal": "Journal of Veterinary Internal Medicine",
-      "authors": "Lawson PB, Rivas VN, Kurogochi K, Hardgrove CN, Losa SM, Gonzalez AS, Leber M, Holdt SL, Tyrrell WD, Stern JA",
-      "date": "2026 12 01",
-      "dateObject": "2026 12 01",
-      "abstract": "Inotropic support is a mainstay of congestive heart failure therapy and an area of novel drug discovery. Pimobendan and omecamtiv mecarbil (OM) support systolic function through 2 unique mechanisms, yet their possible additive action is unknown. We hypothesize that combination therapy of OM and pimobendan will be safe and effective in increasing systolic function in dogs. Six healthy research colony adult beagle dogs. A single-blinded, placebo-controlled, fixed-sequence, pharmacodynamic study was performed comparing 7 echocardiographic timepoints. Dogs received pimobendan (0.15&#xa0;mg/kg IV) followed by a 30-day washout period and then OM [0.25&#xa0;mg/kg IV bolus and 0.25&#xa0;mg/kg/hr IV constant-rate infusion (CRI) &#xd7;15&#xa0;minutes] followed by dual therapy (OM 0.25&#xa0;mg/kg/hr IV CRI given concurrently with pimobendan at 0.15&#xa0;mg/kg IV). The change from vehicle control for select echocardiographic values, electrocardiographic measurements, blood pressure, and safety assessments were compared between each treatment group. Dual therapy increased left ventricular ejection fraction by 14% when compared to pimobendan alone (95% CI, 1.2-25.9, P&#xa0;=&#xa0;.04), and 13% when compared to OM alone (95% CI, 1.2-23.7, P&#xa0;=&#xa0;.03). PQ interval decreased after dual therapy by 9.53&#xa0;msec when compared to pimobendan alone (95% CI, -0.9 to -18.2, P&#xa0;=&#xa0;.04) and 15&#xa0;msec when compared to OM alone (95% CI, -3.2 to -27.4, P&#xa0;=&#xa0;.02). No adverse events were noted with intravenous administration of pimobendan, OM, or dual therapy in this study. Dual therapy was well-tolerated and improved systolic function compared to pimobendan or OM alone.",
-      "categories": [
-        "cardiology"
-      ]
-    },
-    {
-      "pmid": "43118296",
-      "title": "Evaluation of venous blood electrolytes in cats before and after transsphenoidal hypophysectomy to treat hypersomatotropism and diabetes mellitus.",
-      "journal": "Journal of Veterinary Internal Medicine",
-      "authors": "Drapeau M, Scudder CJ, Church D, Fenn J",
-      "date": "2026 12 01",
-      "dateObject": "2026 12 01",
-      "abstract": "Hypersomatotropism (HST) in cats can be treated with transsphenoidal hypophysectomy which causes transient or long-term diabetes insipidus (DI), increasing the risk of postoperative electrolyte derangements. To describe plasma electrolyte concentrations in cats after hypophysectomy and investigate associations with clinical variables, mass size, or outcome. Ninety cats with HST and diabetes mellitus (DM) treated by transsphenoidal hypophysectomy (2012-2023). Retrospective cohort study. Preoperative descriptive variables, pituitary:brain (P:B) ratio on computed tomography and venous blood electrolyte concentrations (preoperatively and&#xa0;+&#xa0;6, +12, +24, and +48&#xa0;h postoperatively) were recorded. Short-term (postoperative death) and long-term outcome (persistent DI, desmopressin treatment duration, DM remission, DM recurrence, and survival time) were recorded. Statistical tests were performed to evaluate changes in postoperative blood variables and associations with clinical variables, mass size, or outcome. Postoperative venous blood sodium, calcium, chloride, and glucose values varied from preoperative values (P&#xa0;<&#xa0;.001). Hypernatremia (>153&#xa0;mmol/L) developed postoperatively in 83% (n&#xa0;=&#xa0;67/81) cats and ionized hypocalcemia (<1.26&#xa0;mmol/L) in 77% (n&#xa0;=&#xa0;39/51). No significant association was found between preoperative or 48-h postoperative blood sodium or ionized calcium concentrations and preoperative variables or P:B ratio. Persistent DI occurred in 84% (n&#xa0;=&#xa0;52/62) cats with no association with 48-h postoperative blood variables. Diabetes mellitus remission occurred in 74% (n&#xa0;=&#xa0;58/78) cats and neither postoperative hypernatremia nor hypocalcemia was associated with postoperative death or DM remission. Hypernatremia, hypocalcemia, and fluctuations in blood chloride develop frequently after hypophysectomy in cats with HST and DM. These were not associated with persistent DI, survival, or DM remission. Cats with hypersomatotropism (an excess of growth hormone typically caused by a pituitary tumor) usually also present with diabetes mellitus. These cats are sometimes treated by surgical excision of the pituitary gland (transsphenoidal hypophysectomy). As a result of the effect of this surgery on normal pituitary hormone production, cats are at risk of developing abnormalities in certain blood electrolytes such as sodium and chloride. This study documented the changes in blood electrolytes and glucose before and after surgery in 90 cats undergoing hypophysectomy for treatment of hypersomatotropism. Blood glucose, sodium, chloride, and calcium all changed significantly between before and after surgery, with sodium levels increasing to above laboratory reference intervals in 83% of cats and calcium decreasing to below reference intervals in 77%. Despite the frequency of these changes in blood electrolytes, they were not found to be associated with the risk of postoperative death or the chances of achieving remission from diabetes mellitus. These findings might be useful for veterinarians when treating cats after hypophysectomy, showing that blood electrolyte changes are commonly encountered in the 48&#xa0;h after surgery. Provided they are appropriately monitored and managed, these changes do not appear to be associated with a worse outcome.",
-      "categories": [
-        "internalMedicine",
-        "oncology",
-        "surgery",
-        "neurology"
-      ]
-    },
-    {
-      "pmid": "43118148",
-      "title": "Lapatinib-based treatment in dogs with metastatic mammary carcinoma: a retrospective multicenter case series.",
-      "journal": "Journal of Veterinary Internal Medicine",
-      "authors": "Kim D, Kim D, Kim KW, Lee H, Ryu J, Choi M, Yun Y, Kim Y",
-      "date": "2026 12 01",
-      "dateObject": "2026 12 01",
-      "abstract": "Treatment options for dogs with metastatic mammary carcinoma are limited, and clinical data on human epidermal growth factor receptor 2 (HER2)-targeted therapies remain scarce. To describe clinical outcomes and safety of lapatinib-based treatment in dogs with metastatic mammary carcinoma and explore associations between HER2 expression and outcomes. Fifteen client-owned dogs with stage IV or V mammary carcinoma: 5 with inflammatory mammary carcinoma (IMC) and 10 with non-IMC. Retrospective multicenter case series. Dogs received lapatinib-based treatment. Tumor-specific survival (TSS), clinical benefit (CB), adverse events (AEs), and HER2 expression in non-IMC were evaluated. Median TSS was 100&#xa0;days (95% CI, 35-NR). Median TSS was longer in dogs with non-IMC than in those with IMC (169&#xa0;days [95% CI, 139-NR] vs 32&#xa0;days [95% CI, 32-NR]; P&#xa0;=&#xa0;.001). Among dogs with non-IMC, median TSS was longer for HER2-positive than HER2-negative tumors (237&#xa0;days [95% CI, 139-NR] vs 119.5&#xa0;days [95% CI, 30-NR]; P&#xa0;=&#xa0;.094). No dog with IMC achieved CB, whereas 7 of 9 dogs with non-IMC and macroscopic disease achieved CB, with a median duration of 93&#xa0;days. AEs occurred in 9 of 15 dogs and were predominantly grade 1-2. Lapatinib-based treatment was generally well tolerated and might be associated with disease stabilization in some dogs with metastatic mammary carcinoma. HER2-positive tumors showed longer survival than HER2-negative tumors, whereas IMC remained associated with poor outcomes. Dogs with metastatic mammary cancer have limited treatment options. Lapatinib is a targeted anticancer drug that blocks 2 proteins, human epidermal growth factor receptor 2 (HER2) and EGFR, involved in cancer cell growth. This study evaluated clinical outcomes and tolerability of lapatinib-based treatment in 15 dogs with metastatic mammary cancer. Ten dogs had non-inflammatory mammary cancer, whereas 5 had inflammatory mammary cancer, a particularly aggressive form of the disease. The median TSS time was 100&#xa0;days overall, 169&#xa0;days in dogs with non-inflammatory mammary cancer, and 32&#xa0;days in dogs with inflammatory mammary cancer. Seven of 9 dogs with non-inflammatory mammary cancer and measurable disease experienced disease stabilization lasting at least 4 weeks. Among dogs with non-inflammatory mammary cancer, those with HER2-positive tumors had longer median survival times than those with HER2-negative tumors, but this difference was not statistically significant. Adverse events occurred in nine dogs and were generally mild. No dogs required dose reductions or treatment discontinuation because of AEs. These findings suggest that lapatinib-based treatment might help stabilize cancer in some dogs. However, the small sample size and concurrent use of other medications limit conclusions about its effectiveness.",
-      "categories": [
-        "oncology"
-      ]
-    },
-    {
-      "pmid": "43118147",
-      "title": "Serum albumin concentration is associated with hyperthyroidism severity in cats but not with radio-iodine treatment success.",
-      "journal": "Journal of Veterinary Internal Medicine",
-      "authors": "Ganey CN, Frederick SW, Whitlow JB, Cochran LA",
-      "date": "2026 12 01",
-      "dateObject": "2026 12 01",
-      "abstract": "In humans, hyperthyroidism leads to a catabolic state and increased albumin turnover resulting in up to 73% of human hyperthyroid patients being hypoalbuminemic. Hypoalbuminemia will be prevalent in hyperthyroid cats and associated with more severe hyperthyroidism. A total of 682 client-owned hyperthyroid cats. The electronic medical records of cats presented to the internal medicine service at a single hospital for 131I therapy between January 2019 and December 2024 were assessed. Cats were enrolled if they had a comprehensive pre-131I therapy screening. Cats were excluded if they had known or suspected comorbidities that cause protein loss. Serum albumin, creatinine, blood urea nitrogen, and TT4 concentrations were recorded at the pre-treatment screening, and 1-3 and 3-6&#xa0;months post-treatment. Cats were categorized as hypoalbuminemic (&#x2264;2.8&#xa0;g/dL) or normoalbuminemic, and hyperthyroidism severity was defined as mild (TT4, 2.5-6.5&#xa0;&#x3bc;g/dL), moderate (6.5-12&#xa0;&#x3bc;g/dL), or severe (>12&#xa0;&#x3bc;g/dL) at each time point. The correlation between nonparametrically distributed numerical variables was calculated using Spearman's rank correlation coefficient. Only 52 cats (7.6%) were hypoalbuminemic before 131I therapy. Median (range) pre-treatment serum TT4, albumin, BUN, and creatinine concentrations were 7.7 (2.3-40) &#x3bc;g/dL, 3.4 (2.1-4.4) g/dL, 24 (11-70) mg/dL, and 1.1 (0.2-3.0) mg/dL, respectively. Serum albumin and creatinine concentrations were negatively correlated with TT4 concentrations (rho&#xa0;=&#xa0;-0.238, P&#xa0;<&#xa0;.001; rho&#xa0;=&#xa0;-0.443, P&#xa0;<&#xa0;.001, respectively). Eight (42.1%; 95% CI, 20.3%-66.5%) hypoalbuminemic cats were still hyperthyroid after treatment. Hypoalbuminemia was rare. However, hypoalbuminemia might be a prognostic indicator for 131I therapy success, but more information is needed.",
-      "categories": []
     },
     {
       "pmid": "42785357",
@@ -2704,16 +2722,6 @@
         "internalMedicine",
         "dermatology"
       ]
-    },
-    {
-      "pmid": "42559714",
-      "title": "Symmetrical Lupoid Onychodystrophy in Review: Lessons Learned From 31 Cases.",
-      "journal": "Veterinary Dermatology",
-      "authors": "Calesso JR, Souza CP, Bruner SR, Bicalho APCV",
-      "date": "2026 11 10",
-      "dateObject": "2026 11 10",
-      "abstract": "Symmetrical lupoid onychodystrophy (SLO) is a complex disease that exclusively affects the claws of dogs and represents a therapeutic challenge. Biopsy sampling of the third phalanx for histopathological evaluation has historically been the recommended diagnostic test, yet clinical diagnosis is currently encouraged. Numerous treatment protocols of varying success have been proposed for dogs with this condition. The goals of this study are to report clinical findings, treatment protocols and outcomes of dogs with SLO, to propose a rationale for the clinical diagnosis and to discuss therapies for SLO. Thirty-one dogs examined at a veterinary hospital from May 2004 to April 2024. Retrospective analysis of medical records from dogs diagnosed with SLO. The average age of dogs at disease onset and diagnosis was 7&#x2009;years old. Nineteen breeds were represented. Thirty dogs were clinically diagnosed with SLO, mostly presenting with onychodystrophy and onychomadesis, and in one a biopsy sample was collected. Different therapeutic combinations including tetracyclines alone or with niacinamide, pentoxifylline, essential fatty acids (EFAs), vitamin E, biotin and ciclosporin were used for the initial and/or maintenance treatment of SLO. The distinctive presentation of SLO supports its clinical diagnosis. Medical treatment seems to support a favourable long-term outcome, despite the wide variation in protocols and doses. EFAs were commonly used as initial and maintenance therapy, and tetracyclines could often be excluded from the treatment protocol, thus complying with good antimicrobial stewardship practice.",
-      "categories": []
     },
     {
       "pmid": "43004045",
