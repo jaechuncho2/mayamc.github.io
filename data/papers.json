@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-29T03:42:57.811Z",
+  "updated_at": "2026-12-30T01:53:08.125Z",
   "papers": [
+    {
+      "pmid": "43252996",
+      "title": "Clinical validation of a wireless wearable physiologic monitoring system in hospitalized dogs.",
+      "journal": "Journal of Veterinary Internal Medicine",
+      "authors": "Yoon S, Kim M, Chang M, Kim S, Kim BY, Lee H, Kim JH",
+      "date": "2026 12 29",
+      "dateObject": "2026 12 29",
+      "abstract": "Continuous physiologic monitoring is essential in intensive care, but evidence supporting the performance of wireless wearable devices in dogs with naturally occurring cardiac disease remains limited. To validate the accuracy and agreement of a wireless wearable device for continuous monitoring of heart rate (HR), respiratory rate (RR), body temperature, and electrocardiographic (ECG) parameters in dogs admitted to the intensive care unit (ICU). Twenty client-owned dogs admitted to a veterinary teaching hospital ICU, including 6 with naturally occurring cardiac disease. In this prospective observational study, dogs underwent continuous wearable monitoring for 3&#xa0;hours, with paired reference measurements obtained at 2 predefined time points. Agreement was assessed using intraclass correlation coefficients (ICCs), Bland-Altman analysis, and Cohen's kappa. The wearable device demonstrated excellent agreement with reference methods for HR (ICC&#xa0;=&#xa0;0.987; 95% CI, 0.975-0.993) and RR (ICC&#xa0;=&#xa0;0.952; 95% CI, 0.911-0.974), with mean biases of 1.8&#xa0;bpm and&#xa0;-0.40 breaths/min, respectively. Estimated core temperature differed from rectal temperature by a mean bias of 0.43 &#xb0;C, whereas infrared forehead thermometry underestimated rectal temperature (mean bias, -5.76 &#xb0;C). ECG rhythm interpretation showed almost perfect agreement with standard ECG (Cohen's &#x3ba;&#xa0;=&#xa0;0.929), with complete concordance for all abnormal rhythms observed. The wireless wearable monitoring device provided clinically acceptable monitoring of HR, RR, body temperature, and ECG rhythm in ICU dogs, supporting its use for intensive care, perioperative surveillance, and arrhythmia screening. This study investigated a small wireless device that continuously records heart rate, breathing rate, body temperature, and heart rhythm in 20 dogs in intensive care. Heart rate, breathing rate, and heart rhythm closely matched standard methods. Coat length and chest shape did not affect these readings. The device is a practical addition to standard monitoring in hospitalized dogs.",
+      "categories": [
+        "cardiology",
+        "internalMedicine",
+        "dermatology"
+      ]
+    },
+    {
+      "pmid": "43252129",
+      "title": "Correction: Primary hyperparathyroidism in a cat with synchronous bilateral parathyroid carcinomas: a case report.",
+      "journal": "Frontiers in Veterinary Science",
+      "authors": "Ock S, Kwon G, Oh SI, Lim JH, Choi U",
+      "date": "2026 12 29",
+      "dateObject": "2026 12 29",
+      "abstract": "[This corrects the article DOI: 10.3389/fvets.2026.1930590.].",
+      "categories": []
+    },
+    {
+      "pmid": "43251865",
+      "title": "Evaluation of Ingredient Label Accuracy in Insect Protein-Based Diets for Dogs Available in South Korea Using Real-Time PCR.",
+      "journal": "Veterinary Dermatology",
+      "authors": "Gwon Y, Bae S",
+      "date": "2026 12 29",
+      "dateObject": "2026 12 29",
+      "abstract": "Adverse food reaction (AFR) is an abnormal clinical response to the ingestion of specific dietary components. A principle in the diagnosis and management of canine AFR is the use of a novel protein source to which the dog has not previously been exposed. Insect-derived proteins have attracted interest for this purpose; however, the presence of undeclared animal proteins may compromise dietary trials and clinical management. This study evaluated commercially available insect protein-based diets for dogs in South Korea to assess the accuracy of their declared protein sources and detect undeclared animal DNA using real-time (RT) PCR. Thirteen insect protein-based diets for dogs were randomly selected. Species-specific RT-PCR assays were used to detect DNA from two commonly used insect species, Tenebrio molitor (mealworm) and Hermetia illucens (black soldier fly), and five non-insect animal species commonly associated with allergic reactions in dogs. DNA from undeclared protein sources was detected in all diets (13 of 13, 100%): chicken (12 of 12), H.&#x2009;illucens (five of six), salmon (nine of 11), lamb (six of 13), T.&#x2009;molitor (three of seven), beef (five of 12) and duck (three of 12). In two diets, DNA from the declared insect species was not detected, indicating discrepancies between label information and quantitative PCR findings. Discrepancies were identified between labelled ingredients and the actual diet composition as detected by RT-PCR. These findings suggest that commercially available insect protein-based diets for dogs may not consistently provide truly 'novel protein' diets for the diagnosis and management of dogs with AFR.",
+      "categories": []
+    },
     {
       "pmid": "43245396",
       "title": "Independent predictors of short-term mortality in cats with hepatic lipidosis: a multicenter retrospective study of 162 cats.",
@@ -48,6 +82,50 @@
       "abstract": "Many hemostatic assays for monitoring response to rivaroxaban and the risks associated with this treatment have limited accessibility. The point-of-care viscoelastic coagulation monitor (VCM-Vet) and coagulation profiles could help tailor treatment. Explore the diagnostic utility of the VCM-Vet and coagulation profiles as hemostatic monitoring tools in cats receiving rivaroxaban PO and evaluate the effects of rivaroxaban on coagulation. Twelve healthy adult cats. Cats were randomized to receive PO rivaroxaban 2.5&#xa0;mg or placebo for 3&#xa0;days. Blood samples were collected at baseline (T0) and 3&#xa0;h post-administration of rivaroxaban each day (T3, T27, and T51) for VCM-Vet and analysis of anti-Xa activity, plasma rivaroxaban concentrations, prothrombin time (PT), partial thromboplastin time (PTT), international normalized ratio (INR), and fibrinogen. A mixed model for repeated measures was used to assess differences within each cat at each time point between groups. A 3-day washout period was implemented for the treatment crossover. Both anti-Xa activity and plasma rivaroxaban concentrations significantly increased over time. Only clotting time (CT) at T27 and T51 was significantly increased in the VCM-Vet, whereas clot formation time, maximum clot firmness, and &#x3b1;-angle were not. Prothrombin time, PTT and INR at T51 were also significantly increased. The VCM-Vet demonstrated CT prolongation at later time points and may be clinically useful. Prothrombin time also appears to be prolonged in a time-dependent manner for monitoring rivaroxaban treatment in healthy cats.",
       "categories": [
         "internalMedicine"
+      ]
+    },
+    {
+      "pmid": "43250449",
+      "title": "Parenteral supplementation of potassium chloride in subcutaneous fluids increases serum potassium concentration in cats.",
+      "journal": "Journal of the American Veterinary Medical Association",
+      "authors": "Burdsal H, Villarreal E, Ford S, Lynch H",
+      "date": "2026 12 28",
+      "dateObject": "2026 12 28",
+      "abstract": "To evaluate the changes in serum potassium concentration over time and incidence of adverse effects in hypokalemic cats receiving potassium chloride (KCl) supplementation in SC fluids (SCF). A retrospective records review was conducted evaluating client-owned cats receiving supplementation of KCl in SCF between July 2021 and February 2023. Potassium concentrations before and after supplementation were compared, and records were evaluated for reported adverse effects. Cats were uniformly initially treated with lactated Ringer solution, with 20 mEq/L of KCl added at an SCF therapy dose of 100 to 300 mL/cat at DVM discretion. 24 hypokalemic cats that received SCF with KCl supplementation were identified. Twenty-one of 24 cats showed a significant increase (mean, 0.53 mmol/L; 95% CI, 0.24 to 0.82) in potassium concentrations after KCl SCF therapy. Two of 24 cats improved with a dose increase, and 1 of 24 cats did not respond to therapy. Hyperkalemia was not diagnosed in any cat. Local discomfort at the injection site was reported in 1 of 24 cats, resolved with a dose reduction, and was the only adverse effect identified in this small population. Supplementation of KCl in SCF was correlated with a significant increase in potassium concentrations in this population of cats. Minimal adverse effects were identified. Potassium supplementation in SCF offers an alternative therapy to PO potassium supplementation and may provide for improved quality of life for hypokalemic cats being treated at home.",
+      "categories": []
+    },
+    {
+      "pmid": "43250440",
+      "title": "Canine cisternal cerebrospinal fluid collection with ultrasound guidance yielded greater sample adequacy and quality than with palpation guidance.",
+      "journal": "Journal of the American Veterinary Medical Association",
+      "authors": "Kim H, Kim J, Lee J, Lee I, Lee I, Son WG",
+      "date": "2026 12 28",
+      "dateObject": "2026 12 28",
+      "abstract": "To compare real-time ultrasound (US)-guided and palpation-based cisternal CSF collection in dogs for procedural success, sample adequacy, adverse events, and blood contamination. Records of dogs that underwent cisternal CSF collection between April 2025 and March 2026 were retrospectively reviewed. Cerebrospinal fluid collection was US guided or palpation based. Procedural success, sample volume, and recorded adverse events were compared; RBC count and blood contamination (RBC count > 500 cells/&#x3bc;L) were evaluated in analyzable samples. Of 707 dogs, 268 underwent US-guided and 439 underwent palpation-based collection. Procedural success was 93.7% (251 of 268) with US guidance and 88.8% (390 of 439) with palpation (absolute difference, 4.8 percentage points; 95% CI, 0.4 to 8.9). Among successful collections, insufficient sample volume occurred in 0% (0 of 251) and 4.1% (16 of 390), respectively. Median RBC counts were 0 cells/&#x3bc;L (IQR, 0.0 to 12.0) and 3.5 cells/&#x3bc;L (IQR, 1.0 to 44.3), respectively. Among analyzable samples, blood contamination occurred in 6.0% (15 of 251) and 11.0% (41 of 374), respectively. Adverse events occurred in 0% (0 of 268) and 0.5% (2 of 439), respectively. US-guided collection was associated with greater sample adequacy and lower RBC counts. Procedural success was numerically higher and blood contamination lower with US guidance, but neither difference was statistically significant after Holm adjustment. Few adverse events precluded conclusions about comparative safety. Real-time US guidance may be an adjunct for improving CSF sample adequacy and quality.",
+      "categories": []
+    },
+    {
+      "pmid": "43250438",
+      "title": "Commercial artificial intelligence systems show variable repeatability following minor rotation of canine abdominal radiographs.",
+      "journal": "Journal of the American Veterinary Medical Association",
+      "authors": "Urlings P, Faulkner JE, Stander N, McConnell EJ, Joslyn S",
+      "date": "2026 12 28",
+      "dateObject": "2026 12 28",
+      "abstract": "To evaluate the repeatability of outputs generated by commercially available veterinary AI systems following minor digital rotation of canine abdominal radiographs. 53 canine abdominal radiographic studies were duplicated to create paired image sets, comprising the original images and subtly rotated versions of the same studies. Between September and December 2024, paired image sets were submitted to 6 commercially available veterinary radiology AI systems. Repeatability between original and rotated submissions was assessed at the case level (normal vs abnormal) using the Cohen &#x3ba; and at the diagnostic label level using the Jaccard index. Exact diagnostic label agreement, number of differing labels per paired submission, and repeatability of small intestinal obstruction classification were also assessed. Case-level &#x3ba; was estimable for 5 systems (0.66-0.93). Mean Jaccard indices ranged from 0.65 to 0.89 across all 6. Identical sets of diagnostic labels were generated for 6% (3 of 53) to 79% (42 of 53) of paired submissions, depending on the AI system. The mean number of diagnostic labels that changed between paired submissions ranged from 0.28 to 2.49. Small intestinal obstruction classification changed in 1.9% to 24.5% of paired submissions across individual AI systems and in 32 of 304 (10.5%) when results were pooled across systems. Many individual findings were repeatable, but complete diagnostic outputs were not consistently reproduced for clinically equivalent radiographs. Variability included small intestinal obstruction classification. Clinicians must consider potential diagnostic variation before using AI reports to guide patient management. Repeatability should be evaluated alongside diagnostic performance metrics, particularly for time-sensitive conditions.",
+      "categories": [
+        "internalMedicine"
+      ]
+    },
+    {
+      "pmid": "43250436",
+      "title": "Hemoperitoneum linked to shorter survival and less tumor histologic diversity in dogs with ruptured versus nonruptured splenic malignancies at a single center.",
+      "journal": "Journal of the American Veterinary Medical Association",
+      "authors": "Naghi R, Eppler E, Diaz A, Padgett S",
+      "date": "2026 12 28",
+      "dateObject": "2026 12 28",
+      "abstract": "To evaluate associations between hemoperitoneum, oncologic stage, and chemotherapy with complications and outcomes in dogs with malignant splenic neoplasia treated by splenectomy. In this retrospective cohort, medical records were reviewed of dogs undergoing splenectomy for histologically confirmed primary malignant splenic neoplasia at a single private referral hospital from January 2018 to January 2024. Dogs were grouped by rupture status, clinical stage (I to III), and chemotherapy status. Complications, diagnoses, and median survival time (MST) were compared across groups. 151 dogs were included: 74 (49%) with hemoperitoneum (vs 77 [51%] without), 38 of 151 (25%) chemotherapy-treated (vs 113 of 151 [75%] non-chemotherapy-treated), and 14, 91, and 46 dogs in stages I, II, and III, respectively. Dogs with hemoperitoneum had greater perioperative morbidity, shorter MST (85 vs 125 days), and hemangiosarcoma (72 of 74 [97%]) more frequently; dogs without hemoperitoneum showed greater histologic diversity. Chemotherapy-treated dogs had a lower hazard of death (hazard ratio, 0.58) and longer MST (171 vs 51 days) than non-chemotherapy-treated dogs, concentrated in stage III (hazard ratio, 0.30). Among chemotherapy-treated dogs, survival did not differ by rupture status. In dogs with confirmed malignant splenic neoplasia, the survival disadvantage associated with hemoperitoneum was linked to hemangiosarcoma and advanced stage and may be mitigated by chemotherapy. Hemoperitoneum should not be an independent contraindication to splenectomy. Because nonruptured masses were histologically diverse, prognosis should not be inferred from clinical presentation alone; histopathologic diagnosis remains necessary.",
+      "categories": [
+        "oncology"
       ]
     },
     {
@@ -375,18 +453,6 @@
       "date": "2026 12 22",
       "dateObject": "2026 12 22",
       "abstract": "Heat-related illness is a life-threatening condition in dogs that may arise from environmental/exertional causes or underlying medical conditions such as seizures and upper airway disease, though prognostic differences between these etiologies are poorly defined. This retrospective study evaluated medical records of dogs presenting to a veterinary teaching hospital with a body temperature &#x2265;105&#xb0;F (40.6&#xb0;C) between 2013 and 2023. Data collected included signalment, clinical findings, clinicopathologic variables, and outcomes. Forty-two dogs met inclusion criteria, including cases of environmental/exertional causes of hyperthermia ( n =17) and hyperthermia associated with underlying medical conditions ( n =25). Overall survival to discharge was 50%. Dogs with environmental/exertional causes of hyperthermia were significantly more likely to die or be euthanized compared to dogs with hyperthermia associated with underlying medical conditions (71% vs. 36%, p =0.028). Dogs with environmental/exertional causes of hyperthermia had higher mean creatinine concentrations (2.07 mg/dL vs. 1.45 mg/dL; p =0.013), more frequent diarrhea (52.9% vs. 4.0%; p =0.0004), hemorrhagic diarrhea (23.5% vs. 0%; p =0.021), and petechiae (47.1% vs. 4.0%; p =0.001). Median blood pressure on admission was significantly higher in survivors compared with non-survivors (140 mmHg vs. 70 mmHg; p =0.01). Non-survivors had a significantly higher median lactate concentration than survivors (5.2 mmol/L vs. 3.5 mmol/L; p =0.023). No significant associations were identified between outcome and presenting body temperature, body condition score, glucose, or creatinine concentration. Dogs with hyperthermia associated with underlying medical conditions had a higher observed survival to discharge than dogs with environmental/exertional hyperthermia in this cohort. However, differences in disease severity, treatment, and euthanasia decisions may have contributed to this association. These findings suggest that severe hyperthermia alone should not be assumed to indicate a poor prognosis and that clinical assessment should consider the underlying condition and markers of hemodynamic and metabolic derangement.",
-      "categories": [
-        "internalMedicine"
-      ]
-    },
-    {
-      "pmid": "43225630",
-      "title": "Case Report: Juvenile-onset copper-associated chronic hepatitis in a Bichon Frise with marked hepatic copper accumulation and long-term follow-up.",
-      "journal": "Frontiers in Veterinary Science",
-      "authors": "Yoo SH, Park J, Hong YJ",
-      "date": "2026 12 22",
-      "dateObject": "2026 12 22",
-      "abstract": "An 8-month-old neutered male Bichon Frise was evaluated for persistent hyporexia, reported weight loss, and biochemical evidence of hepatobiliary disease. Multiphase computed tomography did not identify a macroscopic portosystemic shunt. A liver biopsy showed mild chronic mixed hepatitis, pigment granulomas, and marked hepatocellular copper accumulation. Copper accumulation was graded as 5 by rhodanine staining, with a reported predominantly centrilobular distribution. The hepatic copper concentration was 3,130&#x202f;ppm/dry weight. Multifocal portal vascular abnormalities were also present; concurrent primary portal vein hypoplasia could not be excluded. Genetic testing for COMMD1 , ATP7A , and ATP7B was reported as normal. D-penicillamine was initiated and increased to approximately 20&#x202f;mg/kg orally twice daily, alongside a hepatic diet and supportive treatment. Approximately 15&#x202f;months after diagnosis, hemoperitoneum developed with a right cranial abdominal mass-like lesion adjacent to the liver. A hematoma with hepatic rupture was suspected clinically, but low-cellularity cytology did not establish the cause. The dog recovered with conservative management. At the latest clinical examination, nearly 4&#x202f;years after presentation, the dog was clinically stable, with alanine aminotransferase (ALT) within its reported reference interval and persistent alkaline phosphatase (ALP) elevation. Repeat biopsy and copper quantification were declined by the owner, precluding confirmation of copper depletion or histologic resolution. This case illustrates the diagnostic value of histopathology and quantitative copper measurement in a juvenile dog with concurrent portal vascular abnormalities.",
       "categories": [
         "internalMedicine"
       ]
@@ -807,31 +873,6 @@
       ]
     },
     {
-      "pmid": "43192164",
-      "title": "Veterinarians' perceptions of antimicrobial stewardship resources for canine acute diarrhea are influenced by educational format, practice norms, and training.",
-      "journal": "Journal of the American Veterinary Medical Association",
-      "authors": "Frey E, Kedrowicz A, Granick J, Hedgpeth MW, Townsend L",
-      "date": "2026 12 15",
-      "dateObject": "2026 12 15",
-      "abstract": "To explore veterinarians' perceptions of educational resources designed to increase their intention to avoid prescribing antibiotics for canine acute diarrhea (CAD). 8 semistructured focus groups were conducted with 37 US-based veterinarians who participated in a survey about antibiotic use for CAD. Participants viewed an educational handout and video based on antimicrobial stewardship (AMS) guidelines for CAD and discussed the format, content, and potential uses in practice. Transcripts were analyzed thematically to systematically code and classify themes with consideration of the theory of planned behavior. Analysis revealed 4 main themes: educational resource format preference, individual beliefs and willingness to avoid antibiotics, practice culture and veterinary decision-making, and the value of education and lifelong learning. The majority of veterinarians (26 of 32) perceived the handout as more scholarly and concise than the video. Factors affecting acceptance of the guidance included experience with the use of metronidazole, perceived client pressure to prescribe antibiotics, and whether the resources aligned with previously held beliefs. Veterinarians felt that colleagues' support made it easier to avoid metronidazole use and that sharing resources with colleagues could overcome practice power structures. Finally, educational handouts were consistent with previous training on AMS guidelines for CAD. Veterinarians preferred written handouts over a video for themselves; however, both could be used to educate and seek consensus among colleagues in clinical practice. Educational resources summarizing antimicrobial use guidelines can help build understanding and consensus among veterinary professionals and promote AMS within the complex social and behavioral context of antimicrobial prescribing.",
-      "categories": [
-        "internalMedicine"
-      ]
-    },
-    {
-      "pmid": "43192160",
-      "title": "Diagnostic accuracy, sensitivity, and specificity of preoperative fine-needle aspirate cytology for the characterization of mammary gland neoplasia in cats.",
-      "journal": "Journal of the American Veterinary Medical Association",
-      "authors": "Juda CE, Cray M, Mouser PJ, Frydman GH, Ewing P",
-      "date": "2026 12 15",
-      "dateObject": "2026 12 15",
-      "abstract": "The aim of this study was to determine the utility of fine-needle aspirate (FNA) cytology for the characterization of mammary gland masses and investigate factors impacting the correlation of cytology with histopathology. Retrospective review of medical records from a single institution was completed to identify feline patients undergoing mammary mass biopsy. Patients were included in the final analysis only if FNA cytology of the mass was evaluated by a pathologist prior to biopsy. Seventy-five female cats were included, with a total of 78 FNA cytology reports reviewed. 5 of 78 FNA samples (6.4%) were not of sufficient diagnostic quality to provide an interpretation. Of the remaining 73 samples, 86.3% were correctly categorized (ie, neoplastic vs nonneoplastic) by FNA. For samples where designation of malignancy was provided in the cytologic interpretation (43 of 73, 58.9%), accuracy, sensitivity, and specificity were 93.0% (95% CI, 85.4% to 100%), 97.4% (95% CI, 92.5% to 100%), and 50% (95% CI, 1% to 99%), respectively. The positive and negative predictive values of cytologic examination for malignancy were 95.0% (95% CI, 88.3% to 100%) and 66.7% (95% CI, 13.3% to 100%), respectively. This study demonstrated high diagnostic accuracy of FNA cytology for neoplasia among female feline patients with mammary masses as well as high positive predictive value for malignancy of these masses. FNA cytology of feline mammary tumors can be a valuable, minimally invasive diagnostic tool for confirming malignancy of mammary gland masses. However, it is advised that practitioners continue to warn clients of the small possibility of inconclusive or nondiagnostic results at the time of sampling.",
-      "categories": [
-        "oncology",
-        "surgery"
-      ]
-    },
-    {
       "pmid": "43193502",
       "title": "EXPRESS: Minimally Invasive Ultrasound-guided Technique for Bladder Wall Biopsy in Three Female Cats.",
       "journal": "Journal of Feline Medicine and Surgery",
@@ -1065,19 +1106,6 @@
       "dateObject": "2026 12 10",
       "abstract": "To characterize the pharmacokinetic profile of tadalafil in healthy dogs following a single oral dose of an FDA-approved generic formulation administered at a clinically relevant dose. Each dog received a single 30-mg oral dose of tadalafil. Blood samples were collected over 48 hours. Plasma tadalafil concentrations were measured using LC-MS. Pharmacokinetic parameters were determined by noncompartmental analysis, and 1- and 2-compartment models were compared. 6 healthy, client-owned dogs were prospectively enrolled in a pharmacokinetic study from February through April 2024 at the Companion Animal Clinic of Midwestern University. The mean administered dose was 2.5 &#xb1; 0.4 mg/kg. The harmonic mean elimination half-life was 3.19 &#xb1; 2.48 hours. The mean peak plasma concentration was 41.0 &#xb1; 13.7 ng/mL. No adverse events were observed following drug administration. Tadalafil exhibited a substantially shorter elimination half-life in dogs than that reported in humans, suggesting that sustained plasma drug exposure may be limited. These findings suggest that once-daily dosing may not maintain sustained plasma drug exposure in dogs. Peak concentrations occurred in this sample of female dogs earlier than in males, an observation that requires confirmation in larger studies.",
       "categories": []
-    },
-    {
-      "pmid": "43165968",
-      "title": "Outpatient perineal urethrostomy surgeries performed in a nonspecialized setting have good clinical outcomes for cats suffering from urethral obstruction.",
-      "journal": "Journal of the American Veterinary Medical Association",
-      "authors": "Whitaker D, Smith A, Lesnikowski S, Gayle J, Slater M",
-      "date": "2026 12 10",
-      "dateObject": "2026 12 10",
-      "abstract": "To determine the survival rate and identify any prognostic indicators for feline perineal urethrostomy (PU) surgeries performed on an outpatient basis in a nonspecialized setting focused on spectrum of care. In this retrospective observational cohort study, electronic medical records were searched for cats undergoing PU surgery from January 1, 2022, to December 31, 2023, at the Humane Colorado Veterinary Hospital. Variables of interest were compared between cats that survived to 14 days postoperatively (survivors) and cats that did not survive to 14 days postoperatively (nonsurvivors). For cats that did not present for a 14-day recheck, a phone survey was conducted. 115 cats received PU surgery and were eligible for inclusion in the study. The 14-day survival rate was 92% (95% CI, 86% to 96%), not including 8 cats lost to follow-up. No preoperative factors were found to differ significantly between groups, and 108 cats received no postoperative hospitalization, with a survival rate of 94% (95% CI, 87% to 97%). Postsurgical complications were reported in 27% of survivors, with 1 cat requiring surgical revision and 6 cats having unresolved urinary symptoms at the 14-day recheck. The survival rate for cats receiving PU surgeries in a nonspecialized setting as an outpatient procedure is high and comparable to that reported for PU surgery as an inpatient procedure. Outpatient PU surgery should be considered as a treatment option for cats with urethral obstruction (UO) as part of the spectrum of care and can be offered in a nonspecialized setting.",
-      "categories": [
-        "internalMedicine",
-        "surgery"
-      ]
     },
     {
       "pmid": "43167265",
@@ -1641,16 +1669,6 @@
       "categories": []
     },
     {
-      "pmid": "43138779",
-      "title": "Referral-guided veterinary specialty care is associated with positive owner experiences, perceived health benefits, and greater trust in veterinary medicine.",
-      "journal": "Journal of the American Veterinary Medical Association",
-      "authors": "Saunders RS, Flory A, Clark B, Sramek A, Merkhassine M, Tokiwa M, Sprinkle M, Hall T, Lenox C, Williamson B, Ness K, Minsel T",
-      "date": "2026 12 04",
-      "dateObject": "2026 12 04",
-      "abstract": "To evaluate US animal owner perceptions of veterinary specialty care, including awareness, referral patterns, barriers, and the perceived impact of collaboration on animal health outcomes and trust in veterinary medicine. A cross-sectional survey of US animal owners was conducted from August to September 2025. Respondents owned dogs, cats, horses, and select large animals; had a primary care veterinarian (PCV); and had seen a veterinarian in the previous 24 months. Of 1,700 respondents, 1,368 owned sick animals and 332 owned healthy animals. Survey measures assessed awareness of veterinary specialists, referral pathways, treatment pursuit, and perceived value. Awareness of specialists was high (78%) and greater among owners of sick animals (81%) than healthy animals (68%). Among owners of sick animals, 58% received a referral from their PCV, and 89% completed the referral. Owners receiving referral-guided specialty care reported higher satisfaction, greater perceived value, improved quality of life for their animals (80%), and greater trust in their PCV (84%) compared to self-referred owners (73%). Among owners who did not pursue specialty care, the perceived barriers included cost (23%), perceived limited benefit (28%), and animal age/fragility (25%). Some owners who did not receive a referral indicated they would have wanted one (1 in 50 owners of sick animals). Collaboration between PCVs and board-certified specialists was associated with high referral compliance, strong owner satisfaction, and improved perceived health outcomes. Referral-based specialty care strengthens client-PCV relationships, enhances trust, and supports patient management across species.",
-      "categories": []
-    },
-    {
       "pmid": "43127487",
       "title": "Comparison of three immunoassays for measurement of feline insulin concentrations and investigation of the stability of feline insulin in EDTA plasma.",
       "journal": "BMC Veterinary Research",
@@ -1710,18 +1728,6 @@
         "cardiology",
         "surgery",
         "neurology"
-      ]
-    },
-    {
-      "pmid": "43118299",
-      "title": "A Bayesian survival analysis of variables causally associated with the outcome of medical or interventional management of pulmonic stenosis in UK French Bulldogs.",
-      "journal": "Journal of Veterinary Internal Medicine",
-      "authors": "Vastano M, German AJ, Dukes-McEwan J, Brown A, Sudunagunta S, Linney C",
-      "date": "2026 12 01",
-      "dateObject": "2026 12 01",
-      "abstract": "French bulldogs (FBDs) are disproportionately affected by congenital pulmonic stenosis (PS), yet breed-related prognostic factors remain poorly defined. To identify variables causally associated with survival in FBDs with PS. One hundred thirteen client-owned FBDs diagnosed with PS. Electronic records were retrospectively reviewed. Clinical, echocardiographic, and treatment variables were analyzed using Bayesian multilevel time-to-event models, with variable selection guided by directed acyclic graph. Posterior probability distributions of hazard ratios (HR) were estimated by Hamiltonian Monte Carlo, with an informed prior probability distribution incorporated when prior knowledge was available. Of 113 dogs, 81 underwent intervention (59 balloon pulmonary valvuloplasty [BPV], 18 transpulmonary stent angioplasty, 4 both) and 99 received atenolol. Concurrent congenital disease (HR 3.14; 89% highest density interval 1.59, 4.99), clinical signs (HR 3.01; 1.10, 5.36) and right-sided congestive heart failure (HR 3.37; 0.83, 7.15) were associated with greater hazard of death. Higher normalized end-diastolic right ventricular free-wall diameter (RVFWd; HR 1.82; 1.32, 2.37) and right atrial diastolic diameter (RAD; HR 1.36; 0.98, 1.78), and were associated with greater hazard of death, whereas greater tricuspid annular plane systolic excursion was protective (HR 0.69; 0.43, 0.97). Intervention did not improve survival (HR 0.90; 0.37, 01.58), but high-pressure BPV (28 dogs) potentially conveyed a survival advantage (HR 0.43; 0.09, 0.89) over low-pressure BPV (35 dogs). Atenolol therapy, after intervention, was protective (HR 0.26; 0.08, 0.50). Survival in FBDs with PS is negatively associated with clinical status, RAD, and RVFWd, but positively associated with atenolol therapy. Pulmonic stenosis (PS) a common congenital heart disease in dogs, and particularly in French bulldogs (FBDs). Although dogs can be treated with both drugs and procedures to widen the stricture (using either a balloon catheter or stent), it is not clear which factors affect long-term survival in this breed. The medical records of 113 FBDs diagnosed with PS at 3 UK referral centers were reviewed. We used Bayesian statistical methods (a particular type of analysis that uses Bayes rule) to investigate which clinical and heart ultrasound findings were associated with survival. We identified poorer chances of survival in dogs that had signs of heart disease or right-sided heart failure, and also in dogs that had another &#x201c;congenital&#x201d; (ie, present at birth) heart defect in addition to the PS. Shorter survival was also seen in dogs whose ultrasound examination revealed changes in the structure and function of the right side of the heart, including thickening of the right ventricle and enlargement of the right atrium. Although we did not find evidence that undergoing a procedure to widen the stricture improved survival, giving the drug atenolol was associated with better survival, particularly if given at the after having procedure.",
-      "categories": [
-        "cardiology"
       ]
     },
     {
@@ -2707,19 +2713,6 @@
       "dateObject": "2026 11 10",
       "abstract": "Topical glucocorticoid (GC) is used to manage inflammatory skin diseases in dogs. However, contact times associated with detectable topical GC effects have not been clarified in dogs. Uncertainty regarding contact time may lead to premature removal or overuse, compromising efficacy and safety. To determine contact times at which detectable GC effects are observed after topical difluprednate lotion application in dogs. Six male Beagle dogs. Suppression of the histamine-induced vascular reaction (HVR), based on the principles of the vasoconstrictor assay, was used as an indicator of detectable GC effects. Difluprednate lotion was applied to a circular area (2&#x2009;cm in diameter) on the lateral trunk 5, 10 and 30&#x2009;min before intradermal histamine injection. Fluorescein was administered intravenously 5&#x2009;min before histamine injection to visualise HVR. HVR images were obtained 15&#x2009;min after histamine injection under UV illumination, and the fluorescent area was measured using ImageJ. Statistical analysis was performed using Dunnett's multiple comparison test. When difluprednate application was performed 5, 10 and 30&#x2009;min before histamine injection, HVR areas were smaller than untreated control sites (p&#x2009;<&#x2009;0.01). No significant differences were detected among sites treated 5, 10 and 30&#x2009;min before histamine injection. Difluprednate lotion suppressed the HVR when applied 5, 10 and 30&#x2009;min before histamine injection, indicating detectable dermal GC activity at the evaluated time points. Information regarding contact times at which topical GC effects can be detected may help clinicians to provide contact-time instructions and improve treatment management.",
       "categories": [
-        "dermatology"
-      ]
-    },
-    {
-      "pmid": "42638346",
-      "title": "A Randomised Placebo-Controlled Study to Evaluate the Efficacy and Safety of a Two-Dose Topical Terbinafine and Betamethasone Gel for the Treatment of Yeast (Malassezia pachydermatis) Otitis Externa in Dogs.",
-      "journal": "Veterinary Dermatology",
-      "authors": "Baks ZZ, Heinz HB, Grundke S, Thompson C, Garcia R",
-      "date": "2026 11 10",
-      "dateObject": "2026 11 10",
-      "abstract": "Otitis externa (OE) with Malassezia pachydermatis overgrowth with limited bacterial involvement is common in dogs. Treatment with products containing antibiotics is unnecessary and not consistent with judicious use of antimicrobials. To evaluate the efficacy and safety of an otic gel containing 1% terbinafine and 0.1% betamethasone acetate for the treatment of yeast-predominant canine OE. 239 privately owned dogs were enrolled. Inclusion criteria were an otitis index score (OTIS3) of &#x2265;&#x2009;6 and yeast-predominance on ear swab cytological evaluation. Dogs received either the study product containing terbinafine and betamethasone (TBG) or placebo (saline) on Day (D) 0 and D7. Follow-up visits were on D7, D14, D28 and D45. Clinical success was defined as an OTIS3 score &#x2264;&#x2009;3 on D45. Overall clinical response (by the veterinary surgeon and owner) and yeast cytological count reduction also were assessed. Safety was evaluated based on clinical assessments, haematological and clinical chemical analysis, urinalysis and adverse events. The treatment success was significantly higher in the treated group compared to the placebo group (62.9% versus 20.0%, p&#x2009;<&#x2009;0.0001). Dogs receiving TBG had a treatment response described as 'excellent' or 'good' by 61.9% and 71.1% of veterinary surgeons and owners, respectively. The safety evaluation demonstrated that the otic gel was safe. Efficacy and safety of an otic gel for the treatment of canine OE associated with Malassezia pachydermatis were demonstrated.",
-      "categories": [
-        "internalMedicine",
         "dermatology"
       ]
     },
