@@ -1,6 +1,30 @@
 {
-  "updated_at": "2027-01-01T01:55:11.695Z",
+  "updated_at": "2027-01-02T01:59:28.190Z",
   "papers": [
+    {
+      "pmid": "43264133",
+      "title": "Ex vivo biomechanical evaluation of fascia lata autografts with suspensory fixation for canine cranial cruciate ligament reconstruction.",
+      "journal": "Frontiers in Veterinary Science",
+      "authors": "Yang SP, Lin CC, Wang SW, Tsai YS, Wu CH",
+      "date": "2027 01 01",
+      "dateObject": "2027 01 01",
+      "abstract": "Cranial cruciate ligament deficiency (CCLD) causes multiplanar instability of the canine stifle, whereas commonly used functional stabilization procedures do not consistently restore native joint kinematics. In this study, the anatomic intracapsular reconstruction (ICR) technique was biomechanically evaluated using a folded fascia lata autograft and suspensory cortical fixation. Twelve cadaveric pelvic limbs from nine skeletally mature dogs were sequentially tested with the cranial cruciate ligament (CCL) intact, after CCL transection, and after ICR using a custom ex vivo simulator that reproduced five discrete instants across the stance phase under physiologic limb alignment and vertical ground reaction forces. Femorotibial motion was quantified using marker-based motion capture and six-degree-of-freedom kinematic analysis. CCLD increased stifle flexion and tibial internal rotation and produced multidirectional translational deviations at selected stance-phase instants. Following ICR, stifle flexion and axial rotation generally approached intact values, and no significant differences in translational components were detected relative to the intact condition. However, greater external tibial rotation was observed at stance onset. These findings indicate that anatomic ICR with a folded fascia lata autograft and suspensory fixation improves immediate kinematic stability under simulated quasi-static stance-phase loading. Further studies are required to determine whether these improvements translate into durable joint stability and clinical benefit.",
+      "categories": [
+        "surgery"
+      ]
+    },
+    {
+      "pmid": "43264019",
+      "title": "Effect of hypercortisolism on bone mineral density and metabolism in dogs assessed by quantitative computed tomography and circulating microribonucleic acids.",
+      "journal": "Frontiers in Veterinary Science",
+      "authors": "Da Silva AJ, Hoey S, Browne JA, Mooney CT",
+      "date": "2027 01 01",
+      "dateObject": "2027 01 01",
+      "abstract": "Naturally occurring hypercortisolism (NOH) is a relatively common endocrine disorder in dogs. Its effects on bone mineral density (BMD) and bone metabolism remain poorly defined but appear to differ from those reported in people. The objectives of this study were to evaluate BMD in dogs with NOH using quantitative computed tomography (QCT) and to investigate the impact of hypercortisolism on circulating microribonucleic acids (miRNAs) involved in bone metabolism. This observational study included 18 dogs with NOH (Group 1), 18 dogs with adrenal masses not associated with hypercortisolism (Group 2), and 18 dogs with non-adrenal illness (Group 3) for the evaluation of trabecular BMD by QCT. In addition, circulating miRNAs were measured in eight dogs with NOH (five of which were also included in Group 1) and eight healthy control dogs. Volumetric BMD of the lumbar vertebrae was assessed using a standardized QCT protocol. Circulating miRNAs were quantified from plasma samples using quantitative reverse-transcription polymerase chain reaction (RT-qPCR). Group 1 dogs had significantly lower trabecular BMD compared with Group 3 at the level of the 2nd lumbar vertebra (L2), but not significantly different when compared with Group 2. Bone mineral density at the level of L3 did not differ among groups. When dogs with NOH (Group 1) were stratified by etiology, those with functional adrenal tumors (FAT) had significantly lower BMD at L2 compared with dogs with pituitary-dependent hypercortisolism (PDH) and Group 3 (but not Group 2), and significantly lower BMD at L3 compared with both Group 2 and Group 3 (but not PDH), which likely explain the overall differences identified between Group 1 and other groups. In contrast, BMD in dogs with PDH did not differ from Group 2 and Group 3 at either site. Only miR-122-5p was significantly overexpressed in dogs with NOH compared with healthy controls, and both miR-122-5p and miR-375-3p were overexpressed in dogs with PDH compared to healthy controls. Such findings indicate a decrease in BMD in dogs with FAT but not in dogs with PDH, and a minimal effect of hypercortisolism on circulating miRNAs associated with bone metabolism. Further studies are warranted to better understand the different effect of PDH and FAT on bone metabolism in dogs.",
+      "categories": [
+        "internalMedicine"
+      ]
+    },
     {
       "pmid": "43261251",
       "title": "Hypoglycemia associated with nutritional rehabilitation in an emaciated dog: a case report.",
@@ -150,6 +174,41 @@
         "neurology",
         "dermatology"
       ]
+    },
+    {
+      "pmid": "43259106",
+      "title": "Anatomical Reconstruction of both Crura of the Lateral Collateral Ligament Using Knotless SwiveLock Anchors in a Dog With Traumatic Elbow Luxation.",
+      "journal": "Veterinary Medicine and Science",
+      "authors": "Hong WG, Sung C, Yoo C, Ko MJ, Kim MY",
+      "date": "2026 12 30",
+      "dateObject": "2026 12 30",
+      "abstract": "Traumatic elbow luxation in dogs may result in both rotational and translational instability. Reconstruction of the cranial crus of the lateral collateral ligament (LCL) may restore rotational stability but may be insufficient when residual humeroulnar translation persists, requiring additional reconstruction of the caudal crus. This study aims to describe anatomical reconstruction of both crura of the LCL using knotless SwiveLock anchors and FiberTape in a dog with traumatic elbow luxation, with additional transulnar stabilization to address persistent humeroulnar instability. A 7-year-old mixed-breed dog with traumatic lateral elbow luxation and complete rupture of both crura of the LCL underwent anatomical reconstruction using two knotless SwiveLock anchors and FiberTape. Following reconstruction of the cranial crus, persistent craniomedial humeral translation was observed during elbow flexion. The remaining FiberTape was therefore passed through a transulnar bone tunnel and secured with a medial cortical button to reconstruct the caudal crus and restore humeroulnar stability. Ligament isometry and joint stability were assessed intraoperatively throughout the range of motion. At 12 months postoperatively, the patient demonstrated full range of motion, normal weight-bearing, maintained joint congruity and no evidence of recurrent instability. Anatomical reconstruction of both crura of the LCL using two knotless SwiveLock anchors, FiberTape and transulnar cortical button fixation restored rotational and translational stability in this case. Reconstruction of the caudal crus was required to address residual humeroulnar instability that persisted after cranial crus reconstruction alone. Anatomical reconstruction of both crura using knotless anchors may represent a surgical option for selected cases of traumatic canine elbow luxation with persistent instability.",
+      "categories": [
+        "surgery"
+      ]
+    },
+    {
+      "pmid": "43255087",
+      "title": "Multiparametric Ultrasound Findings of a Sertoli Cell Tumour in a Dog.",
+      "journal": "Veterinary Medicine and Science",
+      "authors": "Garcia F, Gomes DR, Alves DRDS, Rodrigues VO, Arevalo JEJ, Lima SR, Evangelista GCL, Strefezzi RF, Feliciano MAR",
+      "date": "2026 12 30",
+      "dateObject": "2026 12 30",
+      "abstract": "Cryptorchidism affects approximately 0.8-9.7% of dogs and increases the risk of testicular neoplasia. Advanced ultrasound techniques complement B-mode imaging by providing information on vascularisation, tissue stiffness, and microperfusion. To describe the contribution of multiparametric ultrasonography to the preoperative characterisation of a cryptorchid testicular lesion subsequently diagnosed as a Sertoli cell tumour. A 13-year-old intact male Yorkshire Terrier with unilateral inguinal cryptorchidism was evaluated for enlargement of a retained testicle. Multiparametric ultrasonography, including B-mode, colour Doppler, strain elastography, two-dimensional shear wave elastography, and contrast-enhanced ultrasonography, was performed. B-mode imaging identified architectural distortion and a central hypoechoic nodular lesion. Additional techniques demonstrated intralesional and perilesional vascularisation, areas of high relative stiffness, and contrast enhancement. Orchiectomy and histopathology confirmed a Sertoli cell tumour. Multiparametric ultrasonography provided complementary information for preoperative lesion characterisation but did not establish the histologic subtype or distinguish benign from malignant behaviour.",
+      "categories": [
+        "oncology",
+        "surgery"
+      ]
+    },
+    {
+      "pmid": "43252349",
+      "title": "Minimum Reporting Details for Advanced Magnetic Resonance Imaging in Rare Canine Central Nervous System Tumours: Lessons From Ependymoma.",
+      "journal": "Veterinary Medicine and Science",
+      "authors": "Abdous A, Jokar M",
+      "date": "2026 12 30",
+      "dateObject": "2026 12 30",
+      "abstract": "",
+      "categories": []
     },
     {
       "pmid": "43256221",
@@ -390,6 +449,41 @@
       ]
     },
     {
+      "pmid": "43252346",
+      "title": "Anti-M&#xfc;llerian Hormone in Veterinary Science: A Prospective Biomarker for Fertility and Productivity.",
+      "journal": "Veterinary Medicine and Science",
+      "authors": "Saif MA, Momen MR, Rahman MM, Islam MT, Hossain H",
+      "date": "2026 12 29",
+      "dateObject": "2026 12 29",
+      "abstract": "Anti-M&#xfc;llerian hormone (AMH), a member of the transforming growth factor-&#x3b2; (TGF- &#x3b2;) superfamily, has emerged as a promising endocrine biomarker for evaluating reproductive potential in veterinary species. Produced primarily by granulosa cells of pre-antral and small antral follicles and by foetal Sertoli cells, AMH regulates follicular recruitment, modulates follicle-stimulating hormone responsiveness and reflects the size of the functional ovarian reserve. This review synthesizes and critically evaluates current evidence regarding the physiological regulation of AMH, its molecular signalling through AMHRII-SMAD pathways, and its role in reproductive development, including freemartinism and gonadal differentiation. This review particularly emphasizes the relationship between circulating AMH concentrations, antral follicle count, superovulatory response, embryo yield and fertility outcomes in cattle, as well as emerging applications in small ruminants, equine, feline and canine reproduction. The review also examines the influence of genetic variation, nutrition, metabolic status, heat stress and ovarian pathologies on AMH secretion. Collectively, available evidence indicates that AMH is a relatively stable and repeatable indicator of ovarian reserve and reproductive efficiency, with practical value for donor selection, embryo transfer programs, herd fertility management and diagnosis of reproductive disorders. Overall, AMH represents a robust and clinically valuable biomarker with substantial potential to improve reproductive decision-making in veterinary practice; however, standardized species-specific reference ranges and large-scale validation studies are required before its routine implementation in precision reproductive management.",
+      "categories": [
+        "internalMedicine"
+      ]
+    },
+    {
+      "pmid": "43252344",
+      "title": "Short-Term Clinical Outcomes Associated With Nutraceutical Supportive Management in Dogs With Acute Uncomplicated Diarrhoea: A Multicentre Pragmatic Field Study.",
+      "journal": "Veterinary Medicine and Science",
+      "authors": "Costello S, Phillips K, Fabris TF",
+      "date": "2026 12 29",
+      "dateObject": "2026 12 29",
+      "abstract": "Acute diarrhoea is a common reason for veterinary consultation in dogs and is frequently managed empirically, often including antimicrobial therapy despite many cases being self-limiting. Growing concern regarding antimicrobial stewardship has increased interest in supportive, non-antibiotic management strategies. This multicentre pragmatic clinical field study evaluated short-term clinical outcomes associated with a nutraceutical intervention in dogs presenting with acute uncomplicated diarrhoea. Dogs with acute diarrhoea of &#x2264;3 days duration and a faecal score &#x2265;4 on an adapted Waltham Faecal Scoring Chart were enrolled. Dogs with recurrent diarrhoea or whose owners reported a dietary change after the onset of diarrhoea were not enrolled in the study. Two prospective studies were conducted (72 dogs in Study 1; 154 dogs in Study 2) across U.S. veterinary clinics. Study 1 compared single-dose nutraceutical administration with metronidazole. Study 2 compared double-dose nutraceutical administration, antimicrobial therapy (metronidazole), and combination therapy (metronidazole + nutraceutical). Owners recorded faecal scores for 48 h following enrolment, with veterinary follow-up at 24 and 48 h. Faecal scores improved over time in all groups. In Study 2, double-dose nutraceutical administration was associated with faster improvement in faecal scores and higher recovery rates at 24 h compared with antimicrobial therapy. By 48 h, recovery rates were high across all groups. These findings suggest that nutraceutical supportive management was associated with favourable short-term clinical outcomes under routine practice conditions; however, causal inference is limited by the pragmatic design, short follow-up period, and absence of a placebo or supportive-care-only control group. Further controlled studies with longer follow-up are warranted.",
+      "categories": []
+    },
+    {
+      "pmid": "43252330",
+      "title": "Molecular Epidemiology and Phylogenetic Characterization of Bartonella sp. in Dogs.",
+      "journal": "Veterinary Medicine and Science",
+      "authors": "Rasool M, Naz E, Muqaddas H, Nasreen N, Ullah S, Khan AU, Khan A, Salamatullah AM, Shahab M, Mahamat OB, Iqbal F",
+      "date": "2026 12 29",
+      "dateObject": "2026 12 29",
+      "abstract": "Bartonella sp. are Gram-negative bacteria that cause a range of diseases in dogs collectively known as bartonellosis. This pathology affects a number of dog organs, including liver, heart, lymph nodes, nose, eyes and joints. This infection has largely remained unexplored in Pakistani dogs. This study aimed to determine the prevalence, phylogenetic diversity and risk factors associated with Bartonella sp. infection in dogs in Pakistan. A total of 654 blood samples were collected from apparently healthy dogs in Punjab and Khyber Pakhtunkhwa provinces in Pakistan and screened for the presence of Bartonella sp. Phylogenetic diversity and infection-associated risk factors were also evaluated. PCR-based screening detected the bacteria in 34/654 (5%) dog blood samples. The presence of bacteria was confirmed through Sanger sequencing. Phylogenetic analysis based on the 16S rRNA gene of Bartonella sp. revealed that the sequences obtained in this study were closely related to those previously reported from Senegal, Thailand, USA and Israel. Risk factor analysis identified significant associations between Bartonella spp. infection and sampling site as well as breed category (indigenous vs. exotic), whereas no significant associations were found with sex or the presence of ectoparasites. In conclusion, we are presenting the first data regarding the prevalence of Bartonella sp. in Pakistani dogs that will help in developing control strategies against this bacterial infection among local dogs.",
+      "categories": [
+        "cardiology",
+        "internalMedicine"
+      ]
+    },
+    {
       "pmid": "43252129",
       "title": "Correction: Primary hyperparathyroidism in a cat with synchronous bilateral parathyroid carcinomas: a case report.",
       "journal": "Frontiers in Veterinary Science",
@@ -517,28 +611,6 @@
       "dateObject": "2026 12 28",
       "abstract": "The distinction between \"wild\" and \"domesticated\" animals is widely used in animal welfare science and practise, yet the term domestication lacks a consistent definition across and within disciplines. Despite this, the state of \"being domesticated\" is often treated as a stable and innate characteristic of a species that comes with certain pre-conceived ideas about their dependence on human care and suitability to captivity. In this paper, we draw on a combination of ethological, archaeological, and historical evidence to demonstrate that horses ( Equus caballus ) do not fit neatly into the wild-domesticated dichotomy and draw comparisons to three other species which also challenge rigid categorisations: dogs ( Canis familiaris ), honey bees ( Apis mellifera ), and pigs ( Sus scrofa ). Modern horses have largely retained behaviours adapted to a pre-domestication lifestyle, experience a range of welfare problems in captivity, and can transition successfully between captive and free-ranging states, with many populations thriving without human interference. Therefore, we argue that viewing captive horse-human relationships solely through the lens of domestication risks over-emphasising their dependence on humans as a key component of these relationships, and of horses as a species. This, in turn, risks unconsciously reinforcing a status quo bias in equine welfare research towards optimising existing management systems from a harm mitigation standpoint. Instead of focusing on minimising negative welfare outcomes, we suggest that equine welfare research should increasingly focus on evaluating opportunities for positive welfare outcomes. Following from this, we should focus not only on providing access to basic needs such as the 3Fs (friends, forage, and freedom), but also on creating opportunities for the horses in our care to develop life skills under conditions that afford them greater agency. We outline the impact this would have on both research and practise and briefly discuss the need for a new framework to understand animal-human relationships beyond the wild-domesticated narrative.",
       "categories": []
-    },
-    {
-      "pmid": "43247923",
-      "title": "Effects of ovariectomy on growth performance, nutrient utilization, serum biochemistry, and cecal microbiota in growing female raccoon dogs.",
-      "journal": "Frontiers in Veterinary Science",
-      "authors": "Li X, Jiao G, Xie L, Zhang H, Han Z, Liu X, Li P, Xu C",
-      "date": "2026 12 28",
-      "dateObject": "2026 12 28",
-      "abstract": "The effects of ovariectomy in growing female raccoon dogs are poorly understood. We evaluated growth performance, nutrient utilization, serum biochemistry, and cecal microbiota following bilateral ovariectomy in growing female raccoon dogs. Thirty-six animals were allocated to ovariectomized (OVX) and sham-operated (SHAM) groups (18 per group) for a 60-day feeding trial. Digestibility, nitrogen-balance, and serum biochemical analyses each included eight animals per group; microbiome analyses included five per group. Growth outcomes were analyzed using longitudinal mixed-effects models and baseline-adjusted ANCOVA. Benjamini-Hochberg false discovery rate correction was applied within defined testing families. OVX animals had higher overall average daily gain ( p &#x202f;=&#x202f;0.0093) and lower feed-to-gain ratio ( p &#x202f;=&#x202f;0.0093). Baseline-adjusted day-60 body weight was 0.234 kg higher ( p &#x202f;=&#x202f;0.0023). Average daily feed intake, apparent digestibility, and nitrogen-metabolism endpoints did not meet the adjusted significance threshold. Serum total protein was 10.60 g/L higher in OVX animals ( p &#x202f;=&#x202f;0.0187). Cecal community composition differed under Bray-Curtis and weighted UniFrac analyses (both p &#x202f;=&#x202f;0.0159), but alpha-diversity and phylum- and genus-level comparisons did not meet the adjusted threshold. PICRUSt2-predicted functional composition differed between groups, although findings were sensitive to analytical settings and did not establish altered microbial activity. Ovariectomy was associated with higher weight gain, lower feed-to-gain ratio, and altered cecal community composition over 60 days. These exploratory findings, particularly those from the small microbiome subset, require confirmation in larger studies with direct functional measurements.",
-      "categories": []
-    },
-    {
-      "pmid": "43247771",
-      "title": "Association between dynamic driving pressure and outcome in dogs mechanically ventilated for pulmonary disease.",
-      "journal": "Frontiers in Veterinary Science",
-      "authors": "Stastny T, Caldwell DJ, Babu JH, Her J, Silverstein DC",
-      "date": "2026 12 28",
-      "dateObject": "2026 12 28",
-      "abstract": "To assess the association between dynamic and static driving pressure (&#x394;P) and survival in dogs mechanically ventilated for primary pulmonary parenchymal disease. Retrospective, multicenter observational cohort study. Two veterinary medical teaching institutions and one private veterinary referral center. One hundred and three client-owned dogs mechanically ventilated for primary pulmonary parenchymal disease between March 2019 and December 2025. None. Dynamic &#x394;P was calculated as peak inspiratory pressure minus positive end-expiratory pressure (PIP&#x202f;-&#x202f;PEEP); static &#x394;P was calculated as plateau pressure minus PEEP (Pplat - PEEP) in measurements obtained without spontaneous respiratory effort. Each dog's median Day 1 dynamic &#x394;P was the primary exposure in univariable and multivariable logistic regression analyses of survival to discharge. Median dynamic &#x394;P across all ventilated days and at later timepoints were assessed secondarily. Apparent model discrimination was assessed by the area under the receiver operating characteristic curve (AUC). On Day 1, survivors had lower dynamic &#x394;P than non-survivors (median, 8.0 vs. 11.0 cmH 2 O; p <&#x202f;0.001). Higher Day 1 dynamic &#x394;P was associated with non-survival after adjustment for age, body weight, PF ratio, and study center (adjusted OR, 1.55 per 1 cmH 2 O increase; 95% CI, 1.26-1.96, P <&#x202f;0.001). The Day 1 univariable and multivariable models demonstrated AUCs of 0.78 (95% CI, 0.68-0.87) and 0.84 (95% CI, 0.76-0.92), respectively. Static &#x394;P was available in only eight dogs with qualifying measurements and was summarized descriptively. Higher Day 1 dynamic &#x394;P was associated with non-survival in dogs mechanically ventilated for primary pulmonary parenchymal disease and showed moderate discrimination. Dynamic &#x394;P may provide a practical, individualized target for lung-protective ventilation. These observational findings are hypothesis-generating. Prospective studies are needed to determine species-specific targets and whether &#x394;P-guided ventilation improves outcomes.",
-      "categories": [
-        "internalMedicine"
-      ]
     },
     {
       "pmid": "43243784",
@@ -855,6 +927,18 @@
       "abstract": "Left atrial (LA) reservoir strain (S_R), assessed by two-dimensional speckle-tracking echocardiography (2D-STE), reflects LA function and may reveal subtle alterations in LA mechanics in cats with American College of Veterinary Internal Medicine (ACVIM) stage B1 hypertrophic cardiomyopathy (HCM) compared with healthy cats. This study aimed to determine whether LA S_R differs between cats with HCM (stage B1) and healthy cats using 2D-STE. In total, 61 client-owned cats were retrospectively identified and included from medical databases. These cats were classified as healthy controls (stage A, n&#x2009;=&#x2009;30) or as having preclinical HCM (stage B1, n&#x2009;=&#x2009;31) according to ACVIM consensus guidelines. All cats underwent a comprehensive conventional echocardiographic examination, including two-dimensional, M-mode, color Doppler, pulsed-wave Doppler, and tissue Doppler imaging, as part of clinical care or screening protocols. Conventional two-dimensional assessment of LA size and function included the left atrium to aortic root ratio, LA diameter, LA area, LA fractional shortening, and LA ejection fraction. LA S_R was subsequently measured offline using automated function imaging software. Reproducibility was assessed via intra- and inter-observer intraclass correlation coefficients (ICCs). Receiver operating characteristic curve analysis was performed to compare the discriminatory performance of LA S_R and the evaluated LA variables between the predefined study groups. Cats with ACVIM stage B1 HCM had significantly lower LA S_R than healthy controls (19.0% (interquartile range (IQR) 14.5-22.0) vs 38.0% (IQR 30.25-42.50), respectively; P &#x2009;<0.001). LA S_R reproducibility was high, with an intra-observer ICC of 0.974 and an inter-observer ICC of 0.894. Assessment of LA S_R was feasible in cats with stage B1 HCM. LA S_R values differed between affected cats and healthy controls, with lower values observed in the affected group and good reproducibility. These findings suggest that LA S_R may provide complementary information on LA function in cats with this stage of disease.",
       "categories": [
         "cardiology"
+      ]
+    },
+    {
+      "pmid": "43191310",
+      "title": "Case Report: d-Penicillamine-Induced Nephrotic Syndrome in a Dog.",
+      "journal": "Veterinary Medicine and Science",
+      "authors": "Michalak SR, Ullal T, Palm CA, Gould EN, Hung M, Hulsebosch SE",
+      "date": "2026 12 17",
+      "dateObject": "2026 12 17",
+      "abstract": "A 7-year-old female-spayed Doberman Pinscher dog was evaluated for abdominal distention and an acute onset of polyuria and polydipsia. The dog had received d-penicillamine (DPA) for 8 weeks to treat an elevated hepatic copper concentration. Laboratory testing revealed proteinuria, hypoalbuminemia, hypercholesterolemia and a pure transudate peritoneal effusion, consistent with nephrotic syndrome. d-Penicillamine was discontinued, and laboratory abnormalities resolved within 2 months, supporting a diagnosis of penicillamine-induced glomerular injury. Penicillamine-induced nephropathy has been described in humans, but this is the first detailed case report in a dog. Biochemistry panels and urinalyses should be performed in dogs receiving DPA to screen for drug-induced nephropathy.",
+      "categories": [
+        "internalMedicine"
       ]
     },
     {
@@ -1276,6 +1360,31 @@
       "dateObject": "2026 12 10",
       "abstract": "To characterize the pharmacokinetic profile of tadalafil in healthy dogs following a single oral dose of an FDA-approved generic formulation administered at a clinically relevant dose. Each dog received a single 30-mg oral dose of tadalafil. Blood samples were collected over 48 hours. Plasma tadalafil concentrations were measured using LC-MS. Pharmacokinetic parameters were determined by noncompartmental analysis, and 1- and 2-compartment models were compared. 6 healthy, client-owned dogs were prospectively enrolled in a pharmacokinetic study from February through April 2024 at the Companion Animal Clinic of Midwestern University. The mean administered dose was 2.5 &#xb1; 0.4 mg/kg. The harmonic mean elimination half-life was 3.19 &#xb1; 2.48 hours. The mean peak plasma concentration was 41.0 &#xb1; 13.7 ng/mL. No adverse events were observed following drug administration. Tadalafil exhibited a substantially shorter elimination half-life in dogs than that reported in humans, suggesting that sustained plasma drug exposure may be limited. These findings suggest that once-daily dosing may not maintain sustained plasma drug exposure in dogs. Peak concentrations occurred in this sample of female dogs earlier than in males, an observation that requires confirmation in larger studies.",
       "categories": []
+    },
+    {
+      "pmid": "43162309",
+      "title": "Maxillary Odontogenic Myxoma in a Cat: Aggressive Clinical Behaviour Despite Benign Histopathological Features.",
+      "journal": "Veterinary Medicine and Science",
+      "authors": "Seo MG, Cha DJ, Kim G, Yhee JY, Lim HY, Hong IH",
+      "date": "2026 12 10",
+      "dateObject": "2026 12 10",
+      "abstract": "A 6-year-old Turkish Angora presented with a gingival mass on the right maxilla. The mass was biopsied for histopathological examination and diagnosed as odontogenic myxoma, a benign oral tumour. However, despite its benign histological classification, the tumour grew rapidly, leading to progressive clinical deterioration and a presumed fatal outcome. Odontogenic myxoma is an extremely rare tumour in veterinary medicine. Particularly in cats, only a single case of odontogenic myxoma in the mandible has been reported, with a favourable prognosis and no recurrence despite incomplete excision. Herein, we describe the first documented case of maxillary odontogenic myxoma in a cat, showing aggressive behaviour and poor clinical outcome.",
+      "categories": [
+        "oncology"
+      ]
+    },
+    {
+      "pmid": "43162307",
+      "title": "Suspected Ethylene Glycol Toxicosis in a Wild Eurasian Lynx (Lynx lynx): A Pathological Case Report.",
+      "journal": "Veterinary Medicine and Science",
+      "authors": "Omidi MJ, Gharehaghajlou Y, Ghorani M, Bassaki M, Khordadmehr M",
+      "date": "2026 12 10",
+      "dateObject": "2026 12 10",
+      "abstract": "The toxic metabolites of ethylene glycol (EG) exert neurological, metabolic and renal effects. The most severe effects of these metabolites occur in the renal parenchyma, where they can cause acute renal failure, often with fatal consequences. This report describes the pathological and urinalysis findings in a wild female Eurasian lynx (Lynx lynx) with suspected EG toxicosis. An adult female L. lynx had escaped from its enclosure at Baghlar Baghi Wildlife Animal Centre in Tabriz, Iran, and was subsequently found alive in a car garage, exhibiting dehydration, depression, ataxia and salivation. The animal died approximately 2 days after being found, and its carcass was submitted to the pathology laboratory. Following an external examination, a systematic necropsy was performed. Tissue samples were collected for histopathological examination and PCR assays. In addition, a commercial urine test strip was used for urinalysis. Formalin-fixed tissue samples were processed using routine histopathological procedures and stained with haematoxylin and eosin (H&E). PCR assays were also conducted to detect feline calicivirus (FCV), feline coronavirus (FCoV/FIP) and felid alphaherpesvirus 1 (FHV-1) using specific primers following nucleic acid extraction. At necropsy, the urinary bladder was markedly distended with urine, and the kidneys were congested. Pulmonary oedema and focal hepatic necrosis, accompanied by hyperaemia and haemorrhage, were also observed. Microscopically, in addition to hepatic necrosis and pulmonary oedema, the kidneys showed nephrosis, acute tubular necrosis (ATN) and glomerular atrophy. Structures suspected to be calcium oxalate crystals, with rosette- and prism-shaped morphologies, were observed and were most prominent in the proximal tubules. Moreover, urine dipstick analysis indicated renal compromise, as evidenced by proteinuria, haematuria and bilirubinuria. Notably, the PCR results were negative for FCV, FHV-1 and FCoV. The pathological findings and urinalysis results raise suspicion of EG toxicosis in this L. lynx. This represents a rare report of antifreeze intoxication in a wild felid. This report provides important information regarding the vulnerability of endangered wild carnivores to environmental chemical contaminants.",
+      "categories": [
+        "internalMedicine",
+        "neurology"
+      ]
     },
     {
       "pmid": "43167265",
@@ -1831,6 +1940,18 @@
       ]
     },
     {
+      "pmid": "43123148",
+      "title": "Molecular Epidemiology, Haematological Alterations and Phylogenetic Characterization of Hepatozoon felis in Domestic Cats From Southwestern Iran, With Observations From a Naturally Infected Queen-Offspring Pair.",
+      "journal": "Veterinary Medicine and Science",
+      "authors": "Bahrami S, Eftekhar N, Mosallanejad B, Jalali SM",
+      "date": "2026 12 02",
+      "dateObject": "2026 12 02",
+      "abstract": "Hepatozoon felis is an apicomplexan parasite infecting domestic cats, but information on its epidemiology and clinical significance in Iran remains limited. This study aimed to investigate the molecular prevalence, risk factors, haematological alterations, and phylogenetic characteristics of H. felis infection in domestic cats from southwestern Iran, including a naturally infected queen-offspring pair. Blood samples from 123 domestic cats in Ahvaz, Iran, were examined using Giemsa-stained blood smears and polymerase chain reaction (PCR) targeting the partial 18S rRNA gene. Risk factors were evaluated using Fisher's exact test. Haematological parameters of seven PCR-positive cats were compared with those of 28 PCR-negative controls. Five PCR-positive samples were sequenced and analysed phylogenetically using the Maximum Likelihood method. PCR detected H. felis DNA in 7/123 cats (5.7%), whereas microscopy identified gamonts in only one cat. Absence of tick control was significantly associated with infection (p&#xa0;=&#xa0;0.004). PCR-positive cats had a significantly lower mean corpuscular volume than controls (p&#xa0;=&#xa0;0.04). All five sequences clustered within the H. felis clade, showing 97.79%-98.99% nucleotide identity and limited genetic variation. A queen and one of her two kittens were PCR-positive and harboured highly similar sequences, whereas the sibling was PCR-negative. PCR detected more infections than microscopy, and most infected cats showed limited haematological alterations. The queen-offspring finding raises the possibility of maternal transmission but does not confirm vertical transmission. Further prospective studies are needed to investigate transmission routes and the clinical significance of feline hepatozoonosis.",
+      "categories": [
+        "internalMedicine"
+      ]
+    },
+    {
       "pmid": "43120305",
       "title": "Feasibility of contrast-enhanced ultrasound for evaluating radiation-associated hepatic perfusion changes in Beagle dogs: an exploratory study.",
       "journal": "BMC Veterinary Research",
@@ -1909,6 +2030,18 @@
       "abstract": "ObjectivesThis study compared response, tolerability and outcome in cats with large cell lymphoma treated with an every-3-week CHOP (CHOP-3w) and CHOP-25 chemotherapy. Secondarily, prognostic factors for cats undergoing CHOP-3w were evaluated.MethodsRecords of cats treated with either CHOP-3w or CHOP-25 at the University of Tennessee between 2000-2022 were retrospectively reviewed.ResultsSixty-two client-owned cats fit the inclusion criteria. Fifty and 12 cats were treated with CHOP-3w and CHOP-25, respectively. Overall response rate for CHOP-3w was 74% compared to 58% for CHOP-25. There was no significant difference between median progression free survival (PFS; 45.5 days vs. 51 days) or median overall survival (OS; 63 days vs. 71 days) between cats treated with CHOP-3w and CHOP-25, respectively. In CHOP-3w treated cats, maximal response was significantly associated with overall survival (P<0.0001).Conclusions and relevanceThere were no statistically significant differences in PFS and OS between cats treated with CHOP-25 and a less frequent CHOP protocol (CHOP-3w). Achieving complete remission on CHOP-3w led to longer survival. The CHOP-3w protocol may encourage owners of cats with large cell lymphoma who want to avoid weekly or bi-weekly veterinary visits to pursue multiagent chemotherapy for their cat.",
       "categories": [
         "oncology"
+      ]
+    },
+    {
+      "pmid": "43107527",
+      "title": "Epidemiological Characteristics and Clinical Laboratory Features of Feline Infectious Peritonitis and Treatment Outcomes With GS-441524 in Cats in Xi'an, China: A Retrospective Case Series.",
+      "journal": "Veterinary Medicine and Science",
+      "authors": "Li JP, Wang XY, Li HY, Zhai SY, Zhao QN, Pan KS, Xue ZX, Che XJ, Li LY, Lu D",
+      "date": "2026 11 29",
+      "dateObject": "2026 11 29",
+      "abstract": "Feline infectious peritonitis (FIP) is a fatal immune-mediated disease of cats caused by feline coronavirus (FCoV). Regional data from northwest China are scarce, and the antiviral GS-441524 remains unlicensed for veterinary use in China. This study aims to describe the epidemiological characteristics and clinical laboratory features of FIP in cats presented in Xi'an, China, and to document treatment outcomes in cats treated with GS-441524. Animals included 27 client-owned cats clinically diagnosed with FIP at a university animal hospital between 1 March 2021 and 1 March 2022. The method used was a retrospective case series. FIP was clinically diagnosed using a multimodal approach combining signalment, clinical signs, complete blood count, serum biochemistry and diagnostic imaging. Epidemiological data were analysed descriptively. Eleven cats were treated with GS-441524 (5.0 mg/kg subcutaneously every 24 h for 12 weeks) after owner consent; 16 cats received no antiviral treatment. Pre- and post-treatment haematological and biochemical variables were compared with paired tests; effect sizes and 95% confidence intervals (CI) are reported. Exudative FIP predominated (23/27, 85.2%). Most cats were male (19/27, 70.4%) and younger than 2 years (22/27, 81.5%); in the absence of a non-FIP control population, these figures describe case characteristics rather than risk factors. Frequent laboratory abnormalities included hyperglobulinaemia (17/22 tested, 77.3%), hyperbilirubinaemia (14/17 tested, 82.4%) and increased serum amyloid A (SAA; 17/21 tested, 81.0%). Six of the 11 treated cats (54.5%) achieved clinical remission at the end of treatment and survived, whereas all 16 untreated cats died (survival difference 54.5%, 95% CI 21.7-78.7; p = 0.002, Fisher's exact test). The responders comprised 4 cats with exudative FIP, 1 with non-exudative FIP and 1 with the mixed form. In the six responders, the albumin/globulin (A:G) ratio increased from 0.42 &#xb1; 0.08 to 0.73 &#xb1; 0.05 (mean difference 0.32, 95% CI 0.24-0.40; p < 0.001, paired t-test), and SAA decreased markedly (p = 0.028, Wilcoxon signed-rank test). In this Xi'an cohort, FIP predominantly affected young cats, and GS-441524 treatment was associated with rapid clinical and clinicopathological improvement in over half of the treated cats. Because of the small, retrospective and non-randomised design, and because confirmatory testing and long-term follow-up were not performed, these findings represent short-term treatment outcomes in clinically diagnosed cases rather than definitive evidence of efficacy; prospective controlled studies are warranted.",
+      "categories": [
+        "internalMedicine"
       ]
     },
     {
@@ -2939,34 +3072,6 @@
       ]
     },
     {
-      "pmid": "42998259",
-      "title": "Molecular Detection and Characterization of Cryptosporidium spp. and Giardia duodenalis in Domestic Animals and Wildlife in Thailand With a Focus on Zoonotic Potential.",
-      "journal": "Veterinary Medicine and Science",
-      "authors": "Udonsom R, Nishikawa Y, Mahittikorn A, Prasertbun R, Mori H, Ngaosuwankul N, Pintong AR, Jirapattharasate C, Stensvold CR, Popruk S",
-      "date": "2026 11 07",
-      "dateObject": "2026 11 07",
-      "abstract": "Cryptosporidium spp. and Giardia duodenalis are important parasitic protozoa infecting humans and a wide range of animal species. Some species and assemblages have zoonotic potential and pose health risks to both humans and animals. This study aimed to molecularly detect and characterize Cryptosporidium spp. and G. duodenalis and assess their zoonotic potential in pigs, cattle, cats and wildlife. Nested PCR and sequence analyses of the small subunit ribosomal RNA (ssu rRNA) gene for Cryptosporidium spp. and ssu rRNA, &#x3b2;-giardin (bg), glutamate dehydrogenase (gdh) and triosephosphate isomerase (tpi) genes for G. duodenalis were used for molecular detection and characterization. The PCR positivity rate for Cryptosporidium was 17.9% (12/67) in pigs, whereas the corresponding rates for G. duodenalis were 6.0% (4/67) in pigs and 2.5% (2/80) in cats. Neither parasite was detected in cattle (0/61) or wildlife (0/144). Cryptosporidium scrofarum, a potentially zoonotic species, was the only Cryptosporidium species identified. Among the four Giardia-positive pig samples, assemblages B and E were each identified in two samples. Co-infection with C. scrofarum and assemblage E was detected in one pig. Feline-associated assemblage F was identified in two cat samples. Potentially zoonotic C. scrofarum and zoonotic G. duodenalis assemblage B were detected in pigs, together with livestock-associated assemblage E. Feline-associated assemblage F was identified in cats. These findings provide historical, sample-specific molecular data on the animals examined.",
-      "categories": [
-        "internalMedicine"
-      ]
-    },
-    {
-      "pmid": "42988773",
-      "title": "Chemodectoma Arising From the Abdominal Aorta in a 9-Year-Old Female Dog: Clinical, Histopathological and Immunohistochemstric Study.",
-      "journal": "Veterinary Medicine and Science",
-      "authors": "Boskabadi SA, Nikroo KS, Mirshahi A, Nourani H, Hadiyan SS",
-      "date": "2026 11 05",
-      "dateObject": "2026 11 05",
-      "abstract": "Chemodectomas are uncommon, typically benign neoplasms derived from paraganglionic chemoreceptor tissues, most frequently arising in the heart base or carotid bodies of brachycephalic dogs. This report documents a detailed pathological description of a chemodectoma originating from the abdominal aorta in a non-human species, representing, to our knowledge, the first case specifically characterized by its origin at the aortic trifurcation, thereby expanding the recognized anatomical spectrum of this tumour entity. A 9-year-old spayed female terrier was presented with persistent panting, recent-onset obesity following previous cachexia, and a complex clinical history including polyuria/polydipsia and pyoderma. Haematological and biochemical analyses revealed a regenerative anaemia, leucocytosis, and biochemical indicators suggestive of cholestasis and potential endocrinopathy. Advanced imaging identified a solitary, well-demarcated, highly vascular abdominal mass closely associated with the aortic trifurcation. Given the tumour's inaccessibility and pronounced vascularity, cytological confirmation via fine needle aspiration was precluded due to haemorrhagic risk, necessitating exploratory laparotomy. Intraoperatively, the mass was unresectable because of its anatomical relationships and the prohibitive risk of catastrophic haemorrhage. Humane euthanasia was subsequently elected. Histopathological evaluation demonstrated a lobulated neoplasm composed of pleomorphic neuroendocrine cells, with low mitotic activity and an absence of necrosis or haemorrhage. Immunohistochemistry confirmed strong, diffuse synaptophysin reactivity and focal neuron-specific enolase positivity, while chromogranin A and S100 protein were negative, underscoring immunophenotypic variability. This case illustrates the diagnostic complexity and therapeutic limitations posed by extra-cardiac chemodectomas in veterinary species, especially when located in unconventional anatomical sites. Limitations included the unavailability of computed tomography and lack of postoperative follow-up. This report expands the recognized clinico-pathological spectrum of chemodectomas and highlights the necessity for multidisciplinary diagnostic strategies and further research aimed at defining optimal management protocols for such rare and challenging presentations.",
-      "categories": [
-        "cardiology",
-        "internalMedicine",
-        "oncology",
-        "surgery",
-        "dermatology"
-      ]
-    },
-    {
       "pmid": "42983717",
       "title": "Determination of reference intervals for symmetric dimethylarginine (SDMA) in Lacaune sheep.",
       "journal": "BMC Veterinary Research",
@@ -2991,44 +3096,6 @@
       ]
     },
     {
-      "pmid": "42977705",
-      "title": "Primary Erythrocytosis (Polycythaemia) in a Neutered Male Dog Presenting With Right Hindlimb Lameness.",
-      "journal": "Veterinary Medicine and Science",
-      "authors": "Belch R, Henry P, Ferreira M, Padros AA, Munoz ML, Lloyd-Bradley B, Isaac I, Llewellyn E, Nagendran A",
-      "date": "2026 11 03",
-      "dateObject": "2026 11 03",
-      "abstract": "A 2-year-old male entire Cocker Spaniel was referred for investigation of progressive right hindlimb lameness and polyuria and polydipsia. Investigations conducted by the primary care veterinary surgeon revealed erythrocytosis (haematocrit of 78%, reference interval: 37%-55%) and urine concentration consistent with polyuria and polydipsia (specific gravity 1.014). Upon referral, physical examination revealed a dark red oral mucosa and right hindlimb lameness, characterised by intermittent non-weight bearing of the limb when standing. Neurological examination only revealed a mild short-strided gait, and orthopaedic examination was unremarkable. Secondary causes of erythrocytosis were excluded by normal arterial blood gas, low erythropoietin levels and normal thoracic and abdominal imaging, resulting in a diagnosis of primary erythrocytosis (PE). Focal ultrasonography identified a right external iliac venous thrombus, suspected to be the cause of the right hindlimb lameness and presumed to be associated with the PE. Initial management involved repeated phlebotomies, followed by long-term treatment with hydroxyurea (31&#xa0;mg/kg twice weekly) and rivaroxaban (2&#xa0;mg/kg once daily). At the 5-month recheck, the dog was asymptomatic, with resolution of the iliac thrombus and a normal haematocrit. This case highlights an unusual presentation of PE in a dog, not previously described in the veterinary literature, and re-examines the discussion on the optimal management of this rare condition, with a focus on the necessity of antithrombotic therapy.",
-      "categories": [
-        "surgery",
-        "neurology"
-      ]
-    },
-    {
-      "pmid": "42977701",
-      "title": "Surgical Site Infection and Antimicrobial Resistance After Mastectomy in Dogs and Cats: A 615-Case Multicentre Cohort and Infection-Control Audit.",
-      "journal": "Veterinary Medicine and Science",
-      "authors": "Hedayatinia M, Gorjian F, Pato M, Maadi MA, Ahmadi R, Abdous A",
-      "date": "2026 11 03",
-      "dateObject": "2026 11 03",
-      "abstract": "Surgical site infection (SSI) is an important complication after mastectomy and antimicrobial resistance may complicate treatment. To estimate 30-day SSI incidence after mastectomy in dogs (Canis lupus familiaris Linnaeus, 1758) and cats (Felis catus Linnaeus, 1758), evaluate patient- and procedure-related factors, describe perioperative antimicrobial use and microbiology and assess clinic infection-control practices. This multicentre retrospective cohort included 615 mastectomy procedures from 12 veterinary clinics in Tehran Province, Iran, between 2020 and 2025. SSI-positive records were independently re-reviewed by two investigators using contemporary veterinary SSI terminology. Clinic-stratified conditional logistic regression evaluated seven clinically selected predictors. SSI occurred after 54/615 procedures (8.8%; 95% CI, 6.8%-11.3%); 50 infections were superficial and four deep. Surgical duration per 30 min (aOR, 2.37; 95% CI, 1.61-3.49), intraoperative hypothermia (aOR, 3.66; 95% CI, 1.39-9.62), body condition score per point (aOR, 1.60; 95% CI, 1.05-2.42) and previous major surgery (aOR, 3.57; 95% CI, 1.49-8.55) were associated with SSI. An MDR isolate was identified in 16/33 cultured SSI cases and antimicrobial-isolate discordance was present in 15/30 assessable comparisons. Mean clinic infection-control audit score was 4.6 &#xb1; 1.7/10. Longer surgery, intraoperative hypothermia, higher body condition score and previous major surgery were associated with SSI in this predominantly canine cohort of intact animals undergoing mastectomy without concurrent ovariohysterectomy. These associations were not independently demonstrated in cats. The findings support standardised surveillance, perioperative risk reduction, culture-guided treatment and antimicrobial stewardship. Not applicable. This was a retrospective observational study and clinic-level audit and was not a clinical trial.",
-      "categories": [
-        "internalMedicine",
-        "surgery"
-      ]
-    },
-    {
-      "pmid": "42977694",
-      "title": "Toxoplasma gondii in Ethiopia: A Systematic Review and Meta-Analysis of Infection Prevalence and Associated Risk Factors in Humans and Animals.",
-      "journal": "Veterinary Medicine and Science",
-      "authors": "Wubaye AM, Shitu BF, Delie AM, Haimanot AB, Ayicheh YW, Mulugeta AM, Enawgaw AS, Ambaw YG, Bitewa MD, Wondie SG, Kassie TD, Mengie ZA, Kallu SA, Tafere BA, Mekonnen TS, Molla MG, Eshetu DM, Yewodiaw TK",
-      "date": "2026 11 03",
-      "dateObject": "2026 11 03",
-      "abstract": "Toxoplasma gondii is a protozoan parasite with significant animal and public health implications. The aim of this systematic review and meta-analysis was to estimate the pooled prevalence of toxoplasmosis in ruminants and humans in Ethiopia and to determine the major risk factors associated with the disease. Five databases were used to search for all articles published between 2012 and 2025. The pooled prevalence of toxoplasmosis was calculated using a random-effects model. I 2 statistics were used to assess heterogeneity among the included studies. Publication bias was assessed through a meta-analysis Egger regression asymmetry test. The overall pooled prevalence of T. gondii was 42.0% (95% CI: 35.0%-49.0%) in ruminants and 61.0% (95% CI: 49.0%-74.0%) in humans. Female animals have higher odds of acquiring T. gondii (OR = 1.76; 95% CI: 1.56-2.00) than males. Similarly, adult animals were more likely to be exposed to the disease (OR = 2.39; 95% CI: 2.10-2.74) than young age groups. In humans, rural residence (OR = 1.23; 95% CI: 1.07-1.42) and cat ownership (OR = 2.04; 95% CI: 1.79-2.32) were significantly associated with T. gondii seropositivity. These results highlight the necessity of targeted monitoring and preventative measures to reduce T. gondii exposure in both animal and human populations in Ethiopia.",
-      "categories": [
-        "internalMedicine"
-      ]
-    },
-    {
       "pmid": "42972575",
       "title": "Clinically relevant hypomagnesemia during recovery from severe leptospirosis-associated acute kidney injury in a dog treated with continuous renal replacement therapy: a case report.",
       "journal": "BMC Veterinary Research",
@@ -3042,44 +3109,6 @@
       ]
     },
     {
-      "pmid": "42963907",
-      "title": "Intraoperative Indocyanine Green Fluorescence for Assessment of Suspected Venous Invasion in a Dog With Thyroid Carcinoma.",
-      "journal": "Veterinary Medicine and Science",
-      "authors": "Kim M, Kim Y, Lee S",
-      "date": "2026 10 31",
-      "dateObject": "2026 10 31",
-      "abstract": "Accurate intraoperative assessment of vascular involvement in canine thyroid carcinoma remains challenging when preoperative imaging findings are equivocal. This case describes the use of intraoperative indocyanine green fluorescence imaging to assist real-time assessment of suspected venous involvement during canine thyroidectomy. A 5-year-old spayed female Maltese dog was presented with a cervical mass and clinicopathological findings consistent with hypothyroidism. Contrast-enhanced computed tomography identified a left thyroid mass with suspected external jugular vein compression but no definitive evidence of vascular invasion. During left thyroidectomy, dilation and distal tapering of the thyroid veins raised concern for venous involvement. Indocyanine green (0.5&#xa0;mg/dog) was administered intravenously for intraoperative near-infrared fluorescence imaging. Diffuse fluorescence of the thyroid mass and segmental intraluminal fluorescence within the dilated thyroid vein were observed, with signal loss at the tapering point. Based on these findings, en bloc resection including a short segment of the involved vein was performed. Histopathology confirmed thyroid carcinoma without evidence of regional lymph node metastasis. This case illustrates that intraoperative indocyanine green fluorescence imaging may provide adjunctive real-time information for assessing suspected venous involvement during canine thyroid carcinoma surgery and may complement preoperative imaging when vascular invasion is uncertain.",
-      "categories": [
-        "internalMedicine",
-        "oncology",
-        "surgery"
-      ]
-    },
-    {
-      "pmid": "42958886",
-      "title": "Treatment of Refractory Vomiting With Traditional Chinese Veterinary Medicine in Two Dogs and a Cat: A Cases Series.",
-      "journal": "Veterinary Medicine and Science",
-      "authors": "Wang X, Yang L, Ma W",
-      "date": "2026 10 30",
-      "dateObject": "2026 10 30",
-      "abstract": "Refractory vomiting in dogs and cats is a common clinical condition in small animal practice, typically characterized by recurrent vomiting, belching and related symptoms, which is a great challenge to veterinarians. According to Traditional Chinese Veterinary Medicine (TCVM), this condition is primarily attributed to dysfunction of the spleen and stomach in transformation and transportation, leading to the upward rebellion of stomach Qi. Derived from the Shang Han Lun (Treatise on Cold Damage), Xuanfu Daizhe Decoction functions to direct rebellious Qi downward, resolve phlegm, tonify Qi and harmonize the stomach. It is mainly indicated for conditions resulting from stomach Qi counter flow. In this report, three cases of refractory vomiting in two dogs and a cat diagnosed as stomach Qi rebellion according to TCVM were treated with modified Xuanfu Daizhe Decoction based on syndrome differentiation. The results showed that all three cases achieved favourable therapeutic outcomes. These findings suggest that, for refractory vomiting caused by stomach Qi rebellion in dogs and cats, individualized treatment with modified Xuanfu Daizhe Decoction based on specific clinical presentations can achieve stable and reliable efficacy.",
-      "categories": [
-        "internalMedicine"
-      ]
-    },
-    {
-      "pmid": "42958867",
-      "title": "Neglected but Not Harmless: Characterising Nonantibiotic Antimicrobial Use in Small Animal Practices in Colombia.",
-      "journal": "Veterinary Medicine and Science",
-      "authors": "Correa-Valencia NM, Arango-Arcila S, Mendoza NK, Sierra-Zapata DA, Guzm&#xe1;n-Mej&#xed;a VA, Carmona Ram&#xed;rez A, Restrepo Salazar JG",
-      "date": "2026 10 30",
-      "dateObject": "2026 10 30",
-      "abstract": "Antimicrobial resistance (AMR) is a growing global threat, yet stewardship efforts have largely overlooked nonantibiotic antimicrobials (NAAs), despite their widespread use and potential role in resistance selection and environmental persistence. Evidence on NAA use in small animal practice, particularly in low- and middle-income countries, remains scarce. To characterise patterns of NAA use and assess prescription quality in dogs, cats, and other small animal species treated at a university veterinary hospital in Colombia. A retrospective cross-sectional study was conducted using veterinary prescription records from January to December 2022. A systematic sampling approach (first four prescriptions per day) yielded 1460 prescriptions, of which 731 involved NAAs. Data on animal characteristics, consultation type, and prescription details were extracted, and NAAs were classified by pharmacological group, pharmaceutical form, and route of administration. Bivariate analyses were performed to identify stewardship-relevant patterns. NAAs accounted for a substantial proportion of prescriptions, predominantly in dogs (91.5%). Topical antiseptics (49.9%), external antiparasitics (21.3%), and internal antiparasitics (17.1%) were the most frequently used classes. Cutaneous (58.7%) and oral (41.3%) routes predominated, with chlorhexidine as the most common active ingredient (22%). Dermatology consultations were more likely to involve topical antiseptics (55.0%&#xa0;vs. 45.5%; OR = 1.47; 95% CI 1.06-2.02), whereas general consultations showed substantially higher odds of internal antiparasitic use (OR = 5.58; 95% CI 2.93-10.62). While 67.6% of treatments adhered to standard duration, only 38% matched recommended dosing, and key prescription elements were frequently missing, including International Nonproprietary Names (7%), concentration (12.2%), and complete administration instructions (5.5%). NAAs are widely used in small animal practice but are frequently prescribed with incomplete documentation and suboptimal dosing practices. These findings highlight a critical and underrecognised gap in antimicrobial stewardship and support the need to formally integrate NAAs into surveillance, regulatory frameworks, and stewardship interventions under a One Health approach.",
-      "categories": [
-        "dermatology"
-      ]
-    },
-    {
       "pmid": "42947187",
       "title": "Pyelonephritis in cats and dogs - a scoping review.",
       "journal": "BMC Veterinary Research",
@@ -3089,43 +3118,6 @@
       "abstract": "There is a lack of consensus regarding the diagnosis and treatment of bacterial pyelonephritis (PN) in dogs and cats. The aim of this scoping review was to increase knowledge by describing published scientific literature on the subject, specifically to collate definitions and diagnostic criteria, antimicrobial regimens, reported outcomes, and to identify knowledge gaps. A structured search was performed of the bibliographic databases Biosis, CAB Abstracts, Medline, Web of Science Core Collection and Scopus. We included 176 original studies written in English or German that reported on any aspect of spontaneous PN (risk factors, signalment, history, clinical findings, diagnostic criteria, treatment, prognosis, and outcome) in cats or dogs. Three types of PN were identified in the literature: histologically diagnosed PN, clinically diagnosed PN, and pyonephrosis. Multiple information gaps regarding clinical aspects of PN in dogs and cats were detected. There were no universally accepted clinical criteria for clinical diagnosis of PN and no clinical trials evaluating antimicrobial or other treatment options. Information about short-term outcomes for dogs and cats with PN was scarce, and there were no data regarding long-term outcomes. More information regarding all aspects of clinical PN in dogs and cats is needed.The study protocol was registered prospectively in 2023 ( https://syreaf.org/protocols/ ).",
       "categories": [
         "internalMedicine"
-      ]
-    },
-    {
-      "pmid": "42945325",
-      "title": "Chondroprotective Effect of PCSO-524 (Green-Lipped Mussel Extraction) Application Evaluated by Ultrasonography in Pomeranian and Chihuahua With Medial Patellar Luxation Grade II.",
-      "journal": "Veterinary Medicine and Science",
-      "authors": "Soontornvipart K, Sathienbumrungkit R",
-      "date": "2026 10 27",
-      "dateObject": "2026 10 27",
-      "abstract": "This research evaluated the chondroprotective efficacy of PCSO-524 in dogs with osteoarthritis (OA) secondary to medial patellar luxation (MPL) using ultrasonography - a non-invasive technique recommended for early OA detection. Animals: 25 dogs total (21 with MPL grade II, 50 stifle joints evaluated) divided into three groups, including control group: 10 dogs receiving placebo, treatment group: 11 dogs receiving PCSO-524 (50&#xa0;mg daily) and normal group: 4 healthy dogs (reference) Duration: 16 weeks Evaluations: Lameness scores, blood profiles, ultrasonographic findings, radiographic assessments and owner questionnaires at baseline, weeks 2, 4, 8, 12 and 16. The treatment group showed significant improvement in lameness scores within 8 weeks. The cartilage lesions improved within 4 weeks of PCSO-524 administration. Synovial fluid scores decreased significantly by week 4 in the treatment group. Radiographic OA scores improved mildly at 12 weeks in the treatment group versus progression in the control group. Owners observed better gait and quality of life by week 2. No adverse effects on blood chemistry or organ function. PCSO-524 demonstrates effective cartilage protection in dogs with OA secondary to MPL, with improvements in clinical signs, ultrasonographic findings and radiographic outcomes. For dogs that cannot undergo surgical correction, PCSO-524 supplementation combined with quadriceps muscle training and environmental management is recommended for improved quality of life.",
-      "categories": [
-        "surgery"
-      ]
-    },
-    {
-      "pmid": "42904814",
-      "title": "Correction to \"A Rare Case of Cutaneous Infection by Corynascus verrucosus in a Shih Tzu Dog: Molecular Identification and Phylogenetic Analysis\".",
-      "journal": "Veterinary Medicine and Science",
-      "authors": "",
-      "date": "2026 10 24",
-      "dateObject": "2026 10 24",
-      "abstract": "",
-      "categories": [
-        "internalMedicine",
-        "dermatology"
-      ]
-    },
-    {
-      "pmid": "42904785",
-      "title": "Proactive Treatment of Canine Allergic Otitis Externa With Hydrocortisone Aceponate: A Retrospective Observational Study.",
-      "journal": "Veterinary Medicine and Science",
-      "authors": "Maina E, Rigert JC, Filippini C, Cao R, Oliveira A",
-      "date": "2026 10 22",
-      "dateObject": "2026 10 22",
-      "abstract": "Allergic otitis externa is common in dogs and recurrence may lead to repeated consultations and antimicrobial use. Long-term data on proactive topical corticosteroid maintenance are limited. To describe 12-month relapse frequency in dogs with allergic otitis externa receiving proactive hydrocortisone aceponate maintenance therapy and compare consecutive-day and non-consecutive-day schedules. Medical records of client-owned dogs prescribed hydrocortisone aceponate ear spray were retrospectively reviewed. Maintenance started after clinical and cytological remission. Only dogs with confirmed continuation, stable concomitant allergy management and complete 12-month outcome data were included. Relapse was defined as recurrent otitis externa requiring veterinary examination, cytology and additional otic treatment. Dogs were grouped by schedule: Protocol 1, two consecutive days; and Protocol 2, two non-consecutive days weekly. Outcomes were compared using Fisher exact and Mann-Whitney U tests. Seventy-one dogs were included; 36 in Protocol 1 and 35 received Protocol 2. During 12 months, 50/71 dogs (70.4%) had no relapse, 12/71 (16.9%) had one relapse and 9/71 (12.7%) had multiple relapses. At least one relapse occurred in 9/36 dogs (25.0%) in Protocol 1 and 12/35 (34.3%) receiving Protocol 2 (p = 0.443). Multiple relapses occurred in 2/36 (5.6%) and 7/35 (20.0%) dogs, respectively (p = 0.085). Relapse counts did not differ significantly between protocols (p = 0.290). Most dogs had no relapse or only one relapse during proactive hydrocortisone aceponate maintenance. No statistically significant difference was detected between schedules, but equivalence or non-inferiority cannot be concluded.",
-      "categories": [
-        "dermatology"
       ]
     },
     {
